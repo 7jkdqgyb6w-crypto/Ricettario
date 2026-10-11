@@ -440,14 +440,6 @@
           });
         });
       });
-      // Show documented territories beneath their containing administrative branch too.
-      // The same Place may appear beneath more than one parent; no new edge is inferred.
-      territoryRows.forEach(function (row) {
-        visibleParents(row, 'territoriale').forEach(function (parent) {
-          if (!children.amministrativa.has(parent.id)) children.amministrativa.set(parent.id, new Map());
-          children.amministrativa.get(parent.id).set(row.id, row);
-        });
-      });
       function ordered(items) {
         return items.slice().sort(function (a, b) { return a.label.localeCompare(b.label, 'it'); });
       }
@@ -470,6 +462,7 @@
       function node(row, branch, trail) {
         var li = document.createElement('li');
         var link = document.createElement('a');
+        link.className = 'geo-tree-link';
         link.href = '/geografia/' + encodeURIComponent(row.id) + '/';
         link.textContent = row.label;
         li.appendChild(link);
@@ -479,6 +472,7 @@
         if (next.length) {
           var button = document.createElement('button');
           button.type = 'button';
+          button.className = 'geo-tree-toggle';
           var restored = openBranches[branch].includes(row.id);
           button.textContent = restored ? 'Comprimi' : 'Espandi';
           button.setAttribute('aria-label', (restored ? 'Comprimi ' : 'Espandi ') + row.label);
@@ -529,6 +523,7 @@
         })).forEach(function (row) {
           var item = document.createElement('li');
           var link = document.createElement('a');
+          link.className = 'geo-tree-link';
           link.href = '/geografia/' + encodeURIComponent(row.id) + '/';
           link.textContent = row.label;
           item.appendChild(link);
@@ -536,6 +531,7 @@
           if (parents.length) {
             var button = document.createElement('button');
             button.type = 'button';
+            button.className = 'geo-tree-toggle';
             button.textContent = 'Espandi';
             button.setAttribute('aria-label', 'Mostra appartenenze di ' + row.label);
             button.title = button.getAttribute('aria-label');
@@ -555,6 +551,7 @@
               parents.forEach(function (parent) {
                 var parentItem = document.createElement('li');
                 var parentLink = document.createElement('a');
+                parentLink.className = 'geo-tree-link';
                 parentLink.href = '/geografia/' + encodeURIComponent(parent.id) + '/';
                 parentLink.textContent = parent.label;
                 parentItem.appendChild(parentLink);
@@ -572,6 +569,7 @@
       var list = alphabet.querySelector('[data-geo-letter-items]');
       var input = document.querySelector('[data-geo-index-search]');
       var searchResults = document.querySelector('[data-geo-search-results]');
+      var searchSection = input?.closest('.geo-search');
       var currentLetter = '';
       var letters = [...new Set(alphabetRows.map(function (row) { return row.label.trim().slice(0, 1).toLocaleUpperCase('it') || '#'; }))].sort(function (a, b) { return a.localeCompare(b, 'it'); });
       var labelCounts = new Map();
@@ -579,14 +577,27 @@
         var label = row.label.trim().toLocaleLowerCase('it');
         labelCounts.set(label, (labelCounts.get(label) || 0) + 1);
       });
-      function show(items, target) {
+      function appendHighlightedText(target, label, query) {
+        var offset = query ? label.toLocaleLowerCase('it').indexOf(query) : -1;
+        if (offset < 0) {
+          target.textContent = label;
+          return;
+        }
+        target.appendChild(document.createTextNode(label.slice(0, offset)));
+        var mark = document.createElement('mark');
+        mark.textContent = label.slice(offset, offset + query.length);
+        target.appendChild(mark);
+        target.appendChild(document.createTextNode(label.slice(offset + query.length)));
+      }
+      function show(items, target, query) {
         target = target || list;
         target.replaceChildren();
         ordered(items).forEach(function (row) {
           var link = document.createElement('a');
+          if (target === searchResults) link.className = 'geo-search-result';
           link.href = '/geografia/' + encodeURIComponent(row.id) + '/';
           var strong = document.createElement('strong');
-          strong.textContent = row.label.trim();
+          appendHighlightedText(strong, row.label.trim(), query || '');
           link.appendChild(strong);
           if (labelCounts.get(row.label.trim().toLocaleLowerCase('it')) > 1) {
             var qualifier = document.createElement('small');
@@ -606,6 +617,7 @@
             candidate.setAttribute('aria-pressed', String(candidate === button));
           });
           input.value = '';
+          searchSection?.classList.remove('is-search-active');
           if (searchResults) searchResults.replaceChildren();
           show(alphabetRows.filter(function (row) { return row.label.trim().slice(0, 1).toLocaleUpperCase('it') === letter; }));
         });
@@ -613,13 +625,14 @@
       });
       input?.addEventListener('input', function () {
         var query = input.value.trim().toLocaleLowerCase('it');
+        searchSection?.classList.toggle('is-search-active', Boolean(query));
         if (!query) {
           if (searchResults) searchResults.replaceChildren();
           return;
         }
         if (searchResults) show(searchableRows.filter(function (row) {
           return (row.label + ' ' + (row.aliases || []).join(' ')).toLocaleLowerCase('it').includes(query);
-        }).slice(0, 100), searchResults);
+        }).slice(0, 100), searchResults, query);
       });
     }).catch(function (error) {
       host.textContent = error.message;

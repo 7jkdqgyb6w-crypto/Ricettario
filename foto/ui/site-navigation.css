@@ -122,6 +122,9 @@ body :is(.story-actions,.place-corpus-actions) > :is(.story-continue,.place-corp
 body :is(.story-actions,.place-corpus-actions) > :is(.story-show-all,.place-corpus-show-all){
   background-image:url('/foto/ui/control-all.svg');
 }
+body :is(.story-actions,.place-corpus-actions) > :is(.story-show-all,.place-corpus-show-all)[aria-expanded="true"]{
+  background-image:url('/foto/ui/control-collapse.svg?v=linear-1');
+}
 body :is(.story-actions,.place-corpus-actions) > :is(button,a):hover,
 body :is(.story-actions,.place-corpus-actions) > :is(button,a):focus-visible{
   outline-offset:2px;
@@ -133,6 +136,19 @@ body section[data-excellence-list] > .place-corpus-actions{
   padding-top:.5rem;
   margin-top:.6rem;
 }
+body section[data-excellence-list]:not(:has([data-excellence-position][hidden]))
+  > .place-corpus-actions:has([data-excellence-all]){
+  display:flex;
+}
+body section[data-excellence-list]
+  > [data-excellence-position]:not([hidden]):not(:has(~ [data-excellence-position]:not([hidden])))
+  .ingredient-excellence{
+  margin-bottom:.35rem;
+}
+body section[data-excellence-list] > .place-corpus-actions:last-child{
+  margin-top:0;
+  padding-top:.2rem;
+}
 
 body .ingredient-excellence-details > summary{
   box-sizing:border-box;
@@ -142,13 +158,22 @@ body .ingredient-excellence-details > summary{
   padding:0;
   border:0;
   border-radius:0;
-  background:transparent url('/foto/ui/control-all.svg') center / 22px 22px no-repeat;
+  background:transparent;
   cursor:pointer;
   list-style:none;
 }
 body .ingredient-excellence-details > summary::-webkit-details-marker{display:none;}
+body .ingredient-excellence-details > summary::before{
+  content:"";
+  display:block;
+  width:22px;
+  height:22px;
+  margin:7px;
+  background:url('/foto/ui/control-all.svg') center / contain no-repeat;
+  transform:rotate(90deg);
+}
 body .ingredient-excellence-details > summary > span{font-size:0;color:transparent;}
-body .ingredient-excellence-details[open] > summary{
+body .ingredient-excellence-details[open] > summary::before{
   background-image:url('/foto/ui/control-collapse.svg?v=linear-1');
 }
 body .ingredient-excellence-details > summary:hover,
@@ -187,15 +212,30 @@ body .geo-tree button{
   padding:0;
   border:0;
   border-radius:0;
-  background:transparent url('/foto/ui/control-all.svg') center / 22px 22px no-repeat;
+  background:transparent;
   color:transparent;
   font-size:0;
   line-height:0;
   vertical-align:middle;
   cursor:pointer;
 }
-body .geo-tree button[aria-expanded="true"]{
+body .geo-tree button::before{
+  content:"";
+  display:block;
+  width:22px;
+  height:22px;
+  margin:7px;
+  background:url('/foto/ui/control-all.svg') center / contain no-repeat;
+  transform:rotate(90deg);
+}
+body .geo-tree button[aria-expanded="true"]::before{
   background-image:url('/foto/ui/control-collapse.svg?v=linear-1');
+}
+
+body .ingredient-excellence-territory-doors-label{
+  margin:.75rem 0 .45rem;
+  color:var(--muted);
+  font-size:.9rem;
 }
 
 /* Album links keep their titles and layout; only the directional mark changes. */
