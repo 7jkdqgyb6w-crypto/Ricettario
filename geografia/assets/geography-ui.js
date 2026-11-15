@@ -17,6 +17,51 @@
   document.querySelectorAll(".place-classification > span").forEach(function (label) {
     if (label.textContent.trim() === "area_geografica") label.textContent = "Territorio";
   });
+
+  // Album links and photo permalinks share the same canonical album path.
+  var place = document.querySelector("main.geography-page");
+  if (place) {
+    var albumPaths = new Set();
+    var cards = Array.from(place.querySelectorAll(".place-content-card[href]"));
+    function albumPath(url) {
+      return url.origin === location.origin && /^\/fotografia\/[^/]+\/(?:index\.html)?$/.test(url.pathname)
+        ? url.pathname.replace(/index\.html$/, "") : null;
+    }
+    cards.forEach(function (card) {
+      var url = new URL(card.href);
+      var path = albumPath(url);
+      if (path && !url.hash) albumPaths.add(path);
+    });
+    cards.forEach(function (card) {
+      var url = new URL(card.href);
+      if (!/^#foto-\d+$/.test(url.hash) || !albumPaths.has(albumPath(url))) return;
+      var section = card.closest('section[data-corpus="fotografie"]');
+      if (!section) return;
+      card.remove();
+      if (!section.querySelector(".place-content-card, .place-album-invitation")) section.remove();
+    });
+
+    var taxonomy = place.querySelector(".place-taxonomy");
+    if (taxonomy) {
+      var heading = taxonomy.querySelector("h2");
+      if (heading) heading.textContent = "Appartenenza geografica";
+      if (taxonomy.hasAttribute("aria-label")) taxonomy.setAttribute("aria-label", "Appartenenza geografica");
+      var classification = taxonomy.querySelector(".place-classification > strong");
+      if (classification) classification.remove();
+      var branchNames = {
+        amministrativa: "Percorso amministrativo",
+        territoriale: "Percorso territoriale",
+        storico_culturale: "Percorso storico-culturale",
+        fisico_geografica: "Percorso fisico-geografico"
+      };
+      taxonomy.querySelectorAll(".semantic-path > .relation-type").forEach(function (label) {
+        var key = label.textContent.trim().replace(/:$/, "");
+        if (branchNames[key]) label.textContent = branchNames[key] + " — ";
+      });
+    }
+
+  }
+
   var navigatorIcons = {
     "Google Maps": "/geografia/assets/nav-google-maps.png",
     "Waze": "/geografia/assets/nav-waze.ico",

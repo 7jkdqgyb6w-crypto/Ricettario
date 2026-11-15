@@ -48,3 +48,26 @@ section[data-excellence-list]:not(:has([data-excellence-position][hidden])) .pla
 .place-corpus-eccellenze .ingredient-excellence-recognition{display:inline-flex;align-items:center;vertical-align:middle}
 .place-corpus-eccellenze .ingredient-excellence-recognition img{display:inline-block;width:1.1rem;height:1.1rem;margin:0 0 0 .18rem;object-fit:contain;box-shadow:none;cursor:default}
 .place-corpus-eccellenze .place-excellence-origin{display:block;color:var(--muted);font-size:.82rem}
+
+.place-album-invitation {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.place-album-invitation img { display: block; width: 100%; height: auto; }
+.place-album-invitation figure { margin: 0; }
+@media (max-width: 600px) { .place-album-invitation { gap: .65rem; } }
+
+.place-exploration .place-content-card[href^="/fotografia/"]:not([href*="#"]):has(img),
+.place-album-more .place-content-card:has(img) {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 1fr);
+  column-gap: 1rem;
+  align-items: start;
+}
+.place-exploration .place-content-card[href^="/fotografia/"]:not([href*="#"]) img,
+.place-album-more .place-content-card img {
+  width: 100%;
+  height: auto;
+}

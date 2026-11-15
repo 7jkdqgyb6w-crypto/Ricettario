@@ -1,8 +1,8 @@
 {
   "albums": 165,
-  "explicit_covers": 12,
+  "explicit_covers": 15,
   "explicit_cover_references": 12,
-  "fallback_covers": 153,
+  "fallback_covers": 150,
   "missing_original_reference": [
     {
       "album_id": "album-001",
@@ -32,7 +32,7 @@
     {
       "album_id": "album-006",
       "slug": "006-ravenna-e-roma-2022",
-      "title": "Ravenna e Roma 2022"
+      "title": "Ravenna, Roma e Siena 2022"
     },
     {
       "album_id": "album-007",
@@ -775,7 +775,7 @@
       "album_id": "album-001",
       "slug": "001-cadore-estate-2022",
       "title": "Cadore - Estate 2022",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-002",
@@ -793,7 +793,7 @@
       "album_id": "album-004",
       "slug": "004-baska-krk-croazia-2022",
       "title": "Baska - Krk - Croazia 2022",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-005",
@@ -802,21 +802,9 @@
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
-      "album_id": "album-006",
-      "slug": "006-ravenna-e-roma-2022",
-      "title": "Ravenna e Roma 2022",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
       "album_id": "album-007",
       "slug": "007-manas-2021",
       "title": "Manas 2021",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-008",
-      "slug": "008-cadore-estate-2021",
-      "title": "Cadore - Estate 2021",
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
@@ -829,13 +817,7 @@
       "album_id": "album-010",
       "slug": "010-toscana-e-lazio-2021",
       "title": "Toscana e Lazio 2021",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-011",
-      "slug": "011-cadore-primavera-2021",
-      "title": "Cadore - Primavera 2021",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-012",

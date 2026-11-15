@@ -1,13 +1,13 @@
 {
   "versione": "CMS2-R18-103",
   "semantica_versione": "CMS2-R18-169",
-  "timestamp": "2026-10-05T12:51:07",
+  "timestamp": "2026-11-15T10:39:31",
   "root": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT",
   "search_data": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT\\indici\\search-data.json",
   "semantica": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\CMS\\ingredienti-semantica.json",
   "apply": true,
   "processed": 70,
-  "changed": 68,
+  "changed": 1,
   "missing_source": [],
   "no_structural_terms": [
     "antipastino-piemontese",
@@ -139,7 +139,7 @@
         "spaghetti",
         "farina"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "anatra-all-arancia",
@@ -212,7 +212,7 @@
         "sale",
         "fegato"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "anatra-in-salsa",
@@ -268,7 +268,7 @@
         "barbera",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "antipastino-piemontese",
@@ -326,7 +326,7 @@
         "sale",
         "limone"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "aringhe-in-terrina",
@@ -374,7 +374,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "arista-alla-birra",
@@ -426,7 +426,7 @@
         "cipolle",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "baccala-mantecato",
@@ -465,7 +465,7 @@
         "uova",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "bagna-cauda",
@@ -538,7 +538,7 @@
         "cavolfiore",
         "carote"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "battuta-di-manzo-alla-boscaiola",
@@ -577,7 +577,7 @@
         "sale",
         "patate"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "bigoli-in-salsa",
@@ -616,7 +616,7 @@
         "alici",
         "spaghetti"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "bollito-misto",
@@ -641,7 +641,7 @@
         "manzo",
         "maiale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "braciole-di-carne-di-cavallo",
@@ -698,7 +698,7 @@
         "sale",
         "pecorino"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "calamari-ripieni",
@@ -751,7 +751,7 @@
         "olive",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "cavolo-rosso-condito",
@@ -797,7 +797,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "choux-croute",
@@ -848,25 +848,72 @@
         "barbera",
         "senape"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "cous-cous-alla-trapanese",
       "titolo": "Cous cous alla trapanese",
       "fonte_semantica": "html-ingredienti",
       "ingredienti_usati": [
-        "Cous cous"
+        "Cous cous",
+        "Pesce da zuppa",
+        "Gamberi rossi",
+        "Calamari",
+        "Cozze",
+        "Vino bianco",
+        "Aglio",
+        "Carota",
+        "Concentrato di pomodoro",
+        "Zafferano",
+        "Zafferano",
+        "Sale",
+        "Pepe",
+        "Olio extra vergine d'oliva",
+        "Peperoncino"
       ],
       "termini_ricerca": [
         "semola grano duro",
-        "cous cous"
+        "cous cous",
+        "crostacei",
+        "prodotto fresco",
+        "gamberi",
+        "molluschi",
+        "calamari",
+        "cozze",
+        "verdure",
+        "ortaggi",
+        "carote",
+        "pomodori"
       ],
       "allergeni": [
-        "cereali contenenti glutine"
+        "cereali contenenti glutine",
+        "crostacei",
+        "molluschi"
       ],
-      "tag_accessori_esclusi": [],
+      "tag_accessori_esclusi": [
+        "vino",
+        "vino rosso",
+        "barbera",
+        "verdure",
+        "erbe aromatiche",
+        "aglio",
+        "spezie",
+        "olio",
+        "frutti",
+        "olive"
+      ],
       "regole_matchate": [
-        "cous cous"
+        "cous cous",
+        "gamberi",
+        "calamari",
+        "cozze",
+        "barbera",
+        "aglio",
+        "carote",
+        "pomodori",
+        "sale",
+        "olio",
+        "olive"
       ],
       "modificato": true
     },
@@ -912,7 +959,7 @@
         "zucchero",
         "limone"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "daube",
@@ -969,7 +1016,7 @@
         "sale",
         "bouquet garni"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "fegato-alla-veneziana",
@@ -1005,7 +1052,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "filettino-di-maiale",
@@ -1047,7 +1094,7 @@
         "olive",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "filetto-angus-alla-senape-di-digione",
@@ -1075,7 +1122,7 @@
         "senape",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "fusilli-carciofi-e-salmone",
@@ -1124,7 +1171,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "gigot-roti",
@@ -1165,7 +1212,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "gnocchetti-sardi-alla-urbaweb",
@@ -1229,7 +1276,7 @@
         "olio",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "gnocchi-con-le-trombette-dei-morti",
@@ -1259,7 +1306,7 @@
         "panna",
         "parmigiano reggiano igp"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "goulash-variante",
@@ -1328,7 +1375,7 @@
         "sale",
         "limone"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "madeleine",
@@ -1371,7 +1418,7 @@
         "limone",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "medaglioni-di-manzo-con-porcini",
@@ -1415,7 +1462,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "minestra-di-cavoli",
@@ -1442,7 +1489,7 @@
         "maiale",
         "patate"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "minestra-di-porri",
@@ -1479,7 +1526,7 @@
         "patate",
         "riso"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "orecchiette-baresi-alle-cime-di-rapa",
@@ -1525,7 +1572,7 @@
         "rape",
         "alici"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "paccheri-di-gragnano-igp-con-orata-pomodorini-capperi-e-zenzero",
@@ -1580,7 +1627,7 @@
         "olive",
         "prezzemolo"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pappa-con-il-pomodoro",
@@ -1622,7 +1669,7 @@
         "sedano",
         "farina"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pasta-al-ragu-di-triglie-e-al-succo-d-arancia",
@@ -1682,7 +1729,7 @@
         "olive",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pasta-con-i-broccoli",
@@ -1734,7 +1781,7 @@
         "olive",
         "pecorino"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pasta-con-le-melanzane",
@@ -1776,7 +1823,7 @@
         "sale",
         "prezzemolo"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pasta-con-le-sarde",
@@ -1839,7 +1886,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pasta-con-pesto-alla-siciliana",
@@ -1895,7 +1942,7 @@
         "capperi",
         "bottarga muggine"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pasta-e-fagioli",
@@ -1937,7 +1984,7 @@
         "maiale",
         "spaghetti"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "patatine",
@@ -1974,7 +2021,7 @@
         "prezzemolo",
         "aglio"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "pate-di-fegato",
@@ -2028,7 +2075,7 @@
         "prezzemolo",
         "marsala"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "penne-alla-cannata",
@@ -2086,7 +2133,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "penne-con-mazzancolle-alle-verdure",
@@ -2133,7 +2180,7 @@
         "zucchine",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "penne-con-zucchine",
@@ -2175,7 +2222,7 @@
         "aglio",
         "parmigiano reggiano igp"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "peperoni-alici-e-capperi",
@@ -2213,7 +2260,7 @@
         "olio",
         "olive"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "picaña",
@@ -2236,7 +2283,7 @@
         "picana",
         "aceto balsamico tradizionale modena dop"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "puree-di-sedano",
@@ -2288,7 +2335,7 @@
         "sale",
         "mandorla"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "ratatouille-variante",
@@ -2335,7 +2382,7 @@
         "prezzemolo",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "ribollita",
@@ -2385,7 +2432,7 @@
         "piselli",
         "sedano"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "riso-cozze-e-patate",
@@ -2440,7 +2487,7 @@
         "olive",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "roastbeef-arrosto-all-inglese",
@@ -2473,7 +2520,7 @@
         "sale",
         "prezzemolo"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "roux-brun",
@@ -2496,7 +2543,7 @@
         "panna",
         "farina"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "salsa-verde",
@@ -2550,7 +2597,7 @@
         "barbera",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "sarde-a-beccafico",
@@ -2612,7 +2659,7 @@
         "zucchero",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "sfogliata-pugliese",
@@ -2667,7 +2714,7 @@
         "capperi",
         "olio"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "soupe-au-pistou",
@@ -2744,7 +2791,7 @@
         "olive",
         "parmigiano reggiano igp"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "spaghetti-alla-bottarga",
@@ -2791,7 +2838,7 @@
         "farina",
         "prezzemolo"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "spaghetti-alla-puttanesca",
@@ -2844,7 +2891,7 @@
         "pomodori",
         "prezzemolo"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "straccetti-di-pollo-al-limone",
@@ -2882,7 +2929,7 @@
         "olive",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "straccetti-su-letto-di-porri-con-rucola-e-aceto-balsamico-di-modena",
@@ -2921,7 +2968,7 @@
         "olio",
         "sale"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "tagliate",
@@ -2941,7 +2988,7 @@
       "regole_matchate": [
         "fesa tacchino"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "tajin-mqualli",
@@ -3017,7 +3064,7 @@
         "aglio",
         "olio"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "tonno-alla-carlofortina",
@@ -3054,7 +3101,7 @@
         "barbera",
         "prezzemolo"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "tortino-di-alici",
@@ -3106,7 +3153,7 @@
         "prezzemolo",
         "limone"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "trancio-di-tonno-con-sesamo-provenzale",
@@ -3144,7 +3191,7 @@
         "sale",
         "limone"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "vitello-tonnato",
@@ -3204,7 +3251,7 @@
         "tonno",
         "capperi"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "zucchine-in-scapece",
@@ -3238,7 +3285,7 @@
         "barbera",
         "prezzemolo"
       ],
-      "modificato": true
+      "modificato": false
     },
     {
       "slug": "zuppa-di-legumi-con-funghi-settembrini-secchi",
@@ -3283,7 +3330,7 @@
         "maiale",
         "speck"
       ],
-      "modificato": true
+      "modificato": false
     }
   ],
   "nota": "R18-049 usa preferibilmente le tabelle Ingredienti reali delle ricette HTML; proposte-ricette resta fallback."

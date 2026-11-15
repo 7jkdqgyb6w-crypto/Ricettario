@@ -533,6 +533,7 @@
       "geography_id": "grignan",
       "recipe_anchor": null,
       "album_ids": [
+        "album-007",
         "album-156"
       ],
       "photography_url": "/fotografia/geografia/grignan/"
@@ -1104,6 +1105,8 @@
       "geography_id": "siena-comune",
       "recipe_anchor": null,
       "album_ids": [
+        "album-006",
+        "album-010",
         "album-100"
       ],
       "photography_url": "/fotografia/geografia/siena-comune/"
@@ -2261,6 +2264,48 @@
       "album_id": "album-006",
       "album_slug": "006-ravenna-e-roma-2022",
       "reference": {
+        "id": "medaglioni-di-manzo-con-porcini",
+        "kind": "ricetta",
+        "title": "Medaglioni di manzo con porcini",
+        "url": "/ricette/medaglioni-di-manzo-con-porcini/",
+        "geography": [
+          "italia-toscana"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-toscana",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Toscana / Provincia di Siena / Siena",
+      "right_path": "Italia / Toscana"
+    },
+    {
+      "album_id": "album-006",
+      "album_slug": "006-ravenna-e-roma-2022",
+      "reference": {
+        "id": "pappa-con-il-pomodoro",
+        "kind": "ricetta",
+        "title": "Pappa con il pomodoro",
+        "url": "/ricette/pappa-con-il-pomodoro/",
+        "geography": [
+          "italia-toscana"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-toscana",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Toscana / Provincia di Siena / Siena",
+      "right_path": "Italia / Toscana"
+    },
+    {
+      "album_id": "album-006",
+      "album_slug": "006-ravenna-e-roma-2022",
+      "reference": {
         "id": "pasta-con-i-broccoli",
         "kind": "ricetta",
         "title": "Pasta con i broccoli",
@@ -2298,6 +2343,27 @@
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
       "left_path": "Italia / Lazio / Provincia di Roma / Roma",
       "right_path": "Italia"
+    },
+    {
+      "album_id": "album-006",
+      "album_slug": "006-ravenna-e-roma-2022",
+      "reference": {
+        "id": "ribollita",
+        "kind": "ricetta",
+        "title": "Ribollita",
+        "url": "/ricette/ribollita/",
+        "geography": [
+          "italia-toscana"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-toscana",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Toscana / Provincia di Siena / Siena",
+      "right_path": "Italia / Toscana"
     },
     {
       "album_id": "album-006",
@@ -2968,7 +3034,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Veneto"
     },
     {
@@ -2989,7 +3055,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Piemonte"
     },
     {
@@ -3010,7 +3076,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Veneto"
     },
     {
@@ -3031,7 +3097,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Campania"
     },
     {
@@ -3052,7 +3118,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Piemonte"
     },
     {
@@ -3073,7 +3139,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Veneto"
     },
     {
@@ -3094,7 +3160,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Puglia"
     },
     {
@@ -3115,7 +3181,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Puglia"
     },
     {
@@ -3136,7 +3202,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia"
     },
     {
@@ -3157,7 +3223,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Veneto"
     },
     {
@@ -3172,13 +3238,13 @@
           "italia-toscana"
         ]
       },
-      "score": 100,
-      "relation": "stesso_termine",
+      "score": 80,
+      "relation": "piu_specifico",
       "common_id": "italia-toscana",
-      "automatic": true,
+      "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Toscana / Provincia di Siena / Siena",
       "right_path": "Italia / Toscana"
     },
     {
@@ -3199,7 +3265,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Sardegna"
     },
     {
@@ -3214,13 +3280,13 @@
           "italia-toscana"
         ]
       },
-      "score": 100,
-      "relation": "stesso_termine",
+      "score": 80,
+      "relation": "piu_specifico",
       "common_id": "italia-toscana",
-      "automatic": true,
+      "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Toscana / Provincia di Siena / Siena",
       "right_path": "Italia / Toscana"
     },
     {
@@ -3241,7 +3307,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Sicilia"
     },
     {
@@ -3283,7 +3349,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Veneto"
     },
     {
@@ -3304,7 +3370,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Sicilia"
     },
     {
@@ -3325,7 +3391,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Veneto"
     },
     {
@@ -3346,7 +3412,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Veneto"
     },
     {
@@ -3367,7 +3433,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia"
     },
     {
@@ -3382,13 +3448,13 @@
           "italia-toscana"
         ]
       },
-      "score": 100,
-      "relation": "stesso_termine",
+      "score": 80,
+      "relation": "piu_specifico",
       "common_id": "italia-toscana",
-      "automatic": true,
+      "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Toscana / Provincia di Siena / Siena",
       "right_path": "Italia / Toscana"
     },
     {
@@ -3409,7 +3475,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Piemonte"
     },
     {
@@ -3430,7 +3496,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Sicilia"
     },
     {
@@ -3451,7 +3517,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Puglia"
     },
     {
@@ -3472,7 +3538,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Sicilia"
     },
     {
@@ -3493,7 +3559,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia"
     },
     {
@@ -3514,7 +3580,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia"
     },
     {
@@ -3535,7 +3601,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia"
     },
     {
@@ -3577,7 +3643,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia / Piemonte"
     },
     {
@@ -3598,7 +3664,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Toscana",
+      "left_path": "Italia / Lazio",
       "right_path": "Italia"
     },
     {

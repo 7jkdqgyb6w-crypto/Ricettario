@@ -4,19 +4,19 @@
   "recipes": 70,
   "changed_files": [],
   "totals": {
-    "rows": 593,
+    "rows": 607,
     "added": 0,
     "updated": 0,
-    "correct": 494,
-    "excluded": 97,
+    "correct": 507,
+    "excluded": 98,
     "empty": 2
   },
   "details": [],
   "audit": {
     "totals": {
-      "rows": 593,
-      "linked": 494,
-      "excluded": 97,
+      "rows": 607,
+      "linked": 507,
+      "excluded": 98,
       "missing": 0,
       "wrong": 0,
       "empty": 2
@@ -24,8 +24,8 @@
     "issues": []
   },
   "target_audit": {
-    "links": 498,
-    "anchors": 224,
+    "links": 511,
+    "anchors": 227,
     "missing": [],
     "duplicate_ids": []
   }

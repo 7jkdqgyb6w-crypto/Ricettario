@@ -563,6 +563,12 @@
       "../foto/indici/ingredienti/gallina/qr-code.png"
     ]
   },
+  "gamberi-rossi": {
+    "titolo": "Gamberi Rossi",
+    "immagini": [
+      "../foto/indici/ingredienti/gamberi-rossi/qr-code.png"
+    ]
+  },
   "girello-di-vitello-intero": {
     "titolo": "Girello Di Vitello Intero",
     "immagini": [
@@ -1175,6 +1181,12 @@
       "../foto/indici/ingredienti/peperoni-gialli-e-rossi/qr-code.png"
     ]
   },
+  "pesce-da-zuppa": {
+    "titolo": "Pesce Da Zuppa",
+    "immagini": [
+      "../foto/indici/ingredienti/pesce-da-zuppa/qr-code.png"
+    ]
+  },
   "pesce-spada-affumicato": {
     "titolo": "Pesce Spada Affumicato",
     "immagini": [
@@ -1526,6 +1538,12 @@
     "titolo": "Uva Sultanina",
     "immagini": [
       "../foto/indici/ingredienti/uva-sultanina/qr-code.png"
+    ]
+  },
+  "vino-bianco": {
+    "titolo": "Vino Bianco",
+    "immagini": [
+      "../foto/indici/ingredienti/vino-bianco/qr-code.png"
     ]
   },
   "vino-bianco-molto-secco": {

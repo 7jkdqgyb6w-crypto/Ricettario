@@ -4,10 +4,10 @@
   "root": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT",
   "site_base_url": "https://ricette.pierre.piccotti.it",
   "mode": "APPLY",
-  "created_at": "2026-09-10T20:16:17",
+  "created_at": "2026-11-15T10:42:38",
   "counts": {
-    "UNCHANGED": 4,
-    "UPDATED": 77
+    "UNCHANGED": 3,
+    "UPDATED": 78
   },
   "results": [
     {
@@ -18,9 +18,12 @@
     },
     {
       "path": "informativa.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/informativa.html",
-      "description": "Informativa del sito Ricette (e altro) di Pierre."
+      "description": "Informativa del sito Ricette (e altro) di Pierre.",
+      "notes": [
+        "aggiornato meta description"
+      ]
     },
     {
       "path": "scrivimi.html",
@@ -73,10 +76,10 @@
       "path": "indici\\geografia.html",
       "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/indici/geografia.html",
-      "description": "Geografia - Ricette (e altro) di Pierre del ricettario personale Ricette (e altro) di Pierre.",
+      "description": "Geografia del ricettario personale Ricette (e altro) di Pierre.",
       "notes": [
         "aggiornato canonical",
-        "aggiunto meta description",
+        "aggiornato meta description",
         "aggiunto og:url"
       ]
     },
@@ -121,7 +124,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/anatra-all-arancia/",
       "description": "Anatra all'arancia. Questa ricetta proviene da appunti da un ricettario di mia nonna. Con il tempo ho cercato di alleggerirla... ma i miracoli non sono…",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -166,7 +169,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/arista-alla-birra/",
       "description": "Arista alla birra. Questa ricetta mi arriva da Nicola (NdC). È una di quelle preparazioni che richiedono tempo più che tecnica: la carne cuoce lentamente…",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -175,7 +178,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/baccala-mantecato/",
       "description": "Baccalà mantecato. A Venezia ho lavorato per molti anni. Di immagini ne sono rimaste poche.",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -247,25 +250,25 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/choux-croute/",
       "description": "Choux croute. Piatto tradizionale alsaziano, come peraltro è la famiglia di mia nonna. A differenza della cucina austriaca o altoatesina, i crauti in…",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
       "path": "ricette\\cous-cous-alla-trapanese\\index.html",
       "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/ricette/cous-cous-alla-trapanese/",
-      "description": "Cous cous alla trapanese. Questo è un piatto che sto ancora cercando di mettere a fuoco.",
+      "description": "Cous cous alla trapanese. Il cous cous di pesce racconta i rapporti antichi fra la Sicilia occidentale e le coste del Nord Africa. A Trapani il brodo di…",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
       "path": "ricette\\crepes\\index.html",
       "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/ricette/crepes/",
-      "description": "Crêpes. Sì, certo: Bretagna e Normandia. Luce, vento, nuvole basse che sembrano uscire da un quadro di Magritte, quasi da toccare.",
+      "description": "Crêpes. Sì, certo: Bretagna e Normandia . Luce, vento, nuvole basse che sembrano uscire da un quadro di Magritte, quasi da toccare.",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -274,7 +277,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/daube/",
       "description": "Daube. Potrebbe sembrare uno spezzatino, ma non lo è.",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -290,8 +293,9 @@
       "path": "ricette\\filettino-di-maiale\\index.html",
       "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/ricette/filettino-di-maiale/",
-      "description": "Filettin o di maiale. Hvar ci sono stato diverse volte. Una volta era poco conosciuta; oggi, forse considerata tra le isole più belle del Mediterraneo…",
+      "description": "Filettino di maiale. Hvar ci sono stato diverse volte. Una volta era poco conosciuta; oggi, forse considerata tra le isole più belle del Mediterraneo, ha…",
       "notes": [
+        "aggiornato meta description",
         "aggiornato json-ld"
       ]
     },
@@ -337,7 +341,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/gnocchi-con-le-trombette-dei-morti/",
       "description": "Gnocchi con le trombette dei morti. Un piatto velocissimo, quasi improvvisato.",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -346,7 +350,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/goulash-variante/",
       "description": "Gulash (variante). Questa versione della ricetta del Gulasch non è la ricetta tradizionale originale ungherese o tirolese. E' una mia interpretazione che…",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -400,7 +404,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/paccheri-di-gragnano-igp-con-orata-pomodorini-capperi-e-zenzero/",
       "description": "Paccheri di Gragnano IGP con orata, pomodorini, capperi e zenzero. Un gennaio piovoso, uscendo dalla Centrale Montemartini (notevole) in Roma, in via…",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
@@ -625,7 +629,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/soupe-au-pistou/",
       "description": "Soupe au pistou. Piatto tradizionale provenzale che si gusta nelle serate estive. Si, anche se caldo. Ma in fondo anche in Piemonte il minestrone si…",
       "notes": [
-        "aggiunto json-ld"
+        "aggiornato json-ld"
       ]
     },
     {
@@ -706,7 +710,7 @@
       "canonical": "https://ricette.pierre.piccotti.it/ricette/trancio-di-tonno-con-sesamo-provenzale/",
       "description": "Trancio di tonno con sesamo provenzale. Il trancio di tonno con sesamo provenzale è un secondo piatto di pesce raffinato e veloce. Prevede un trancio di…",
       "notes": [
-        "aggiornato json-ld"
+        "aggiunto json-ld"
       ]
     },
     {
