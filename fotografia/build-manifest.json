@@ -1,7 +1,7 @@
 {
   "preview": false,
-  "albums": 165,
-  "photos": 7472,
+  "albums": 166,
+  "photos": 7477,
   "files": [
     "fotografia/index.html",
     "fotografia/cronologia/index.html",
@@ -330,7 +330,8 @@
     "fotografia/161-iuav-ex-cotonificio/index.html",
     "fotografia/164-arles-e-camargue/index.html",
     "fotografia/165-traversata-del-monte-bianco/index.html",
-    "fotografia/166-spagna-nordica/index.html"
+    "fotografia/166-spagna-nordica/index.html",
+    "fotografia/202-cap-ferrat/index.html"
   ],
   "assets": [
     "assets/covers/album-155.jpg",
@@ -344,7 +345,8 @@
     "assets/covers/album-163.jpg",
     "assets/covers/album-164.jpg",
     "assets/covers/album-165.jpg",
-    "assets/covers/album-166.jpg"
+    "assets/covers/album-166.jpg",
+    "assets/covers/album-202.jpg"
   ],
   "related_recipe_files": [],
   "cover_audit": "fotografia/cover-audit.json"

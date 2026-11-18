@@ -1,8 +1,8 @@
 {
-  "albums": 165,
-  "explicit_covers": 15,
-  "explicit_cover_references": 12,
-  "fallback_covers": 150,
+  "albums": 166,
+  "explicit_covers": 34,
+  "explicit_cover_references": 13,
+  "fallback_covers": 132,
   "missing_original_reference": [
     {
       "album_id": "album-001",
@@ -805,7 +805,7 @@
       "album_id": "album-007",
       "slug": "007-manas-2021",
       "title": "Manas 2021",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-009",
@@ -820,160 +820,58 @@
       "reason": "media.selection"
     },
     {
-      "album_id": "album-012",
-      "slug": "012-cadore-inverno-2021",
-      "title": "Cadore - Inverno 2021",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
       "album_id": "album-138",
       "slug": "138-usseaux-2021",
       "title": "Usseaux",
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
-      "album_id": "album-013",
-      "slug": "013-isola-d-elba-2020",
-      "title": "Isola d'Elba 2020",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
       "album_id": "album-014",
       "slug": "014-cadore-estate-2020",
       "title": "Cadore - Estate 2020",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-015",
-      "slug": "015-argentario-e-lazio-2020",
-      "title": "Argentario e Lazio 2020",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-016",
       "slug": "016-roma-2019",
       "title": "Roma 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-017",
       "slug": "017-cadore-estate-2019",
       "title": "Cadore - Estate 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-018",
       "slug": "018-vilnius-2019",
       "title": "Vilnius 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-019",
-      "slug": "019-riga-2019",
-      "title": "Riga 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-020",
-      "slug": "020-tallinn-2019",
-      "title": "Tallinn 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-021",
-      "slug": "021-helsinki-2019",
-      "title": "Helsinki 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-022",
-      "slug": "022-cadore-primavera-2019",
-      "title": "Cadore - Primavera 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-023",
-      "slug": "023-vienna-2019",
-      "title": "Vienna 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-024",
       "slug": "024-cadore-inverno-2019",
       "title": "Cadore - Inverno 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-025",
-      "slug": "025-salisburgo-2019",
-      "title": "Salisburgo 2019",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-026",
-      "slug": "026-borgogna-2018",
-      "title": "Borgogna 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-027",
       "slug": "027-drome-2018",
       "title": "Drome 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-028",
-      "slug": "028-porquerolle-2018",
-      "title": "Porquerolle 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-029",
-      "slug": "029-cadore-estate-2018",
-      "title": "Cadore - Estate 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-030",
-      "slug": "030-praga-2018",
-      "title": "Praga 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-031",
-      "slug": "031-capraia-2018",
-      "title": "Capraia 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-032",
       "slug": "032-cadore-primavera-2018",
       "title": "Cadore - Primavera 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-033",
-      "slug": "033-cadore-inverno-2018",
-      "title": "Cadore - Inverno 2018",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-034",
-      "slug": "034-scozia-2017",
-      "title": "Scozia 2017",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-035",
-      "slug": "035-viaggio-in-croazia-2017",
-      "title": "Viaggio in Croazia 2017",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-036",
       "slug": "036-2016-zara-e-dugj-otok",
       "title": "2016 Zara e Dugj Otok",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-154",
@@ -985,25 +883,19 @@
       "album_id": "album-037",
       "slug": "037-romania-2015",
       "title": "Romania 2015",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-038",
       "slug": "038-romania-2014",
       "title": "Romania 2014",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-039",
-      "slug": "039-anterselva-2014",
-      "title": "Anterselva 2014",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-040",
       "slug": "040-cassis-e-marseille-2014",
       "title": "Cassis e Marseille 2014",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-041",

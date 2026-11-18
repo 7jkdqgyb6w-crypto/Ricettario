@@ -684,6 +684,10 @@
       "recipe_anchor": null,
       "album_ids": [
         "album-008",
+        "album-012",
+        "album-014",
+        "album-029",
+        "album-032",
         "album-046"
       ],
       "photography_url": "/fotografia/geografia/lozzo-di-cadore/"
@@ -740,7 +744,8 @@
       "geography_id": "manas",
       "recipe_anchor": null,
       "album_ids": [
-        "album-007"
+        "album-007",
+        "album-027"
       ],
       "photography_url": "/fotografia/geografia/manas/"
     },
@@ -748,6 +753,7 @@
       "geography_id": "maremma",
       "recipe_anchor": null,
       "album_ids": [
+        "album-015",
         "album-135"
       ],
       "photography_url": "/fotografia/geografia/maremma/"
@@ -907,6 +913,7 @@
       "geography_id": "falzarego",
       "recipe_anchor": null,
       "album_ids": [
+        "album-024",
         "album-081"
       ],
       "photography_url": "/fotografia/geografia/falzarego/"
@@ -1139,6 +1146,7 @@
       "geography_id": "suzette",
       "recipe_anchor": null,
       "album_ids": [
+        "album-007",
         "album-157"
       ],
       "photography_url": "/fotografia/geografia/suzette/"
@@ -2482,13 +2490,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2503,13 +2511,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2545,13 +2553,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2566,13 +2574,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2587,13 +2595,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2608,13 +2616,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2629,13 +2637,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2650,13 +2658,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -2692,13 +2700,13 @@
           "francia"
         ]
       },
-      "score": 70,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
       "right_path": "Francia"
     },
     {
@@ -3958,7 +3966,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -3979,7 +3987,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4000,7 +4008,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4021,7 +4029,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4042,7 +4050,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4063,7 +4071,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4084,7 +4092,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4105,7 +4113,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4126,7 +4134,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4147,7 +4155,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4168,7 +4176,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4189,7 +4197,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4210,7 +4218,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4630,7 +4638,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4651,7 +4659,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4672,7 +4680,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4693,7 +4701,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4714,7 +4722,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4735,7 +4743,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4756,7 +4764,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4777,7 +4785,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -4798,7 +4806,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4819,7 +4827,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4840,7 +4848,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4861,7 +4869,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -4882,7 +4890,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -5107,13 +5115,13 @@
           "italia-toscana"
         ]
       },
-      "score": 70,
-      "relation": "antenato_comune",
-      "common_id": "italia",
-      "automatic": false,
-      "automatic_eligible": false,
-      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Lazio",
+      "score": 90,
+      "relation": "piu_specifico",
+      "common_id": "italia-toscana",
+      "automatic": true,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Toscana / Maremma",
       "right_path": "Italia / Toscana"
     },
     {
@@ -5149,13 +5157,13 @@
           "italia-toscana"
         ]
       },
-      "score": 70,
-      "relation": "antenato_comune",
-      "common_id": "italia",
-      "automatic": false,
-      "automatic_eligible": false,
-      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Lazio",
+      "score": 90,
+      "relation": "piu_specifico",
+      "common_id": "italia-toscana",
+      "automatic": true,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Toscana / Maremma",
       "right_path": "Italia / Toscana"
     },
     {
@@ -5317,13 +5325,13 @@
           "italia-toscana"
         ]
       },
-      "score": 70,
-      "relation": "antenato_comune",
-      "common_id": "italia",
-      "automatic": false,
-      "automatic_eligible": false,
-      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Lazio",
+      "score": 90,
+      "relation": "piu_specifico",
+      "common_id": "italia-toscana",
+      "automatic": true,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Toscana / Maremma",
       "right_path": "Italia / Toscana"
     },
     {
@@ -6892,13 +6900,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -6913,13 +6921,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -6934,13 +6942,13 @@
           "francia-provenza"
         ]
       },
-      "score": 90,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia-provenza",
-      "automatic": true,
+      "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia / Provenza"
     },
     {
@@ -6955,13 +6963,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -6976,13 +6984,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -6997,13 +7005,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -7018,13 +7026,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -7039,13 +7047,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -7060,13 +7068,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -7081,13 +7089,13 @@
           "francia-provenza"
         ]
       },
-      "score": 90,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia-provenza",
-      "automatic": true,
+      "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia / Provenza"
     },
     {
@@ -7102,13 +7110,13 @@
           "francia"
         ]
       },
-      "score": 80,
+      "score": 70,
       "relation": "piu_specifico",
       "common_id": "francia",
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia"
     },
     {
@@ -7123,13 +7131,13 @@
           "francia-provenza"
         ]
       },
-      "score": 90,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia-provenza",
-      "automatic": true,
+      "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia / Provenza"
     },
     {
@@ -7144,13 +7152,13 @@
           "francia-provenza"
         ]
       },
-      "score": 90,
+      "score": 80,
       "relation": "piu_specifico",
       "common_id": "francia-provenza",
-      "automatic": true,
+      "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Francia / Provenza / Drôme provençale",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
       "right_path": "Francia / Provenza"
     },
     {
@@ -7444,7 +7452,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7465,7 +7473,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7486,7 +7494,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7507,7 +7515,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -7528,7 +7536,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7549,7 +7557,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7570,7 +7578,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7591,7 +7599,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7612,7 +7620,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -7633,7 +7641,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -7654,7 +7662,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -7675,7 +7683,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -7696,7 +7704,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -7906,7 +7914,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7927,7 +7935,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7948,7 +7956,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -7969,7 +7977,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -7990,7 +7998,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -8011,7 +8019,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -8032,7 +8040,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -8053,7 +8061,7 @@
       "automatic": false,
       "automatic_eligible": true,
       "eligibility_reason": "",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia / Veneto"
     },
     {
@@ -8074,7 +8082,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -8095,7 +8103,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -8116,7 +8124,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -8137,7 +8145,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
@@ -8158,7 +8166,7 @@
       "automatic": false,
       "automatic_eligible": false,
       "eligibility_reason": "Ambito troppo generale: solo suggerimento",
-      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
       "right_path": "Italia"
     },
     {
