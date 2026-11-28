@@ -1,8 +1,8 @@
 {
-  "albums": 166,
-  "explicit_covers": 34,
-  "explicit_cover_references": 13,
-  "fallback_covers": 132,
+  "albums": 267,
+  "explicit_covers": 51,
+  "explicit_cover_references": 115,
+  "fallback_covers": 216,
   "missing_original_reference": [
     {
       "album_id": "album-001",
@@ -732,7 +732,7 @@
     {
       "album_id": "album-132",
       "slug": "132-mestre-1984",
-      "title": "Mestre 1984"
+      "title": "Mestre-USA 1984"
     },
     {
       "album_id": "album-133",
@@ -753,11 +753,6 @@
       "album_id": "album-136",
       "slug": "136-irpinia-terremoto-1980",
       "title": "Irpinia Terremoto 1980"
-    },
-    {
-      "album_id": "album-046",
-      "slug": "046-casa-zanetti-lozzo-di-cadore",
-      "title": "Casa Zanetti (Lozzo di Cadore)"
     },
     {
       "album_id": "album-093",
@@ -820,10 +815,10 @@
       "reason": "media.selection"
     },
     {
-      "album_id": "album-138",
-      "slug": "138-usseaux-2021",
-      "title": "Usseaux",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "album_id": "album-157",
+      "slug": "157-chateau-redortier",
+      "title": "Chateau Redortier",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-014",
@@ -856,6 +851,12 @@
       "reason": "media.selection"
     },
     {
+      "album_id": "album-180",
+      "slug": "180-proteo",
+      "title": "Proteo",
+      "reason": "media.selection"
+    },
+    {
       "album_id": "album-027",
       "slug": "027-drome-2018",
       "title": "Drome 2018",
@@ -865,6 +866,18 @@
       "album_id": "album-032",
       "slug": "032-cadore-primavera-2018",
       "title": "Cadore - Primavera 2018",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-172",
+      "slug": "172-croazia-2017-01-06-07-2017",
+      "title": "Croazia 2017 (01-06/07/2017)",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-173",
+      "slug": "173-croazia-2017-25-30-06-2017",
+      "title": "Croazia 2017 (25-30/06/2017)",
       "reason": "media.selection"
     },
     {
@@ -880,15 +893,9 @@
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
-      "album_id": "album-037",
-      "slug": "037-romania-2015",
-      "title": "Romania 2015",
-      "reason": "media.selection"
-    },
-    {
-      "album_id": "album-038",
-      "slug": "038-romania-2014",
-      "title": "Romania 2014",
+      "album_id": "album-158",
+      "slug": "158-crete-senesi-san-donato-san-giminiano-pienza-buonconvento-e-altri-luoghi-limitrofi",
+      "title": "Crete senesi, San Donato, San Giminiano, Pienza, Buonconvento e altri luoghi limitrofi",
       "reason": "media.selection"
     },
     {
@@ -904,22 +911,34 @@
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
-      "album_id": "album-043",
-      "slug": "043-parigi-2014",
-      "title": "Parigi 2014",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "album_id": "album-251",
+      "slug": "251-sebes-chiesa-ortodossa-2014",
+      "title": "Sebes, chiesa ortodossa 2014",
+      "reason": "media.selection"
     },
     {
-      "album_id": "album-044",
-      "slug": "044-bled-2014",
-      "title": "Bled 2014",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "album_id": "album-252",
+      "slug": "252-sibiu-2014",
+      "title": "Sibiu 2014",
+      "reason": "media.selection"
     },
     {
-      "album_id": "album-045",
-      "slug": "045-cadore-2013-2014",
-      "title": "Cadore 2013-2014",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "album_id": "album-257",
+      "slug": "257-toscana-2014",
+      "title": "Toscana 2014",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-266",
+      "slug": "266-val-venosta-e-bernina-2014",
+      "title": "Val Venosta e Bernina 2014",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-269",
+      "slug": "269-val-zoldana-2014",
+      "title": "Val Zoldana 2014",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-047",
@@ -937,43 +956,25 @@
       "album_id": "album-049",
       "slug": "049-drome-e-montpellier-2013",
       "title": "Drome e Montpellier 2013",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-050",
-      "slug": "050-valle-aurina-2013",
-      "title": "Valle Aurina 2013",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-042",
       "slug": "042-portogallo-2012",
       "title": "Portogallo 2012",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-051",
-      "slug": "051-vienna-2012",
-      "title": "Vienna 2012",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-052",
       "slug": "052-drome-2012",
       "title": "Drome 2012",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-053",
       "slug": "053-amsterdam-2012",
       "title": "Amsterdam 2012",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-054",
-      "slug": "054-lubiana-2012",
-      "title": "Lubiana 2012",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-150",
@@ -988,16 +989,10 @@
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
-      "album_id": "album-055",
-      "slug": "055-bacellona-2011",
-      "title": "Bacellona 2011",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-056",
-      "slug": "056-berlino-2011",
-      "title": "Berlino 2011",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "album_id": "album-238",
+      "slug": "238-planpinceux-2012",
+      "title": "Planpinceux 2012",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-057",
@@ -1015,12 +1010,6 @@
       "album_id": "album-058",
       "slug": "058-paesaggi-au-2009",
       "title": "Paesaggi (AU) 2009",
-      "reason": "manifest.first_photo.temporary_fallback"
-    },
-    {
-      "album_id": "album-059",
-      "slug": "059-perth-au-2009",
-      "title": "Perth (AU) 2009",
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
@@ -1099,13 +1088,31 @@
       "album_id": "album-072",
       "slug": "072-vanoi-etc-2009",
       "title": "Vanoi, etc. 2009",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-073",
       "slug": "073-triglav-2009",
       "title": "Triglav 2009",
       "reason": "manifest.first_photo.temporary_fallback"
+    },
+    {
+      "album_id": "album-177",
+      "slug": "177-litchfield-au-2009",
+      "title": "Litchfield (AU) 2009",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-192",
+      "slug": "192-alzaia-sul-sile-2009",
+      "title": "Alzaia sul Sile 2009",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-201",
+      "slug": "201-caorle-2009",
+      "title": "Caorle 2009",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-074",
@@ -1117,7 +1124,7 @@
       "album_id": "album-075",
       "slug": "075-festa-della-salute-2008",
       "title": "Festa della Salute 2008",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-076",
@@ -1177,13 +1184,13 @@
       "album_id": "album-085",
       "slug": "085-dalmazia",
       "title": "Dalmazia",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-086",
       "slug": "086-drome-2007",
       "title": "Drome 2007",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-087",
@@ -1258,16 +1265,52 @@
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
+      "album_id": "album-167",
+      "slug": "167-berlino-2007",
+      "title": "Berlino 2007",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-174",
+      "slug": "174-duino-2007",
+      "title": "Duino 2007",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-175",
+      "slug": "175-follina-2007",
+      "title": "Follina 2007",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-178",
+      "slug": "178-parigi",
+      "title": "Parigi",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-181",
+      "slug": "181-trieste-2007",
+      "title": "Trieste 2007",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-232",
+      "slug": "232-meudon",
+      "title": "Meudon",
+      "reason": "media.selection"
+    },
+    {
       "album_id": "album-099",
       "slug": "099-zortea-2006",
       "title": "Zortea 2006",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-100",
       "slug": "100-siena-e-castello-di-tocchi-2006",
       "title": "Siena e Castello di Tocchi 2006",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-101",
@@ -1285,7 +1328,7 @@
       "album_id": "album-103",
       "slug": "103-opcina-e-dubrovnik-hr-2006",
       "title": "Ston e Dubrovnik HR 2006",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-104",
@@ -1327,13 +1370,13 @@
       "album_id": "album-141",
       "slug": "141-weekend-a-braies-e-dobbiaco-2004",
       "title": "Weekend a Braies e Dobbiaco 2004",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-142",
       "slug": "142-weekend-a-curon-venosta-e-stelvio-2004",
       "title": "Weekend a Curon Venosta e Stelvio 2004",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-108",
@@ -1363,7 +1406,7 @@
       "album_id": "album-143",
       "slug": "143-viaggio-a-alghero-2002",
       "title": "Viaggio a Alghero 2002",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-144",
@@ -1375,7 +1418,13 @@
       "album_id": "album-146",
       "slug": "146-parigi-2002",
       "title": "Parigi 2002",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-207",
+      "slug": "207-drome",
+      "title": "Drome",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-147",
@@ -1411,7 +1460,7 @@
       "album_id": "album-114",
       "slug": "114-isola-di-lussino-hr-1989",
       "title": "Isola di Lussino HR 1989",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
       "album_id": "album-115",
@@ -1486,10 +1535,10 @@
       "reason": "manifest.first_photo.temporary_fallback"
     },
     {
-      "album_id": "album-127",
-      "slug": "127-rifugio-selleries-1986",
-      "title": "Rifugio Selleries 1986",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "album_id": "album-176",
+      "slug": "176-hvar",
+      "title": "Hvar",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-128",
@@ -1518,8 +1567,8 @@
     {
       "album_id": "album-132",
       "slug": "132-mestre-1984",
-      "title": "Mestre 1984",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "title": "Mestre-USA 1984",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-133",
@@ -1543,13 +1592,13 @@
       "album_id": "album-136",
       "slug": "136-irpinia-terremoto-1980",
       "title": "Irpinia Terremoto 1980",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
     },
     {
-      "album_id": "album-046",
-      "slug": "046-casa-zanetti-lozzo-di-cadore",
-      "title": "Casa Zanetti (Lozzo di Cadore)",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "album_id": "album-159",
+      "slug": "159-modica",
+      "title": "Modica",
+      "reason": "media.selection"
     },
     {
       "album_id": "album-093",
@@ -1561,7 +1610,457 @@
       "album_id": "album-137",
       "slug": "137-fino-al-1970-1970",
       "title": "Fino al 1970 1970",
-      "reason": "manifest.first_photo.temporary_fallback"
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-179",
+      "slug": "179-porcini",
+      "title": "Porcini",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-182",
+      "slug": "182-5-torri",
+      "title": "5 Torri",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-183",
+      "slug": "183-alpe-di-siusi",
+      "title": "Alpe di Siusi",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-184",
+      "slug": "184-alpe-di-siusi",
+      "title": "Alpe di Siusi",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-185",
+      "slug": "185-alpe-di-siusi",
+      "title": "Alpe di Siusi",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-186",
+      "slug": "186-alpe-siusi",
+      "title": "Alpe Siusi",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-187",
+      "slug": "187-alpi-cozie",
+      "title": "Alpi Cozie",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-188",
+      "slug": "188-alta-loira-le-puy",
+      "title": "Alta Loira Le-Puy",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-189",
+      "slug": "189-alto-adige",
+      "title": "Alto Adige",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-191",
+      "slug": "191-alto-adige-burgusio",
+      "title": "Alto Adige Burgusio",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-193",
+      "slug": "193-amsterdam",
+      "title": "Amsterdam",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-194",
+      "slug": "194-ardeche",
+      "title": "Ardeche",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-195",
+      "slug": "195-arsenale-di-venezia",
+      "title": "Arsenale di Venezia",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-196",
+      "slug": "196-berlino",
+      "title": "Berlino",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-197",
+      "slug": "197-borca-di-cadore",
+      "title": "Borca di Cadore",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-199",
+      "slug": "199-canal-s-martin-a-parigi",
+      "title": "Canal S. Martin a Parigi",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-200",
+      "slug": "200-canal-san-bovo",
+      "title": "Canal San Bovo",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-203",
+      "slug": "203-carezza",
+      "title": "Carezza",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-205",
+      "slug": "205-cividale-del-friuli",
+      "title": "Cividale del Friuli",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-206",
+      "slug": "206-delta-del-po",
+      "title": "Delta del Po",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-208",
+      "slug": "208-drome",
+      "title": "Drome",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-209",
+      "slug": "209-drome",
+      "title": "Drome",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-210",
+      "slug": "210-dubrovnik",
+      "title": "Dubrovnik",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-211",
+      "slug": "211-forcella-cibiana",
+      "title": "Forcella Cibiana",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-212",
+      "slug": "212-giardini-di-versailles",
+      "title": "Giardini di Versailles",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-213",
+      "slug": "213-gijon",
+      "title": "Gijon",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-214",
+      "slug": "214-grande-arche",
+      "title": "Grande Arche",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-215",
+      "slug": "215-hvar",
+      "title": "Hvar",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-216",
+      "slug": "216-hvar",
+      "title": "Hvar",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-217",
+      "slug": "217-incendio-mulino-stucky",
+      "title": "Incendio Mulino Stucky",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-218",
+      "slug": "218-ischia",
+      "title": "Ischia",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-219",
+      "slug": "219-isola-d-ischia",
+      "title": "Isola d'Ischia",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-220",
+      "slug": "220-isola-di-capraia",
+      "title": "Isola di Capraia",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-221",
+      "slug": "221-isola-di-capraia",
+      "title": "Isola di Capraia",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-222",
+      "slug": "222-isola-di-lussino",
+      "title": "Isola di Lussino",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-223",
+      "slug": "223-isola-di-rab",
+      "title": "Isola di Rab",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-224",
+      "slug": "224-krk",
+      "title": "Krk",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-225",
+      "slug": "225-lago-calaita",
+      "title": "Lago Calaita",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-226",
+      "slug": "226-lago-serre-poncon",
+      "title": "Lago Serre Poncon",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-227",
+      "slug": "227-londra",
+      "title": "Londra",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-228",
+      "slug": "228-londra",
+      "title": "Londra",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-230",
+      "slug": "230-marmolada",
+      "title": "Marmolada",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-231",
+      "slug": "231-mestre-neve",
+      "title": "Mestre Neve",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-233",
+      "slug": "233-modica",
+      "title": "Modica",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-234",
+      "slug": "234-napoli",
+      "title": "Napoli",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-235",
+      "slug": "235-palermo",
+      "title": "Palermo",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-236",
+      "slug": "236-parigi",
+      "title": "Parigi",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-237",
+      "slug": "237-passo-monte-croce",
+      "title": "Passo Monte Croce",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-239",
+      "slug": "239-plitvice",
+      "title": "Plitvice",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-240",
+      "slug": "240-pont-du-gard",
+      "title": "Pont du Gard",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-241",
+      "slug": "241-prato-piazza",
+      "title": "Prato Piazza",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-242",
+      "slug": "242-provenza",
+      "title": "Provenza",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-243",
+      "slug": "243-provenza",
+      "title": "Provenza",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-244",
+      "slug": "244-ragusano",
+      "title": "Ragusano",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-245",
+      "slug": "245-riva-del-garda",
+      "title": "Riva del Garda",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-246",
+      "slug": "246-riviera-di-ponente",
+      "title": "Riviera di ponente",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-247",
+      "slug": "247-roma",
+      "title": "Roma",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-248",
+      "slug": "248-sabbioncello-ston",
+      "title": "Sabbioncello - Ston",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-249",
+      "slug": "249-san-lucano",
+      "title": "San Lucano",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-250",
+      "slug": "250-sassari",
+      "title": "Sassari",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-253",
+      "slug": "253-siena",
+      "title": "Siena",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-254",
+      "slug": "254-siviglia",
+      "title": "Siviglia",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-255",
+      "slug": "255-sotto-il-monviso",
+      "title": "Sotto il Monviso",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-256",
+      "slug": "256-tomba-brion",
+      "title": "Tomba Brion",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-258",
+      "slug": "258-trieste",
+      "title": "Trieste",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-259",
+      "slug": "259-triglav",
+      "title": "Triglav",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-260",
+      "slug": "260-umbria-e-alto-lazio",
+      "title": "Umbria e alto Lazio",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-262",
+      "slug": "262-val-pusteria",
+      "title": "Val Pusteria",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-263",
+      "slug": "263-val-venosta",
+      "title": "Val Venosta",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-264",
+      "slug": "264-val-venosta",
+      "title": "Val Venosta",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-265",
+      "slug": "265-val-venosta",
+      "title": "Val Venosta",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-267",
+      "slug": "267-val-veny",
+      "title": "Val Veny",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-268",
+      "slug": "268-val-zoldana",
+      "title": "Val Zoldana",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-270",
+      "slug": "270-vaux-le-vicompte",
+      "title": "Vaux le Vicompte",
+      "reason": "media.selection"
+    },
+    {
+      "album_id": "album-272",
+      "slug": "272-zortea",
+      "title": "Zortea",
+      "reason": "media.selection"
     }
   ]
 }

@@ -297,6 +297,10 @@ body .story-continue-group{
   grid-template-columns:minmax(0,1fr);
   gap:.9rem;
 }
+body .place-corpus-group[hidden],
+body .story-continue-group[hidden]{
+  display:none;
+}
 body .place-content-card:not(.place-content-card-text):has(img),
 body .story-item:has(img){
   display:grid;
