@@ -13,7 +13,7 @@
     "name": "Pierre Piccotti"
   },
   "cookTime": "PT30M",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-02",
   "description": "Gnocchetti sardi alla Urbaweb. Questa non è una mia ricetta.",
   "image": [
     "https://ricette.pierre.piccotti.it/foto/gnocchetti-sardi-alla-urbaweb/01.jpg",
@@ -88,12 +88,23 @@
 <meta content="Gnocchetti sardi alla Urbaweb. Questa non è una mia ricetta." name="description"/>
 <meta content="https://ricette.pierre.piccotti.it/ricette/gnocchetti-sardi-alla-urbaweb/" property="og:url"/>
 <link href="../../style.css" rel="stylesheet"/>
+<link href="../../foto/ui/site-navigation.css" rel="stylesheet"/>
+<link href="../../foto/ui/transversal-navigation.css" rel="stylesheet"/>
 <style id="recipe-layout-style">.recipe-page{
   max-width: 100%;
 }
 .recipe-page .recipe-content{
   width: 100%;
   max-width: min(100%, var(--reading));
+}
+.recipe-page .recipe-breadcrumb{
+  width:100%;
+  max-width:100%;
+  margin:0 0 1.25rem;
+  font-size:.92rem;
+}
+.recipe-page .recipe-breadcrumb a{
+  color:var(--link);
 }
 
 .recipe-page .recipe-content > h1{
@@ -137,7 +148,7 @@
 .site-header nav a{
   white-space:nowrap;
 }
-.site-header .recipe-nav-back{
+.site-header .recipe-back-link{
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -151,7 +162,7 @@
   position:relative;
   top:-2px;
 }
-.site-header .recipe-nav-back:hover{
+.site-header .recipe-back-link:hover{
   text-decoration:none;
 }
 .recipe-page .site-footer.recipe-footer{
@@ -326,7 +337,7 @@
     font-size:.88rem;
     letter-spacing:-.01em;
   }
-  .site-header .recipe-nav-back{
+  .site-header .recipe-back-link{
     width:20px;
     height:22px;
     font-size:18px;
@@ -355,8 +366,8 @@
 
 /* R18-068 — header, overlay ricerca e quick-meta unificati */
 .site-header nav{margin-left:auto;justify-content:flex-end;align-items:center;}
-.site-header .recipe-nav-back{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
-.site-header .recipe-nav-back:hover{text-decoration:none;}
+.site-header .recipe-back-link{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
+.site-header .recipe-back-link:hover{text-decoration:none;}
 .site-header .site-search-button.recipe-nav-search{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:.15rem .1rem;cursor:pointer;vertical-align:middle;text-decoration:none;flex:0 0 auto;}
 .site-header .site-search-button.recipe-nav-search svg{width:1.08em;height:1.08em;stroke:currentColor;stroke-width:2;fill:none;display:block;}
 .site-header .site-search-button.recipe-nav-search:hover{text-decoration:none;}
@@ -380,7 +391,7 @@
 .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
-@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-nav-back{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
+@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-back-link{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
 @media (max-width:640px){.recipe-search-dialog{top:4rem;right:1rem;left:1rem;width:auto;}}
 
 
@@ -480,12 +491,18 @@
 .ingredients-compact-table .recipe-table td:nth-child(1){min-width:10rem;}
 .ingredients-compact-table .recipe-table th:nth-child(4),
 .ingredients-compact-table .recipe-table td:nth-child(4){min-width:9rem;}
+.ingredients-compact-table .recipe-table th:nth-child(5),
+.ingredients-compact-table .recipe-table td:nth-child(5){min-width:8rem;}
 .recipe-page .ingredients-compact-table .recipe-table th:nth-child(4),
-.recipe-page .ingredients-compact-table .recipe-table td:nth-child(4){
+.recipe-page .ingredients-compact-table .recipe-table td:nth-child(4),
+.recipe-page .ingredients-compact-table .recipe-table th:nth-child(5),
+.recipe-page .ingredients-compact-table .recipe-table td:nth-child(5){
   display:none;
 }
 .ingredients-overlay .recipe-table th:nth-child(4),
-.ingredients-overlay .recipe-table td:nth-child(4){
+.ingredients-overlay .recipe-table td:nth-child(4),
+.ingredients-overlay .recipe-table th:nth-child(5),
+.ingredients-overlay .recipe-table td:nth-child(5){
   display:table-cell;
 }
 .recipe-table tr.ingredient-section-row td,
@@ -596,8 +613,7 @@
   .ingredients-overlay-tools{width:100%;justify-content:flex-start;}
   .shopping-list-item{padding:.85rem .7rem;}
   .shopping-list-item-text{font-size:1.12rem;}
-}
-</style>
+}</style>
 <style id="recipe-lightbox-style">.recipe-lightbox-overlay{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:2rem;z-index:9999;cursor:zoom-out;}
 .recipe-lightbox-overlay.is-hidden{display:none !important;}
 .recipe-lightbox-frame{max-width:96vw;max-height:96vh;display:flex;flex-direction:column;gap:.75rem;align-items:center;}
@@ -616,8 +632,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 .recipe-license-open:hover{text-decoration:underline !important;}
 .recipe-license-close{border:0 !important; background:transparent !important; font-size:28px !important; line-height:1 !important; cursor:pointer !important; color:#333 !important; padding:0 !important; margin:0 !important;}
 .recipe-license-frame{display:block !important; flex:1 1 auto !important; width:100% !important; height:100% !important; min-height:0 !important; border:0 !important; background:#fff !important;}</style>
-<link href="../../foto/ui/site-navigation.css" rel="stylesheet"/>
-<link href="/foto/ui/transversal-navigation.css" rel="stylesheet"/><style id="recipe-quick-meta-clean-style">/* R18-072 — quick-meta: nessun separatore testuale, solo ::after sui campi reali */
+<style id="recipe-quick-meta-clean-style">/* R18-072 — quick-meta: nessun separatore testuale, solo ::after sui campi reali */
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
 .recipe-quick-meta span.recipe-quick-meta-sep{display:none !important;}</style></head>
@@ -629,7 +644,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 <a aria-label="Torna indietro" class="recipe-back-link" href="../../indici/ricette.html" title="Torna indietro">←</a>
 <a href="../../indici/ingredienti.html" title="Indice degli ingredienti">Ingredienti</a>
 <a href="../../indici/fonti.html" title="Indice delle fonti">Fonti</a>
-<a href="../../geografia/" title="Indice geografico">Geografia</a>
+<a href="../../indici/geografia.html" title="Indice geografico">Geografia</a>
 <a href="../../approfondimenti/" title="Approfondimenti">Approfondimenti</a>
 <a href="../../fotografia/" title="Fotografia">Fotografia</a>
 <button aria-label="Cerca nel ricettario" class="site-search-button recipe-nav-search js-recipe-search-open" title="Cerca nel ricettario" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21"></path></svg></button>
@@ -638,28 +653,28 @@ main figure a[data-image-link] img{cursor:pointer;}
 <main class="recipe-page">
 <main class="recipe-page">
 <nav aria-label="Percorso" class="recipe-breadcrumb"><a href="../../indici/ricette.html">Ricette</a></nav>
-<div class="recipe-content"><h1>Gnocchetti sardi alla Urbaweb</h1><section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#primi">Primi</a></span></div><div class="meta-card"><strong>Geografia</strong><span><a href="../../geografia/italia-veneto-venezia/">Italia - Veneto - Venezia</a></span></div><div class="meta-card"><strong>Fonte</strong><span><a href="../../indici/fonti.html#eddy-salzano">Eddy Salzano</a></span></div><div class="meta-card"><strong>Porzioni</strong><span>6</span></div><div class="meta-card"><strong>Tempo attivo</strong><span>45-60 min</span></div><div class="meta-card"><strong>Tempo cottura</strong><span>15-30 min</span></div><div class="meta-card"><strong>Tempo riposo</strong><span></span></div><div class="meta-card"><strong>Tempo totale</strong><span></span></div><div class="meta-card recipe-meta-secondary"><strong>Kcal indicative</strong><span>~170 kcal / porzione</span></div><div class="meta-card recipe-meta-secondary"><strong>Copertura kcal</strong><span>6/8 ingredienti pesati</span></div><div class="meta-card recipe-meta-secondary"><strong>CO2 stimata</strong><span>bassa</span></div><div class="meta-card recipe-meta-secondary"><strong>Stagione</strong><span>estate</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Porzioni:</strong> 6</span><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 45-60 min</span><span class="recipe-time-meta"><strong>Cottura:</strong> 15-30 min</span><span class="recipe-season-meta"><strong>Stagione:</strong> estate</span><span class="recipe-energy-meta"><strong>Kcal indicative:</strong> ~170 kcal / porzione</span><span class="recipe-co2-meta"><strong>CO2:</strong> bassa</span><span aria-hidden="true" class="recipe-quick-meta-sep">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> cereali contenenti glutine, crostacei, pesce, sedano</span></section><section class="lead"><h2>Introduzione e contesto</h2><figure class="step-photo-large step-photo" style="width: 95%; max-width: 95%;"><img alt="Ingredienti per gli gnocchetti sardi alla Urbaweb" src="../../foto/gnocchetti-sardi-alla-urbaweb/01.jpg"/><figcaption>Ingredienti della ricetta</figcaption></figure><p>Questa non è una mia ricetta.</p><figure class="step-photo step-photo-right" style="width: 24.6%; max-width: 24.6%;"><a class="recipe-image-link" data-image-link="1" href="https://photos.app.goo.gl/bo3PvLSqxfEpZJKq6" rel="noopener noreferrer" target="_blank"><img src="../../foto/gnocchetti-sardi-alla-urbaweb/EDDY2.jpg"/></a></figure><p>È di <strong>Eddy Salzano</strong>, qui <a href="https://eddyburg.it/eddy/gnocchetti-sardi-alla-urbaweb/" rel="noopener noreferrer" target="_blank">l'originale</a>, e la riporto perché fa parte della mia storia.<br/>Nasce a Venezia, durante una riunione di Urbandata: fine maggio, caldo già presente, bisogno di un piatto freddo, abbondante, conviviale.</p><p>Attorno a questo piatto ci sono anni di lavoro condiviso, progetti europei, discussioni, amicizie.<br/>Oggi resta poco di quel mondo, forse solo una traccia in <a href="https://www.urbadoc.com" rel="noopener noreferrer" target="_blank">Urbadoc</a>, ma questa ricetta continua a portarselo dietro.</p><p>La base sono gli gnocchetti sardi (malloreddus), ma il senso è più ampio:<br/><strong>equilibrio tra laguna, orto e una nota affumicata.</strong></p></section><section class="block ingredients-block">
+<div class="recipe-content"><h1>Gnocchetti sardi alla Urbaweb</h1><section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#primi">Primi</a></span></div><div class="meta-card"><strong>Geografia</strong><span><a href="../../geografia/italia-veneto-venezia/">Italia - Veneto - Venezia</a></span></div><div class="meta-card"><strong>Fonte</strong><span><a href="../../indici/fonti.html#eddy-salzano">Eddy Salzano</a></span></div><div class="meta-card"><strong>Porzioni</strong><span>6</span></div><div class="meta-card"><strong>Tempo attivo</strong><span>45-60 min</span></div><div class="meta-card"><strong>Tempo cottura</strong><span>15-30 min</span></div><div class="meta-card"><strong>Tempo riposo</strong><span></span></div><div class="meta-card"><strong>Tempo totale</strong><span></span></div><div class="meta-card recipe-meta-secondary"><strong>Stagione</strong><span>estate</span></div><div class="meta-card recipe-meta-secondary"><strong>Kcal indicative</strong><span>~170 kcal / porzione</span></div><div class="meta-card recipe-meta-secondary"><strong>Copertura kcal</strong><span>6/8 ingredienti pesati</span></div><div class="meta-card recipe-meta-secondary"><strong>CO2 stimata</strong><span>bassa</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Porzioni:</strong> 6</span><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 45-60 min</span><span class="recipe-time-meta"><strong>Cottura:</strong> 15-30 min</span><span class="recipe-season-meta"><strong>Stagione:</strong> estate</span><span class="recipe-energy-meta"><strong>Kcal indicative:</strong> ~170 kcal / porzione</span><span class="recipe-co2-meta"><strong>CO2:</strong> bassa</span><span class="recipe-quick-meta-sep" aria-hidden="true">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> cereali contenenti glutine, crostacei, pesce, sedano</span></section><section class="lead"><h2>Introduzione e contesto</h2><figure class="step-photo-large step-photo" style="width: 95%; max-width: 95%;"><img alt="Ingredienti per gli gnocchetti sardi alla Urbaweb" src="../../foto/gnocchetti-sardi-alla-urbaweb/01.jpg"/><figcaption>Ingredienti della ricetta</figcaption></figure><p>Questa non è una mia ricetta.</p><figure class="step-photo-right step-photo" style="width: 24.6%; max-width: 24.6%;"><a class="recipe-image-link" data-image-link="1" href="https://photos.app.goo.gl/bo3PvLSqxfEpZJKq6" rel="noopener noreferrer" target="_blank"><img src="../../foto/gnocchetti-sardi-alla-urbaweb/EDDY2.jpg"/></a></figure><p>È di <strong>Eddy Salzano</strong>, qui <a href="https://eddyburg.it/eddy/gnocchetti-sardi-alla-urbaweb/" rel="noopener noreferrer" target="_blank">l'originale</a>, e la riporto perché fa parte della mia storia.<br/>Nasce a Venezia, durante una riunione di Urbandata: fine maggio, caldo già presente, bisogno di un piatto freddo, abbondante, conviviale.</p><p>Attorno a questo piatto ci sono anni di lavoro condiviso, progetti europei, discussioni, amicizie.<br/>Oggi resta poco di quel mondo, forse solo una traccia in <a href="https://www.urbadoc.com" rel="noopener noreferrer" target="_blank">Urbadoc</a>, ma questa ricetta continua a portarselo dietro.</p><p>La base sono gli gnocchetti sardi (malloreddus), ma il senso è più ampio:<br/><strong>equilibrio tra laguna, orto e una nota affumicata.</strong></p></section><section class="block ingredients-block">
 <h2>Ingredienti</h2>
 <div class="table-wrap">
 <table class="recipe-table ingredients-table">
 <thead>
-<tr><th>Ingrediente</th><th>Quantità</th><th>Unità</th><th>Note</th></tr>
+<tr><th>Ingrediente</th><th>Quantità</th><th>Unità</th><th>Note</th><th>Qualità</th></tr>
 </thead>
 <tbody>
-<tr><td><a href="../../indici/ingredienti/gnocchetti-sardi/">Gnocchetti sardi</a></td><td>1500</td><td>g</td><td>(malloreddus)</td></tr>
-<tr><td><a href="../../indici/ingredienti/zucchine/">Zucchine</a></td><td>4</td><td></td><td></td></tr>
-<tr><td><a href="../../indici/ingredienti/pomodori/">Pomodori</a></td><td>4–6</td><td></td><td></td></tr>
-<tr><td><a href="../../indici/ingredienti/peperoni/">Peperoni </a></td><td>4</td><td></td><td>gialli e rossi</td></tr>
-<tr><td><a href="../../indici/ingredienti/sedano/">Sedano</a></td><td>1</td><td></td><td>usare la parte più tenera</td></tr>
-<tr><td><a href="../../indici/ingredienti/schie/">Schie</a></td><td>400</td><td>g</td><td>già bollite e sgusciate</td></tr>
-<tr><td><a href="../../indici/ingredienti/olive-verdi/">Olive verdi </a></td><td>200</td><td>g</td><td>snocciolate</td></tr>
-<tr><td><a href="../../indici/ingredienti/olive-di-gaeta-dop/">Olive di Gaeta DOP</a></td><td>200</td><td>g</td><td>snocciolate</td></tr>
-<tr><td><a href="../../indici/ingredienti/pesce-spada-affumicato/">Pesce spada affumicato</a></td><td>2</td><td>buste</td><td>tagliato a pezzettini</td></tr>
-<tr><td><a href="../../indici/ingredienti/basilico/">Basilico</a></td><td>1</td><td>manciata</td><td>solo le foglie</td></tr>
-<tr><td><a href="../../indici/ingredienti/olio-extra-vergine-d-oliva/">Olio extra vergine d’oliva</a></td><td>qb</td><td></td><td>ottimo e leggero</td></tr>
-<tr><td><a href="../../indici/ingredienti/sale/">Sale</a></td><td>qb</td><td></td><td><br/></td></tr>
-<tr><td>Pepe</td><td>qb</td><td></td><td><br/></td></tr>
-<tr><td>Menta</td><td>qb</td><td></td><td></td></tr></tbody>
+<tr><td><a href="../../indici/ingredienti/gnocchetti-sardi/">Gnocchetti sardi</a></td><td>1500</td><td>g</td><td>(malloreddus)</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/zucchine/">Zucchine</a></td><td>4</td><td></td><td></td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/pomodori/">Pomodori</a></td><td>4–6</td><td></td><td></td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/peperoni/">Peperoni </a></td><td>4</td><td></td><td>gialli e rossi</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/sedano/">Sedano</a></td><td>1</td><td></td><td>usare la parte più tenera</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/schie/">Schie</a></td><td>400</td><td>g</td><td>già bollite e sgusciate</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/olive-verdi/">Olive verdi </a></td><td>200</td><td>g</td><td>snocciolate</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/olive-di-gaeta-dop/">Olive di Gaeta DOP</a></td><td>200</td><td>g</td><td>snocciolate</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/pesce-spada-affumicato/">Pesce spada affumicato</a></td><td>2</td><td>buste</td><td>tagliato a pezzettini</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/basilico/">Basilico</a></td><td>1</td><td>manciata</td><td>solo le foglie</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/olio-extra-vergine-d-oliva/">Olio extra vergine d’oliva</a></td><td>qb</td><td></td><td>ottimo e leggero</td><td></td></tr>
+<tr><td><a href="../../indici/ingredienti/sale/">Sale</a></td><td>qb</td><td></td><td><br/></td><td></td></tr>
+<tr><td>Pepe</td><td>qb</td><td></td><td><br/></td><td></td></tr>
+<tr><td>Menta</td><td>qb</td><td></td><td></td><td></td></tr></tbody>
 </table>
 </div>
 </section><section class="preparation-block block"><h2>Preparazione</h2><ol class="steps"><li><p><strong>Le verdure e lo spada.</strong></p><p>Taglio tutte le verdure con precisione.</p><p>I peperoni a piccoli pezzi regolari (circa 1 cm), i pomodori privati di acqua e semi e ridotti a dadini.</p><p>Questo passaggio è importante: se restano troppo umidi, il piatto si diluisce.</p><p>Il sedano va usato solo nella parte più tenera, affettato sottile.</p><p>Zucchine e pesce spada affumicato vengono ridotti a pezzi della stessa dimensione delle altre verdure.</p><p>Le olive, se grandi, le taglio.</p></li><li><p><strong>La cottura.</strong></p><p>Porto a ebollizione acqua salata e cuocio i malloreddus.</p><p>Li scolo e li condisco subito con un filo d’olio.</p><p>Devono raffreddarsi <strong>senza incollarsi</strong>: è fondamentale per la riuscita del piatto.</p></li><li><p><strong>Insieme.</strong></p><p>Trasferisco la pasta in una grande zuppiera.</p><p>Aggiungo:</p><ul><li><p>verdure</p></li><li><p>schie</p></li><li><p>olive</p></li><li><p>pesce spada affumicato</p></li><li><p>basilico e menta spezzettati</p></li></ul><p>Mescolo con cura, aggiungendo olio, sale e pepe.</p></li><li><p>Lascio riposare al fresco.</p><p>Questo passaggio è decisivo:</p><p>i sapori devono legarsi, ma senza perdere freschezza.</p></li><li><p>Servo freddo o appena fresco.</p></li><li><p>Equilibrio del piatto</p><p>Questo è il punto centrale della ricetta:</p><ul><li><p>laguna → schie</p></li><li><p>orto → verdure</p></li><li><p>profondità → affumicatura del pesce spada</p></li></ul><p>Se uno di questi elementi prevale, il piatto si sbilancia.</p></li></ol></section><section class="notes"><h2>Note e osservazioni</h2><p>Le schie sono piccoli gamberetti grigi di laguna, molto saporiti</p><p>L’olio è un ingrediente strutturale: se è mediocre, il piatto non funziona.</p><p>Equilibrio del piatto. Questo è il punto centrale della ricetta:</p><p>laguna → schie</p><p>orto → verdure</p><p>profondità → affumicatura del pesce spada</p><p>Se uno di questi elementi prevale, il piatto si sbilancia.</p></section></div>
@@ -718,13 +733,17 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 })();</script>
 <script id="recipe-tools-script">(function(){
-  function isInternalListReferrer(ref){
+  function recipeBackHref(){
+    var fallback = '../../indici/ricette.html';
     try{
-      if(!ref) return false;
-      var u = new URL(ref);
-      return u.origin === window.location.origin && (/\/indici\/(ricette|ingredienti|fonti|geografia)\.html$/i.test(u.pathname) || /\/geografia(?:\/[^/?#]+)*\/?$/i.test(u.pathname));
+      if(!document.referrer) return fallback;
+      var previous = new URL(document.referrer, window.location.href);
+      var current = new URL(window.location.href);
+      if(previous.origin !== current.origin) return fallback;
+      if(previous.pathname === current.pathname && previous.search === current.search) return fallback;
+      return previous.href;
     }catch(e){
-      return false;
+      return fallback;
     }
   }
 
@@ -810,6 +829,10 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   function openExternalOverlay(link){
+    if(window.RicettarioDocumentarySource){
+      window.RicettarioDocumentarySource.open(link);
+      return;
+    }
     var overlay = ensureLicenseOverlay();
     var frame = overlay.querySelector('.recipe-license-frame');
     var title = overlay.querySelector('.recipe-license-title');
@@ -866,19 +889,10 @@ document.addEventListener('DOMContentLoaded', function(){
     bindCmsEditShortcut();
     var printBtn = document.querySelector('.recipe-tool-print, .js-editorial-print-link, .js-print-link');
     var linkBtn = document.querySelector('.recipe-tool-link');
-    var backBtn = document.querySelector('.recipe-nav-back');
+    var backBtn = document.querySelector('.recipe-back-link');
     var ccLink = document.querySelector('.cc-link');
 
-    if(backBtn){
-      backBtn.addEventListener('click', function(ev){
-        ev.preventDefault();
-        if(isInternalListReferrer(document.referrer)){
-          history.back();
-          return;
-        }
-        window.location.href = '../../indici/ricette.html';
-      });
-    }
+    if(backBtn) backBtn.setAttribute('href', recipeBackHref());
 
     if(printBtn){
       printBtn.addEventListener('click', function(ev){
@@ -1307,6 +1321,6 @@ document.addEventListener('DOMContentLoaded', function(){
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',initRecipeSearch); else initRecipeSearch();
 })();
 </script>
-<script src="../../foto/ui/site-navigation.js?v=af00e0d6eaa4"></script>
+<script src="../../foto/ui/site-navigation.js?v=0d7df6a5f6ce"></script>
 </body>
 </html>

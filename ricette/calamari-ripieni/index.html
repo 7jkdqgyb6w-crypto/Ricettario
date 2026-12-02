@@ -13,7 +13,7 @@
     "name": "Pierre Piccotti"
   },
   "cookTime": "PT45M",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-02",
   "description": "Calamari ripieni. Qui il calamaro fa la differenza... Se è troppo fresco può risultare sorprendentemente duro. Meglio che sia stato abbattuto oppure…",
   "image": [
     "https://ricette.pierre.piccotti.it/foto/calamari-ripieni/01.jpg",
@@ -68,7 +68,7 @@
       "@type": "HowToStep",
       "name": "La cottura.",
       "position": 4,
-      "text": "La cottura. In una padella larga a sufficienza rendo l'aglio rosso in olio extra vergine d'olive. Quindi rosolo i calamari. Quando l'acqua dei calamari si sarà consumata abbastanza, aggiungo i pelati strizzati, prezzemolo, sale e pepe. Se uso del pomodoro solo scottato e cuociamo più a lungo i calamari prima di aggiungere la salsa, il risultato è un sapore più fresco."
+      "text": "La cottura. In una padella larga a sufficienza rendo l'aglio rosso in olio extra vergine d'olive. Quindi rosolo i calamari. Quando l'acqua dei calamari si sarà consumata abbastanza, aggiungo i pelati strizzati, prezzemolo, sale e pepe. Se uso del pomodoro solo scottato e cuocio più a lungo i calamari prima di aggiungere la salsa, il risultato è un sapore più fresco."
     },
     {
       "@type": "HowToStep",
@@ -83,12 +83,23 @@
 <meta content="Calamari ripieni. Qui il calamaro fa la differenza... Se è troppo fresco può risultare sorprendentemente duro. Meglio che sia stato abbattuto oppure…" name="description"/>
 <meta content="https://ricette.pierre.piccotti.it/ricette/calamari-ripieni/" property="og:url"/>
 <link href="../../style.css" rel="stylesheet"/>
+<link href="../../foto/ui/site-navigation.css" rel="stylesheet"/>
+<link href="../../foto/ui/transversal-navigation.css" rel="stylesheet"/>
 <style id="recipe-layout-style">.recipe-page{
   max-width: 100%;
 }
 .recipe-page .recipe-content{
   width: 100%;
   max-width: min(100%, var(--reading));
+}
+.recipe-page .recipe-breadcrumb{
+  width:100%;
+  max-width:100%;
+  margin:0 0 1.25rem;
+  font-size:.92rem;
+}
+.recipe-page .recipe-breadcrumb a{
+  color:var(--link);
 }
 
 .recipe-page .recipe-content > h1{
@@ -132,7 +143,7 @@
 .site-header nav a{
   white-space:nowrap;
 }
-.site-header .recipe-nav-back{
+.site-header .recipe-back-link{
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -146,7 +157,7 @@
   position:relative;
   top:-2px;
 }
-.site-header .recipe-nav-back:hover{
+.site-header .recipe-back-link:hover{
   text-decoration:none;
 }
 .recipe-page .site-footer.recipe-footer{
@@ -321,7 +332,7 @@
     font-size:.88rem;
     letter-spacing:-.01em;
   }
-  .site-header .recipe-nav-back{
+  .site-header .recipe-back-link{
     width:20px;
     height:22px;
     font-size:18px;
@@ -350,8 +361,8 @@
 
 /* R18-068 — header, overlay ricerca e quick-meta unificati */
 .site-header nav{margin-left:auto;justify-content:flex-end;align-items:center;}
-.site-header .recipe-nav-back{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
-.site-header .recipe-nav-back:hover{text-decoration:none;}
+.site-header .recipe-back-link{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
+.site-header .recipe-back-link:hover{text-decoration:none;}
 .site-header .site-search-button.recipe-nav-search{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:.15rem .1rem;cursor:pointer;vertical-align:middle;text-decoration:none;flex:0 0 auto;}
 .site-header .site-search-button.recipe-nav-search svg{width:1.08em;height:1.08em;stroke:currentColor;stroke-width:2;fill:none;display:block;}
 .site-header .site-search-button.recipe-nav-search:hover{text-decoration:none;}
@@ -375,7 +386,7 @@
 .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
-@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-nav-back{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
+@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-back-link{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
 @media (max-width:640px){.recipe-search-dialog{top:4rem;right:1rem;left:1rem;width:auto;}}
 
 
@@ -616,8 +627,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 .recipe-license-open:hover{text-decoration:underline !important;}
 .recipe-license-close{border:0 !important; background:transparent !important; font-size:28px !important; line-height:1 !important; cursor:pointer !important; color:#333 !important; padding:0 !important; margin:0 !important;}
 .recipe-license-frame{display:block !important; flex:1 1 auto !important; width:100% !important; height:100% !important; min-height:0 !important; border:0 !important; background:#fff !important;}</style>
-<link href="../../foto/ui/site-navigation.css" rel="stylesheet"/>
-<link href="/foto/ui/transversal-navigation.css" rel="stylesheet"/><style id="recipe-quick-meta-clean-style">/* R18-072 — quick-meta: nessun separatore testuale, solo ::after sui campi reali */
+<style id="recipe-quick-meta-clean-style">/* R18-072 — quick-meta: nessun separatore testuale, solo ::after sui campi reali */
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
 .recipe-quick-meta span.recipe-quick-meta-sep{display:none !important;}</style></head>
@@ -629,7 +639,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 <a aria-label="Torna indietro" class="recipe-back-link" href="../../indici/ricette.html" title="Torna indietro">←</a>
 <a href="../../indici/ingredienti.html" title="Indice degli ingredienti">Ingredienti</a>
 <a href="../../indici/fonti.html" title="Indice delle fonti">Fonti</a>
-<a href="../../geografia/" title="Indice geografico">Geografia</a>
+<a href="../../indici/geografia.html" title="Indice geografico">Geografia</a>
 <a href="../../approfondimenti/" title="Approfondimenti">Approfondimenti</a>
 <a href="../../fotografia/" title="Fotografia">Fotografia</a>
 <button aria-label="Cerca nel ricettario" class="site-search-button recipe-nav-search js-recipe-search-open" title="Cerca nel ricettario" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21"></path></svg></button>
@@ -638,7 +648,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 <main class="recipe-page">
 <main class="recipe-page">
 <nav aria-label="Percorso" class="recipe-breadcrumb"><a href="../../indici/ricette.html">Ricette</a></nav>
-<div class="recipe-content"><h1>Calamari ripieni</h1><section class="lead" data-box-id="rich-box-1"><h2>Introduzione e contesto</h2><figure class="step-photo step-photo-large" style="width: 651.786px; max-width: 100%;"><img src="../../foto/calamari-ripieni/01.jpg" width="651.7857666015625"/></figure><p>Qui il calamaro fa la differenza...<br/>Se è troppo fresco può risultare sorprendentemente duro.<br/>Meglio che sia stato abbattuto oppure lasciato riposare un paio di giorni.</p></section><section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#secondi">Secondi</a></span></div><div class="meta-card"><strong>Geografia</strong><span><a href="../../geografia/italia-puglia/">Italia - Puglia</a></span></div><div class="meta-card"><strong>Fonte</strong><span><a href="../../indici/fonti.html#nicola-f">Nicola F.</a></span></div><div class="meta-card"><strong>Porzioni</strong><span>4-6</span></div><div class="meta-card"><strong>Tempo attivo</strong><span>30-45 min</span></div><div class="meta-card"><strong>Tempo cottura</strong><span>30-45 min</span></div><div class="meta-card"><strong>Tempo riposo</strong><span>30 min</span></div><div class="meta-card"><strong>Tempo totale</strong><span></span></div><div class="meta-card recipe-meta-secondary"><strong>Kcal indicative</strong><span>~300 kcal / porzione</span></div><div class="meta-card recipe-meta-secondary"><strong>Copertura kcal</strong><span>5/5 ingredienti pesati</span></div><div class="meta-card recipe-meta-secondary"><strong>CO2 stimata</strong><span>medio-bassa</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Porzioni:</strong> 4-6</span><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 30-45 min</span><span class="recipe-time-meta"><strong>Cottura:</strong> 30-45 min</span><span class="recipe-time-meta"><strong>Riposo:</strong> 30 min</span><span class="recipe-energy-meta"><strong>Kcal indicative:</strong> ~300 kcal / porzione</span><span class="recipe-co2-meta"><strong>CO2:</strong> medio-bassa</span><span aria-hidden="true" class="recipe-quick-meta-sep">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> molluschi, uova</span></section><section class="block ingredients-block"><h2>Ingredienti</h2><div class="table-wrap"><table class="recipe-table ingredients-table"><thead><tr><th>Ingrediente</th><th>Quantità</th><th>Unità</th><th>Note</th><th>Qualità</th></tr></thead><tbody><tr><td><a href="../../indici/ingredienti/calamari/">Calamari</a></td><td>500</td><td>gr</td><td>10 calamari medio piccoli</td><td></td></tr><tr><td><a href="../../indici/ingredienti/uova/">Uova</a></td><td>5</td><td>n</td><td></td><td></td></tr><tr><td>Prezzemolo</td><td>qb</td><td></td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/pecorino-romano/">Pecorino romano</a></td><td>150</td><td>g</td><td>Bronzetto</td><td>DOP</td></tr><tr><td><a href="../../indici/ingredienti/aglio/">Aglio</a></td><td>1</td><td>spicchio</td><td></td><td>DOP</td></tr><tr><td><a href="../../indici/ingredienti/pomodori/">Pomodori pelati san Marzano DOP</a></td><td>800</td><td>g</td><td></td><td>DOP</td></tr><tr><td><a href="../../indici/ingredienti/olio-extra-vergine-d-oliva/">Olio extra vergine d'oliva</a></td><td>qb</td><td></td><td></td><td></td></tr><tr><td>Pepe</td><td>qb</td><td></td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/sale/">Sale</a></td><td>qb</td><td></td><td></td><td></td></tr></tbody></table></div></section><section class="block preparation-block"><h2>Preparazione</h2><ol class="steps"><li><p><strong>I calamari.</strong></p><p>li pulisco e levo pure la pelle.</p><p>Trito finemente i tentacoli più lunghi.</p></li><li><p><strong>Il ripieno.</strong></p><div class="image-row" data-layout="image-row" data-row-group="row-1782216901160-rliz5b" style="display:flex !important;flex-wrap:wrap !important;gap:12px !important;align-items:flex-start !important;justify-content:flex-start !important;clear:both !important;width:100% !important;margin:12px 0 !important;box-sizing:border-box !important;"><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/04.jpg" style="width:100%;display:block;" width="140"/><figcaption>Pulisco e trituro</figcaption></figure><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/07.jpg" style="width:100%;display:block;"/><figcaption>Cuocio dolcemente</figcaption></figure><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/05.jpg" style="width:100%;display:block;"/><figcaption>Limite della cottura</figcaption></figure></div><p>Io preparo per prima cosa il ripieno. Cuocio molto lentamente in padella, con poco olio, il trito di calamaro, le uova sbattute con pecorino, sale, pepe e prezzemolo. Qui bisogna fare attenzione: non deve diventare una frittata. Devono restare morbide, quasi cremose. Per riuscirci tengo il fuoco basso e interrompo spesso la cottura, spostando la padella dal calore per non far salire troppo la temperatura. Quando sono appena rapprese le tolgo e le lascio raffreddare un poco, in modo che non continuino a solidificare.</p></li><li><p><strong>La farcitura.</strong></p><p>Riempio i calamari con questo composto, senza forzarli troppo, e li richiudo con la testa. Li cucio con ago e filo bianco.</p></li><li><p><strong>La cottura.</strong></p><div class="image-row" data-layout="image-row" data-row-group="row-1782216901160-r0xh97" style="display:flex !important;flex-wrap:wrap !important;gap:12px !important;align-items:flex-start !important;justify-content:flex-start !important;clear:both !important;width:100% !important;margin:12px 0 !important;box-sizing:border-box !important;"><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/calamari-ripieni-08.jpg" style="width:100%;display:block;" width="120"/><figcaption>Faccio l'aglio rosso</figcaption></figure><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/06.jpg" style="width:100%;display:block;"/><figcaption>Rosolo i calameri</figcaption></figure></div><p>In una padella larga a sufficienza rendo l'aglio rosso in olio extra vergine d'olive.</p><p>Quindi rosolo i calamari.</p><p>Quando l'acqua dei calamari si sarà consumata abbastanza, aggiungo i pelati strizzati, prezzemolo, sale e pepe. </p><p>Se uso del pomodoro solo scottato e cuociamo più a lungo i calamari prima di aggiungere la salsa, il risultato è un sapore più fresco.</p></li><li><p><strong>Presentazione.</strong></p><figure class="step-photo-right step-photo" style="width: 264px; max-width: 100%;"><img src="../../foto/calamari-ripieni/01.old.jpg" width="264"/></figure><p>Affettati e ricoperti in parte con la loro salsa.</p></li></ol></section><section class="notes" data-box-id="rich-box-3"><h2>Note e osservazioni</h2><p><strong>La cottura dei calamari è sempre un equilibrio.</strong><br/>Poco cotti sono teneri. <br/>Se si insiste un po’ diventano duri. <br/>Solo con una cottura lunga tornano morbidi.<br/>Qui conviene stare nella prima zona: cottura controllata, senza prolungarla troppo.  </p></section></div>
+<div class="recipe-content"><h1>Calamari ripieni</h1><section class="lead" data-box-id="rich-box-1"><h2>Introduzione e contesto</h2><figure class="step-photo-large step-photo" style="width: 651.786px; max-width: 100%;"><img src="../../foto/calamari-ripieni/01.jpg" width="651.7857666015625"/></figure><p>Qui il calamaro fa la differenza...<br/>Se è troppo fresco può risultare sorprendentemente duro.<br/>Meglio che sia stato abbattuto oppure lasciato riposare un paio di giorni.</p></section><section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#secondi">Secondi</a></span></div><div class="meta-card"><strong>Geografia</strong><span><a href="../../geografia/italia-puglia/">Italia - Puglia</a></span></div><div class="meta-card"><strong>Fonte</strong><span><a href="../../indici/fonti.html#nicola-f">Nicola F.</a></span></div><div class="meta-card"><strong>Porzioni</strong><span>4-6</span></div><div class="meta-card"><strong>Tempo attivo</strong><span>30-45 min</span></div><div class="meta-card"><strong>Tempo cottura</strong><span>30-45 min</span></div><div class="meta-card"><strong>Tempo riposo</strong><span>30 min</span></div><div class="meta-card"><strong>Tempo totale</strong><span></span></div><div class="meta-card recipe-meta-secondary"><strong>Kcal indicative</strong><span>~300 kcal / porzione</span></div><div class="meta-card recipe-meta-secondary"><strong>Copertura kcal</strong><span>5/5 ingredienti pesati</span></div><div class="meta-card recipe-meta-secondary"><strong>CO2 stimata</strong><span>medio-bassa</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Porzioni:</strong> 4-6</span><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 30-45 min</span><span class="recipe-time-meta"><strong>Cottura:</strong> 30-45 min</span><span class="recipe-time-meta"><strong>Riposo:</strong> 30 min</span><span class="recipe-energy-meta"><strong>Kcal indicative:</strong> ~300 kcal / porzione</span><span class="recipe-co2-meta"><strong>CO2:</strong> medio-bassa</span><span class="recipe-quick-meta-sep" aria-hidden="true">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> molluschi, uova</span></section><section class="block ingredients-block"><h2>Ingredienti</h2><div class="table-wrap"><table class="recipe-table ingredients-table"><thead><tr><th>Ingrediente</th><th>Quantità</th><th>Unità</th><th>Note</th><th>Qualità</th></tr></thead><tbody><tr><td><a href="../../indici/ingredienti/calamari/">Calamari</a></td><td>500</td><td>gr</td><td>10 calamari medio piccoli</td><td></td></tr><tr><td><a href="../../indici/ingredienti/uova/">Uova</a></td><td>5</td><td>n</td><td></td><td></td></tr><tr><td>Prezzemolo</td><td>qb</td><td></td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/pecorino-romano/">Pecorino romano</a></td><td>150</td><td>g</td><td>Bronzetto</td><td>DOP</td></tr><tr><td><a href="../../indici/ingredienti/aglio/">Aglio</a></td><td>1</td><td>spicchio</td><td></td><td>DOP</td></tr><tr><td><a href="../../indici/ingredienti/pomodori/">Pomodori pelati san Marzano DOP</a></td><td>800</td><td>g</td><td></td><td>DOP</td></tr><tr><td><a href="../../indici/ingredienti/olio-extra-vergine-d-oliva/">Olio extra vergine d'oliva</a></td><td>qb</td><td></td><td></td><td></td></tr><tr><td>Pepe</td><td>qb</td><td></td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/sale/">Sale</a></td><td>qb</td><td></td><td></td><td></td></tr></tbody></table></div></section><section class="block preparation-block"><h2>Preparazione</h2><ol class="steps"><li><p><strong>I calamari.</strong></p><p>li pulisco e levo pure la pelle.</p><p>Trito finemente i tentacoli più lunghi.</p></li><li><p><strong>Il ripieno.</strong></p><div class="image-row" data-layout="image-row" data-row-group="row-1795969010537-0da29a" style="display:flex !important;flex-wrap:wrap !important;gap:12px !important;align-items:flex-start !important;justify-content:flex-start !important;clear:both !important;width:100% !important;margin:12px 0 !important;box-sizing:border-box !important;"><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/04.jpg" style="width:100%;display:block;" width="140"/><figcaption>Pulisco e trituro</figcaption></figure><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/07.jpg" style="width:100%;display:block;"/><figcaption>Cuocio dolcemente</figcaption></figure><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/05.jpg" style="width:100%;display:block;"/><figcaption>Limite della cottura</figcaption></figure></div><p>Io preparo per prima cosa il ripieno. Cuocio molto lentamente in padella, con poco olio, il trito di calamaro, le uova sbattute con pecorino, sale, pepe e prezzemolo. Qui bisogna fare attenzione: non deve diventare una frittata. Devono restare morbide, quasi cremose. Per riuscirci tengo il fuoco basso e interrompo spesso la cottura, spostando la padella dal calore per non far salire troppo la temperatura. Quando sono appena rapprese le tolgo e le lascio raffreddare un poco, in modo che non continuino a solidificare.</p></li><li><p><strong>La farcitura.</strong></p><p>Riempio i calamari con questo composto, senza forzarli troppo, e li richiudo con la testa. Li cucio con ago e filo bianco.</p></li><li><p><strong>La cottura.</strong></p><div class="image-row" data-layout="image-row" data-row-group="row-1795969010538-eocjep" style="display:flex !important;flex-wrap:wrap !important;gap:12px !important;align-items:flex-start !important;justify-content:flex-start !important;clear:both !important;width:100% !important;margin:12px 0 !important;box-sizing:border-box !important;"><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/calamari-ripieni-08.jpg" style="width:100%;display:block;" width="120"/><figcaption>Faccio l'aglio rosso</figcaption></figure><figure class="step-photo-right step-photo" style="display:block !important;float:none !important;clear:none !important;margin:0 !important;flex:0 0 calc((100% - 36px) / 4) !important;width:calc((100% - 36px) / 4) !important;max-width:calc((100% - 36px) / 4) !important;box-sizing:border-box !important;"><img src="../../foto/calamari-ripieni/06.jpg" style="width:100%;display:block;"/><figcaption>Rosolo i calameri</figcaption></figure></div><p>In una padella larga a sufficienza rendo l'aglio rosso in olio extra vergine d'olive.</p><p>Quindi rosolo i calamari.</p><p>Quando l'acqua dei calamari si sarà consumata abbastanza, aggiungo i pelati strizzati, prezzemolo, sale e pepe. </p><p>Se uso del pomodoro solo scottato e cuocio più a lungo i calamari prima di aggiungere la salsa, il risultato è un sapore più fresco.</p></li><li><p><strong>Presentazione.</strong></p><figure class="step-photo-right step-photo" style="width: 264px; max-width: 100%;"><img src="../../foto/calamari-ripieni/01.old.jpg" width="264"/></figure><p>Affettati e ricoperti in parte con la loro salsa.</p></li></ol></section><section class="notes" data-box-id="rich-box-3"><h2>Note e osservazioni</h2><p><strong>La cottura dei calamari è sempre un equilibrio.</strong><br/>Poco cotti sono teneri. <br/>Se si insiste un po’ diventano duri. <br/>Solo con una cottura lunga tornano morbidi.<br/>Qui conviene stare nella prima zona: cottura controllata, senza prolungarla troppo.  </p></section></div>
 <div class="image-row" data-layout="image-row" style="display:flex !important;flex-wrap:wrap !important;gap:12px !important;align-items:flex-start !important;justify-content:flex-start !important;clear:both !important;width:100% !important;margin:12px 0 !important;box-sizing:border-box !important;"></div><div class="image-row" data-layout="image-row" style="display:flex !important;flex-wrap:wrap !important;gap:12px !important;align-items:flex-start !important;justify-content:flex-start !important;clear:both !important;width:100% !important;margin:12px 0 !important;box-sizing:border-box !important;"></div><div class="image-row" data-layout="image-row" style="display:flex !important;flex-wrap:wrap !important;gap:12px !important;align-items:flex-start !important;justify-content:flex-start !important;clear:both !important;width:100% !important;margin:12px 0 !important;box-sizing:border-box !important;"></div>
 <section class="transversal-continuation recipe-extension" aria-label="Prosecuzione trasversale"><h2>Continua il racconto</h2><div class="story-sequence-head story-territory-head"><h3>Territori documentati</h3></div><a class="story-place story-territory-link" href="/geografia/italia-puglia/"><strong>Puglia</strong></a></section><footer class="site-footer recipe-footer"><div class="site-footer-left"><a aria-label="Licenza Creative Commons BY-NC-SA" class="cc-link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licenza Creative Commons BY-NC-SA" src="../../foto/licenze/Cc-by-nc-sa_icon.svg"/></a></div><nav aria-label="Strumenti pagina" class="site-footer-center"><a aria-label="Informativa" class="site-footer-icon recipe-tool-info" href="../../informativa.html" title="Informativa"><img alt="" src="../../foto/ui/info-light.svg"/></a><a aria-label="Scrivimi" class="site-footer-icon recipe-tool-mail" href="../../scrivimi.html" title="Scrivimi"><img alt="" src="../../foto/ui/mail-light.svg"/></a><a aria-label="Stampa pagina" class="site-footer-icon js-print-link js-editorial-print-link recipe-tool-print" href="#" title="Stampa pagina"><img alt="" src="../../foto/ui/print-light.svg"/></a><a aria-label="Copia URL" class="site-footer-icon recipe-tool-link" href="#" title="Copia URL"><img alt="" src="../../foto/ui/link-light.svg"/></a></nav><div class="site-footer-right"><a aria-label="Calamari ripieni" class="site-footer-qr-link recipe-qrcode-link" href="../../foto/calamari-ripieni/qr-code.png" title="Calamari ripieni"><img alt="Calamari ripieni" src="../../foto/calamari-ripieni/qr-code.png" title="Calamari ripieni"/></a></div></footer>
 </main>
@@ -695,13 +705,17 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 })();</script>
 <script id="recipe-tools-script">(function(){
-  function isInternalListReferrer(ref){
+  function recipeBackHref(){
+    var fallback = '../../indici/ricette.html';
     try{
-      if(!ref) return false;
-      var u = new URL(ref);
-      return u.origin === window.location.origin && (/\/indici\/(ricette|ingredienti|fonti|geografia)\.html$/i.test(u.pathname) || /\/geografia(?:\/[^/?#]+)*\/?$/i.test(u.pathname));
+      if(!document.referrer) return fallback;
+      var previous = new URL(document.referrer, window.location.href);
+      var current = new URL(window.location.href);
+      if(previous.origin !== current.origin) return fallback;
+      if(previous.pathname === current.pathname && previous.search === current.search) return fallback;
+      return previous.href;
     }catch(e){
-      return false;
+      return fallback;
     }
   }
 
@@ -787,6 +801,10 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   function openExternalOverlay(link){
+    if(window.RicettarioDocumentarySource){
+      window.RicettarioDocumentarySource.open(link);
+      return;
+    }
     var overlay = ensureLicenseOverlay();
     var frame = overlay.querySelector('.recipe-license-frame');
     var title = overlay.querySelector('.recipe-license-title');
@@ -843,19 +861,10 @@ document.addEventListener('DOMContentLoaded', function(){
     bindCmsEditShortcut();
     var printBtn = document.querySelector('.recipe-tool-print, .js-editorial-print-link, .js-print-link');
     var linkBtn = document.querySelector('.recipe-tool-link');
-    var backBtn = document.querySelector('.recipe-nav-back');
+    var backBtn = document.querySelector('.recipe-back-link');
     var ccLink = document.querySelector('.cc-link');
 
-    if(backBtn){
-      backBtn.addEventListener('click', function(ev){
-        ev.preventDefault();
-        if(isInternalListReferrer(document.referrer)){
-          history.back();
-          return;
-        }
-        window.location.href = '../../indici/ricette.html';
-      });
-    }
+    if(backBtn) backBtn.setAttribute('href', recipeBackHref());
 
     if(printBtn){
       printBtn.addEventListener('click', function(ev){
@@ -1284,6 +1293,6 @@ document.addEventListener('DOMContentLoaded', function(){
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',initRecipeSearch); else initRecipeSearch();
 })();
 </script>
-<script src="../../foto/ui/site-navigation.js?v=af00e0d6eaa4"></script>
+<script src="../../foto/ui/site-navigation.js?v=0d7df6a5f6ce"></script>
 </body>
 </html>

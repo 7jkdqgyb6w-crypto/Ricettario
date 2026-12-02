@@ -338,7 +338,8 @@
         var next = activeRow.querySelector(".place-corpus-continue");
         if (next) {
           next.hidden = !remaining;
-          next.textContent = remaining ? "Continua… (" + remainingLabel(remaining) + ")" : "Continua…";
+          var nextLabel = sequence.closest("main.geography-page") ? "Mostra altre voci" : "Continua…";
+          next.textContent = remaining ? nextLabel + " (" + remainingLabel(remaining) + ")" : nextLabel;
         }
         buttons.forEach(function (control, index) {
           control.hidden = remaining <= 6;

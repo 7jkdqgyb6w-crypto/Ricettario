@@ -13,8 +13,8 @@
     "name": "Pierre Piccotti"
   },
   "cookTime": "PT30M",
-  "dateModified": "2026-11-27",
-  "description": "Pasta con le sarde. A me è stata insegnata così. A Palermo. Poi ho cercato di scriverla anni dopo. Non se perfetta...",
+  "dateModified": "2026-12-02",
+  "description": "Pasta con le sarde. A me è stata insegnata così. A Palermo. Poi ho cercato di scriverla anni dopo. Non so se perfetta...",
   "image": [
     "https://ricette.pierre.piccotti.it/foto/pasta-con-le-sarde/01.jpg",
     "https://ricette.pierre.piccotti.it/foto/pasta-con-le-sarde/IMG_5741.jpg",
@@ -76,7 +76,7 @@
       "@type": "HowToStep",
       "name": "La base.",
       "position": 5,
-      "text": "La base. Unisco alla cipolla con le alici una metà delle sarde diliscate, il concentrato di pomodoro, il fìnocchietto, l’uva passa con i pinoli e lo zafferano e faccio cuocere a fuoco lento per circa mezz’ora."
+      "text": "La base. Unisco alla cipolla con le alici una metà delle sarde diliscate, il concentrato di pomodoro, il fìnocchietto, l’uva passa ammollata con i pinoli e lo zafferano e faccio cuocere a fuoco lento per ca. un quarto d'ora."
     },
     {
       "@type": "HowToStep",
@@ -100,15 +100,26 @@
   "recipeYield": "4",
   "url": "https://ricette.pierre.piccotti.it/ricette/pasta-con-le-sarde/"
 }</script>
-<meta content="Pasta con le sarde. A me è stata insegnata così. A Palermo. Poi ho cercato di scriverla anni dopo. Non se perfetta..." name="description"/>
+<meta content="Pasta con le sarde. A me è stata insegnata così. A Palermo. Poi ho cercato di scriverla anni dopo. Non so se perfetta..." name="description"/>
 <meta content="https://ricette.pierre.piccotti.it/ricette/pasta-con-le-sarde/" property="og:url"/>
 <link href="../../style.css" rel="stylesheet"/>
+<link href="../../foto/ui/site-navigation.css" rel="stylesheet"/>
+<link href="../../foto/ui/transversal-navigation.css" rel="stylesheet"/>
 <style id="recipe-layout-style">.recipe-page{
   max-width: 100%;
 }
 .recipe-page .recipe-content{
   width: 100%;
   max-width: min(100%, var(--reading));
+}
+.recipe-page .recipe-breadcrumb{
+  width:100%;
+  max-width:100%;
+  margin:0 0 1.25rem;
+  font-size:.92rem;
+}
+.recipe-page .recipe-breadcrumb a{
+  color:var(--link);
 }
 
 .recipe-page .recipe-content > h1{
@@ -152,7 +163,7 @@
 .site-header nav a{
   white-space:nowrap;
 }
-.site-header .recipe-nav-back{
+.site-header .recipe-back-link{
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -166,7 +177,7 @@
   position:relative;
   top:-2px;
 }
-.site-header .recipe-nav-back:hover{
+.site-header .recipe-back-link:hover{
   text-decoration:none;
 }
 .recipe-page .site-footer.recipe-footer{
@@ -341,7 +352,7 @@
     font-size:.88rem;
     letter-spacing:-.01em;
   }
-  .site-header .recipe-nav-back{
+  .site-header .recipe-back-link{
     width:20px;
     height:22px;
     font-size:18px;
@@ -370,8 +381,8 @@
 
 /* R18-068 — header, overlay ricerca e quick-meta unificati */
 .site-header nav{margin-left:auto;justify-content:flex-end;align-items:center;}
-.site-header .recipe-nav-back{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
-.site-header .recipe-nav-back:hover{text-decoration:none;}
+.site-header .recipe-back-link{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
+.site-header .recipe-back-link:hover{text-decoration:none;}
 .site-header .site-search-button.recipe-nav-search{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:.15rem .1rem;cursor:pointer;vertical-align:middle;text-decoration:none;flex:0 0 auto;}
 .site-header .site-search-button.recipe-nav-search svg{width:1.08em;height:1.08em;stroke:currentColor;stroke-width:2;fill:none;display:block;}
 .site-header .site-search-button.recipe-nav-search:hover{text-decoration:none;}
@@ -395,7 +406,7 @@
 .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
-@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-nav-back{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
+@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-back-link{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
 @media (max-width:640px){.recipe-search-dialog{top:4rem;right:1rem;left:1rem;width:auto;}}
 
 
@@ -495,12 +506,18 @@
 .ingredients-compact-table .recipe-table td:nth-child(1){min-width:10rem;}
 .ingredients-compact-table .recipe-table th:nth-child(4),
 .ingredients-compact-table .recipe-table td:nth-child(4){min-width:9rem;}
+.ingredients-compact-table .recipe-table th:nth-child(5),
+.ingredients-compact-table .recipe-table td:nth-child(5){min-width:8rem;}
 .recipe-page .ingredients-compact-table .recipe-table th:nth-child(4),
-.recipe-page .ingredients-compact-table .recipe-table td:nth-child(4){
+.recipe-page .ingredients-compact-table .recipe-table td:nth-child(4),
+.recipe-page .ingredients-compact-table .recipe-table th:nth-child(5),
+.recipe-page .ingredients-compact-table .recipe-table td:nth-child(5){
   display:none;
 }
 .ingredients-overlay .recipe-table th:nth-child(4),
-.ingredients-overlay .recipe-table td:nth-child(4){
+.ingredients-overlay .recipe-table td:nth-child(4),
+.ingredients-overlay .recipe-table th:nth-child(5),
+.ingredients-overlay .recipe-table td:nth-child(5){
   display:table-cell;
 }
 .recipe-table tr.ingredient-section-row td,
@@ -611,8 +628,7 @@
   .ingredients-overlay-tools{width:100%;justify-content:flex-start;}
   .shopping-list-item{padding:.85rem .7rem;}
   .shopping-list-item-text{font-size:1.12rem;}
-}
-</style>
+}</style>
 <style id="recipe-lightbox-style">.recipe-lightbox-overlay{position:fixed;inset:0;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:2rem;z-index:9999;cursor:zoom-out;}
 .recipe-lightbox-overlay.is-hidden{display:none !important;}
 .recipe-lightbox-frame{max-width:96vw;max-height:96vh;display:flex;flex-direction:column;gap:.75rem;align-items:center;}
@@ -631,8 +647,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 .recipe-license-open:hover{text-decoration:underline !important;}
 .recipe-license-close{border:0 !important; background:transparent !important; font-size:28px !important; line-height:1 !important; cursor:pointer !important; color:#333 !important; padding:0 !important; margin:0 !important;}
 .recipe-license-frame{display:block !important; flex:1 1 auto !important; width:100% !important; height:100% !important; min-height:0 !important; border:0 !important; background:#fff !important;}</style>
-<link href="../../foto/ui/site-navigation.css" rel="stylesheet"/>
-<link href="/foto/ui/transversal-navigation.css" rel="stylesheet"/><style id="recipe-quick-meta-clean-style">/* R18-072 — quick-meta: nessun separatore testuale, solo ::after sui campi reali */
+<style id="recipe-quick-meta-clean-style">/* R18-072 — quick-meta: nessun separatore testuale, solo ::after sui campi reali */
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
 .recipe-quick-meta span.recipe-quick-meta-sep{display:none !important;}</style></head>
@@ -644,7 +659,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 <a aria-label="Torna indietro" class="recipe-back-link" href="../../indici/ricette.html" title="Torna indietro">←</a>
 <a href="../../indici/ingredienti.html" title="Indice degli ingredienti">Ingredienti</a>
 <a href="../../indici/fonti.html" title="Indice delle fonti">Fonti</a>
-<a href="../../geografia/" title="Indice geografico">Geografia</a>
+<a href="../../indici/geografia.html" title="Indice geografico">Geografia</a>
 <a href="../../approfondimenti/" title="Approfondimenti">Approfondimenti</a>
 <a href="../../fotografia/" title="Fotografia">Fotografia</a>
 <button aria-label="Cerca nel ricettario" class="site-search-button recipe-nav-search js-recipe-search-open" title="Cerca nel ricettario" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5L21 21"></path></svg></button>
@@ -653,7 +668,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 <main class="recipe-page">
 <main class="recipe-page">
 <nav aria-label="Percorso" class="recipe-breadcrumb"><a href="../../indici/ricette.html">Ricette</a></nav>
-<div class="recipe-content"><h1>Pasta con le sarde</h1><section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#primi">Primi</a></span></div><div class="meta-card"><strong>Geografia</strong><span><a href="../../geografia/italia-sicilia-palermo/">Italia - Sicilia - Palermo</a></span></div><div class="meta-card"><strong>Fonte</strong><span></span></div><div class="meta-card"><strong>Porzioni</strong><span>4</span></div><div class="meta-card"><strong>Tempo attivo</strong><span>45-60 min</span></div><div class="meta-card"><strong>Tempo cottura</strong><span>30 min</span></div><div class="meta-card"><strong>Tempo riposo</strong><span></span></div><div class="meta-card"><strong>Tempo totale</strong><span></span></div><div class="meta-card recipe-meta-secondary"><strong>Kcal indicative</strong><span>~540 kcal / porzione</span></div><div class="meta-card recipe-meta-secondary"><strong>Copertura kcal</strong><span>7/10 ingredienti pesati</span></div><div class="meta-card recipe-meta-secondary"><strong>CO2 stimata</strong><span>bassa</span></div><div class="meta-card recipe-meta-secondary"><strong>Stagione</strong><span>primavera / estate</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Porzioni:</strong> 4</span><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 45-60 min</span><span class="recipe-time-meta"><strong>Cottura:</strong> 30 min</span><span class="recipe-season-meta"><strong>Stagione:</strong> primavera / estate</span><span class="recipe-energy-meta"><strong>Kcal indicative:</strong> ~540 kcal / porzione</span><span class="recipe-co2-meta"><strong>CO2:</strong> bassa</span><span aria-hidden="true" class="recipe-quick-meta-sep">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> arachidi, cereali contenenti glutine, noci, pesce</span></section><section class="lead"><h2>Introduzione e contesto</h2><figure class="step-photo step-photo-large" style="width: 652px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/01.jpg" width="652"/></figure><p>A me è stata insegnata così. A Palermo. Poi ho cercato di scriverla anni dopo. Non se perfetta...</p></section><section class="block ingredients-block"><h2>Ingredienti</h2><div class="table-wrap"><table class="recipe-table ingredients-table"><thead><tr><th>Ingrediente</th><th>Quantità</th><th>Unità</th><th>Note</th></tr></thead><tbody><tr><td><a href="../../indici/ingredienti/bucatini/">Bucatini</a></td><td>500</td><td>gr</td><td></td></tr><tr><td><a href="../../indici/ingredienti/finocchietto/">Finocchietto</a></td><td>1</td><td>mazzetto</td><td></td></tr><tr><td><a href="../../indici/ingredienti/cipolla/">Cipolla</a></td><td>1</td><td>n</td><td></td></tr><tr><td><a href="../../indici/ingredienti/concentrato-di-pomodoro/">Concentrato di pomodoro</a></td><td>1</td><td>cucchiaio</td><td></td></tr><tr><td><a href="../../indici/ingredienti/alici-sotto-sale/">Alici sotto sale</a></td><td>5</td><td>n</td><td></td></tr><tr><td><a href="../../indici/ingredienti/uva-passa/">Uva passa</a></td><td>1</td><td>manciata</td><td></td></tr><tr><td><a href="../../indici/ingredienti/pinoli/">Pinoli</a></td><td>1</td><td>manciata</td><td></td></tr><tr><td><a href="../../indici/ingredienti/zafferano/">Zafferano</a></td><td>1</td><td>bustina</td><td></td></tr><tr><td><a href="../../indici/ingredienti/pangrattato/">Pangrattato</a></td><td>qb</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/olio-extra-vergine-d-oliva/">Olio extra vergine d'oliva</a></td><td>2</td><td>cucchiai</td><td></td></tr><tr><td><a href="../../indici/ingredienti/mandorle/">Mandorle</a></td><td>1</td><td>manciata</td><td></td></tr></tbody></table></div></section><section class="block preparation-block"><h2>Preparazione</h2><ol class="steps"><li><p><strong>Il finocchietto</strong></p><p>Mondo il finocchietto selvatico e lo lesso in abbondante acqua salata per circa mezz’ora.</p><p>Scolo e metto da parte l’acqua di bollitura, quindi trito grossolanamente e soffriggo con poco olio.</p></li><li><p><strong>La cipolla.</strong></p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_5741.jpg" width="219"/><figcaption>Soffriggo la cipolla</figcaption></figure><p>A parte faccio dorare, a fuoco lento, la cipolla tritata finemente.</p></li><li><p><strong>Il concentrato di pomodoro.</strong></p><p>Sciolgo il concentrato di pomodoro in mezzo bicchiere di di acqua e mezzo bicchiere di vino bianco.</p><p>Lavoro il composto con una spatola di legno affinché si trasformi in una crema.</p></li><li><p><strong>Le alici.</strong></p><p>Aggiungo le alici sotto sale lavate e diliscate e le faccio sciogliere dolcemente.</p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_5746.jpg" width="219"/><figcaption>La base</figcaption></figure></li><li><p><strong>La base.</strong></p><p>Unisco alla cipolla con le alici una metà delle sarde diliscate, il concentrato di pomodoro, il fìnocchietto, l’uva passa con i pinoli e lo zafferano e faccio cuocere a fuoco lento per circa mezz’ora.</p></li><li><p><strong>La cottura.</strong></p><p>Allungo il composto, di tanto in tanto, con l’acqua di cottura del finocchietto. A parte friggo l’altra metà delle alici diliscate, e dopo averle fatte dorare depositatele su della carta assorbente per eliminare l’olio superfluo. In alternativa posso anche solo rosolarle per un un paio di minuti.</p></li><li><p><strong>La pasta.</strong></p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_3714.jpg" width="219"/><figcaption>Cottura della pasta</figcaption></figure><p>Faccio lessare i bucatini nella restante acqua dei finocchietti. Li scolo molto al dente.</p><figure class="step-photo-left step-photo" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_3717.jpg" width="219"/><figcaption>Integro</figcaption></figure><p>Mescolo con il condimento, eventualmente aggiungo un poco di acqua di cottura. e li metto in un piatto da forno, aggiungendo le sarde.</p><p>Il tempo necessario a cuocere le sarde di guarnizione e asciugare in superfice la pasta.</p></li><li><p><strong>Servizio.</strong></p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_3726.jpg" width="219"/><figcaption>Pronto in tavola</figcaption></figure><p>Servo spolverando a piacere con pane grattugiato tostato.</p></li></ol></section><section class="notes"><h2>Note e osservazioni</h2><p></p></section></div>
+<div class="recipe-content"><h1>Pasta con le sarde</h1><section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#primi">Primi</a></span></div><div class="meta-card"><strong>Geografia</strong><span><a href="../../geografia/italia-sicilia-palermo/">Italia - Sicilia - Palermo</a></span></div><div class="meta-card"><strong>Fonte</strong><span></span></div><div class="meta-card"><strong>Porzioni</strong><span>4</span></div><div class="meta-card"><strong>Tempo attivo</strong><span>45-60 min</span></div><div class="meta-card"><strong>Tempo cottura</strong><span>30 min</span></div><div class="meta-card"><strong>Tempo riposo</strong><span></span></div><div class="meta-card"><strong>Tempo totale</strong><span></span></div><div class="meta-card recipe-meta-secondary"><strong>Stagione</strong><span>primavera / estate</span></div><div class="meta-card recipe-meta-secondary"><strong>Kcal indicative</strong><span>~540 kcal / porzione</span></div><div class="meta-card recipe-meta-secondary"><strong>Copertura kcal</strong><span>7/10 ingredienti pesati</span></div><div class="meta-card recipe-meta-secondary"><strong>CO2 stimata</strong><span>bassa</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Porzioni:</strong> 4</span><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 45-60 min</span><span class="recipe-time-meta"><strong>Cottura:</strong> 30 min</span><span class="recipe-season-meta"><strong>Stagione:</strong> primavera / estate</span><span class="recipe-energy-meta"><strong>Kcal indicative:</strong> ~540 kcal / porzione</span><span class="recipe-co2-meta"><strong>CO2:</strong> bassa</span><span class="recipe-quick-meta-sep" aria-hidden="true">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> arachidi, cereali contenenti glutine, noci, pesce</span></section><section class="lead"><h2>Introduzione e contesto</h2><figure class="step-photo step-photo-large" style="width: 652px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/01.jpg" width="652"/></figure><p>A me è stata insegnata così. A Palermo. Poi ho cercato di scriverla anni dopo. Non so se perfetta...</p></section><section class="block ingredients-block"><h2>Ingredienti</h2><div class="table-wrap"><table class="recipe-table ingredients-table"><thead><tr><th>Ingrediente</th><th>Quantità</th><th>Unità</th><th>Note</th><th>Qualità</th></tr></thead><tbody><tr><td><a href="../../indici/ingredienti/bucatini/">Bucatini</a></td><td>500</td><td>gr</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/finocchietto/">Finocchietto</a></td><td>1</td><td>mazzetto</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/cipolla/">Cipolla</a></td><td>1</td><td>n</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/concentrato-di-pomodoro/">Concentrato di pomodoro</a></td><td>1</td><td>cucchiaio</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/alici-sotto-sale/">Alici sotto sale</a></td><td>5</td><td>n</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/uva-passa/">Uva passa</a></td><td>1</td><td>manciata</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/pinoli/">Pinoli</a></td><td>1</td><td>manciata</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/zafferano/">Zafferano</a></td><td>1</td><td>bustina</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/pangrattato/">Pangrattato</a></td><td>qb</td><td></td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/olio-extra-vergine-d-oliva/">Olio extra vergine d'oliva</a></td><td>2</td><td>cucchiai</td><td></td><td></td></tr><tr><td><a href="../../indici/ingredienti/mandorle/">Mandorle</a></td><td>1</td><td>manciata</td><td></td><td></td></tr></tbody></table></div></section><section class="block preparation-block"><h2>Preparazione</h2><ol class="steps"><li><p><strong>Il finocchietto</strong></p><p>Mondo il finocchietto selvatico e lo lesso in abbondante acqua salata per circa mezz’ora.</p><p>Scolo e metto da parte l’acqua di bollitura, quindi trito grossolanamente e soffriggo con poco olio.</p></li><li><p><strong>La cipolla.</strong></p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_5741.jpg" width="219"/><figcaption>Soffriggo la cipolla</figcaption></figure><p>A parte faccio dorare, a fuoco lento, la cipolla tritata finemente.</p></li><li><p><strong>Il concentrato di pomodoro.</strong></p><p>Sciolgo il concentrato di pomodoro in mezzo bicchiere di di acqua e mezzo bicchiere di vino bianco.</p><p>Lavoro il composto con una spatola di legno affinché si trasformi in una crema.</p></li><li><p><strong>Le alici.</strong></p><p>Aggiungo le alici sotto sale lavate e diliscate e le faccio sciogliere dolcemente.</p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_5746.jpg" width="219"/><figcaption>La base</figcaption></figure></li><li><p><strong>La base.</strong></p><p>Unisco alla cipolla con le alici una metà delle sarde diliscate, il concentrato di pomodoro, il fìnocchietto, l’uva passa ammollata con i pinoli e lo zafferano e faccio cuocere a fuoco lento per ca. un quarto d'ora.</p></li><li><p><strong>La cottura.</strong></p><p>Allungo il composto, di tanto in tanto, con l’acqua di cottura del finocchietto. A parte friggo l’altra metà delle alici diliscate, e dopo averle fatte dorare depositatele su della carta assorbente per eliminare l’olio superfluo. In alternativa posso anche solo rosolarle per un un paio di minuti.</p></li><li><p><strong>La pasta.</strong></p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_3714.jpg" width="219"/><figcaption>Cottura della pasta</figcaption></figure><p>Faccio lessare i bucatini nella restante acqua dei finocchietti. Li scolo molto al dente.</p><figure class="step-photo-left step-photo" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_3717.jpg" width="219"/><figcaption>Integro</figcaption></figure><p>Mescolo con il condimento, eventualmente aggiungo un poco di acqua di cottura. e li metto in un piatto da forno, aggiungendo le sarde.</p><p>Il tempo necessario a cuocere le sarde di guarnizione e asciugare in superfice la pasta.</p></li><li><p><strong>Servizio.</strong></p><figure class="step-photo step-photo-right" style="width: 219px; max-width: 100%;"><img src="../../foto/pasta-con-le-sarde/IMG_3726.jpg" width="219"/><figcaption>Pronto in tavola</figcaption></figure><p>Servo spolverando a piacere con pane grattugiato tostato.</p></li></ol></section><section class="notes"><h2>Note e osservazioni</h2><p></p></section></div>
 <section class="transversal-continuation recipe-extension" aria-label="Prosecuzione trasversale"><h2>Continua il racconto</h2><div class="story-sequence-head story-territory-head"><h3>Territori documentati</h3></div><a class="story-place story-territory-link" href="/geografia/italia-sicilia-palermo/"><strong>Provincia di Palermo</strong></a><section class="story-sequence place-corpus-fotografie" data-corpus="fotografie"><div class="story-sequence-head"><h3>Album fotografici</h3></div><div class="place-corpus-sequence" data-place-corpus-total="2"><p class="place-corpus-count" data-place-corpus-count aria-live="polite">2 di 2</p><div class="place-content-list place-corpus-group"><a class="place-content-card" href="/fotografia/117-bagheria-aspra-1988/" data-content-id="album-117"><img src="https://lh3.googleusercontent.com/pw/AP1GczNg5DvAca76TDuE_97MvELvNs2ZnmCv36xvtJny9yDIDsZQlNB5Lh6EWvWqCywPtRQRwVOVoVNJ_rkppJ_yrVJmXt9KzCog7tunukQf_ljdfVKV9gV9=w1600-h1600-no" alt="" loading="lazy" referrerpolicy="no-referrer"><strong>Bagheria Aspra 1988</strong></a><a class="place-content-card" href="/fotografia/235-palermo/" data-content-id="album-235"><img src="/fotografia/assets/covers/album-235.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><strong>Palermo</strong></a></div></div></section></section><footer class="site-footer recipe-footer"><div class="site-footer-left"><a aria-label="Licenza Creative Commons BY-NC-SA" class="cc-link" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licenza Creative Commons BY-NC-SA" src="../../foto/licenze/Cc-by-nc-sa_icon.svg"/></a></div><nav aria-label="Strumenti pagina" class="site-footer-center"><a aria-label="Informativa" class="site-footer-icon recipe-tool-info" href="../../informativa.html" title="Informativa"><img alt="" src="../../foto/ui/info-light.svg"/></a><a aria-label="Scrivimi" class="site-footer-icon recipe-tool-mail" href="../../scrivimi.html" title="Scrivimi"><img alt="" src="../../foto/ui/mail-light.svg"/></a><a aria-label="Stampa pagina" class="site-footer-icon js-print-link js-editorial-print-link recipe-tool-print" href="#" title="Stampa pagina"><img alt="" src="../../foto/ui/print-light.svg"/></a><a aria-label="Copia URL" class="site-footer-icon recipe-tool-link" href="#" title="Copia URL"><img alt="" src="../../foto/ui/link-light.svg"/></a></nav><div class="site-footer-right"><a aria-label="Pasta con le sarde" class="site-footer-qr-link recipe-qrcode-link" href="../../foto/pasta-con-le-sarde/qr-code.png" title="Pasta con le sarde"><img alt="Pasta con le sarde" src="../../foto/pasta-con-le-sarde/qr-code.png" title="Pasta con le sarde"/></a></div></footer>
 </main>
 </main>
@@ -709,13 +724,17 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 })();</script>
 <script id="recipe-tools-script">(function(){
-  function isInternalListReferrer(ref){
+  function recipeBackHref(){
+    var fallback = '../../indici/ricette.html';
     try{
-      if(!ref) return false;
-      var u = new URL(ref);
-      return u.origin === window.location.origin && (/\/indici\/(ricette|ingredienti|fonti|geografia)\.html$/i.test(u.pathname) || /\/geografia(?:\/[^/?#]+)*\/?$/i.test(u.pathname));
+      if(!document.referrer) return fallback;
+      var previous = new URL(document.referrer, window.location.href);
+      var current = new URL(window.location.href);
+      if(previous.origin !== current.origin) return fallback;
+      if(previous.pathname === current.pathname && previous.search === current.search) return fallback;
+      return previous.href;
     }catch(e){
-      return false;
+      return fallback;
     }
   }
 
@@ -801,6 +820,10 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   function openExternalOverlay(link){
+    if(window.RicettarioDocumentarySource){
+      window.RicettarioDocumentarySource.open(link);
+      return;
+    }
     var overlay = ensureLicenseOverlay();
     var frame = overlay.querySelector('.recipe-license-frame');
     var title = overlay.querySelector('.recipe-license-title');
@@ -857,19 +880,10 @@ document.addEventListener('DOMContentLoaded', function(){
     bindCmsEditShortcut();
     var printBtn = document.querySelector('.recipe-tool-print, .js-editorial-print-link, .js-print-link');
     var linkBtn = document.querySelector('.recipe-tool-link');
-    var backBtn = document.querySelector('.recipe-nav-back');
+    var backBtn = document.querySelector('.recipe-back-link');
     var ccLink = document.querySelector('.cc-link');
 
-    if(backBtn){
-      backBtn.addEventListener('click', function(ev){
-        ev.preventDefault();
-        if(isInternalListReferrer(document.referrer)){
-          history.back();
-          return;
-        }
-        window.location.href = '../../indici/ricette.html';
-      });
-    }
+    if(backBtn) backBtn.setAttribute('href', recipeBackHref());
 
     if(printBtn){
       printBtn.addEventListener('click', function(ev){
@@ -1298,6 +1312,6 @@ document.addEventListener('DOMContentLoaded', function(){
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',initRecipeSearch); else initRecipeSearch();
 })();
 </script>
-<script src="../../foto/ui/site-navigation.js?v=af00e0d6eaa4"></script>
+<script src="../../foto/ui/site-navigation.js?v=0d7df6a5f6ce"></script>
 </body>
 </html>

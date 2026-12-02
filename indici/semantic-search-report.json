@@ -1,7 +1,7 @@
 {
   "versione": "CMS2-R18-103",
   "semantica_versione": "CMS2-R18-169",
-  "timestamp": "2026-11-27T15:00:34",
+  "timestamp": "2026-12-02T20:39:35",
   "root": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT",
   "search_data": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT\\indici\\search-data.json",
   "semantica": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\CMS\\ingredienti-semantica.json",
@@ -1586,6 +1586,7 @@
         "Zenzero",
         "Vino bianco secco",
         "Concentrato di pomodoro",
+        "Aglio",
         "Olio extra vergine d'oliva",
         "Sale",
         "Pepe",
@@ -1611,10 +1612,11 @@
         "vino",
         "vino rosso",
         "barbera",
+        "erbe aromatiche",
+        "aglio",
         "olio",
         "frutti",
-        "olive",
-        "erbe aromatiche"
+        "olive"
       ],
       "regole_matchate": [
         "spaghetti",
@@ -1623,6 +1625,7 @@
         "capperi",
         "sale",
         "barbera",
+        "aglio",
         "olio",
         "olive",
         "prezzemolo"
@@ -1685,7 +1688,9 @@
         "Aglio",
         "Olio extra vergine d'oliva",
         "Origano",
-        "Pistilli di zafferano"
+        "Pistilli di zafferano",
+        "Sale",
+        "Pepe"
       ],
       "termini_ricerca": [
         "semola grano duro",
@@ -1742,7 +1747,8 @@
         "Aglio",
         "Pinoli",
         "Olio extra vergine d'oliva",
-        "Pecorino romano DOP"
+        "Pecorino romano DOP",
+        "Sale"
       ],
       "termini_ricerca": [
         "semola grano duro",
@@ -1769,7 +1775,8 @@
         "aglio",
         "olio",
         "frutti",
-        "olive"
+        "olive",
+        "spezie"
       ],
       "regole_matchate": [
         "spaghetti",
@@ -1779,7 +1786,8 @@
         "mandorla",
         "olio",
         "olive",
-        "pecorino"
+        "pecorino",
+        "sale"
       ],
       "modificato": true
     },
@@ -2083,7 +2091,7 @@
       "fonte_semantica": "html-ingredienti",
       "ingredienti_usati": [
         "Mezze penne rigate",
-        "Capperi di Pantelleria IGP",
+        "Cappero delle Isole Eolie DOP",
         "Alici sotto sale",
         "Pomodorini",
         "Peperoncino",
@@ -2146,7 +2154,11 @@
         "Mazzancolle",
         "Porro",
         "Zucchine",
-        "Zafferano"
+        "Zafferano",
+        "Vino bianco secco",
+        "Olio extra vergine d'oliva",
+        "Sale",
+        "Pepe"
       ],
       "termini_ricerca": [
         "semola grano duro",
@@ -2169,7 +2181,13 @@
         "verdure",
         "erbe aromatiche",
         "aglio",
-        "spezie"
+        "spezie",
+        "vino",
+        "vino rosso",
+        "barbera",
+        "olio",
+        "frutti",
+        "olive"
       ],
       "regole_matchate": [
         "spaghetti",
@@ -2178,7 +2196,10 @@
         "mazzancolla",
         "porri",
         "zucchine",
-        "sale"
+        "sale",
+        "barbera",
+        "olio",
+        "olive"
       ],
       "modificato": true
     },
@@ -2349,6 +2370,7 @@
         "Olio extra vergine d'oliva",
         "Aglio",
         "Basilico",
+        "Timo",
         "Sale",
         "Pepe"
       ],
@@ -2553,7 +2575,7 @@
         "Prezzemolo",
         "Aglio",
         "Capperi di Pantelleria IGP",
-        "Alici sotto sale",
+        "Acciughe sotto sale del mar Ligure IGP",
         "Mollica di pane imbevuto di latte",
         "Olio extra vergine d'oliva",
         "Aceto di vino bianco",
@@ -2561,9 +2583,8 @@
       ],
       "termini_ricerca": [
         "pesce",
-        "prodotto conservato",
-        "alici",
         "prodotto fresco",
+        "alici",
         "latte",
         "farina frumento"
       ],
@@ -2577,25 +2598,25 @@
         "verdure",
         "aglio",
         "capperi",
+        "spezie",
         "olio",
         "frutti",
         "olive",
         "vino",
         "vino rosso",
-        "barbera",
-        "spezie"
+        "barbera"
       ],
       "regole_matchate": [
         "prezzemolo",
         "aglio",
         "capperi",
+        "sale",
         "alici",
         "latte",
         "farina",
         "olio",
         "olive",
-        "barbera",
-        "sale"
+        "barbera"
       ],
       "modificato": true
     },
@@ -2804,7 +2825,9 @@
         "Olio extra vergine d'oliva",
         "Peperoncino",
         "Pangrattato",
-        "Prezzemolo"
+        "Prezzemolo",
+        "Limone",
+        "Finocchietto sevatico"
       ],
       "termini_ricerca": [
         "semola grano duro",
@@ -2813,7 +2836,9 @@
         "muggine",
         "prodotto conservato",
         "bottarga",
-        "farina frumento"
+        "farina frumento",
+        "erbe aromatiche",
+        "finocchietto selvatico"
       ],
       "allergeni": [
         "cereali contenenti glutine",
@@ -2826,7 +2851,9 @@
         "olio",
         "frutti",
         "olive",
-        "spezie"
+        "spezie",
+        "agrumi",
+        "limone"
       ],
       "regole_matchate": [
         "spaghetti",
@@ -2836,7 +2863,9 @@
         "olive",
         "sale",
         "farina",
-        "prezzemolo"
+        "prezzemolo",
+        "limone",
+        "finocchietto"
       ],
       "modificato": true
     },
@@ -2846,7 +2875,7 @@
       "fonte_semantica": "html-ingredienti",
       "ingredienti_usati": [
         "Spaghetti o vermicelli",
-        "Aglio",
+        "Aglio bianco polesano DOP",
         "Peperoncini secchi piccanti",
         "Olive di Gaeta DOP",
         "Capperi di Pantelleria IGP",
@@ -3118,7 +3147,8 @@
         "Prezzemolo",
         "Origano",
         "Limone",
-        "Pepe"
+        "Pepe",
+        "Aglio"
       ],
       "termini_ricerca": [
         "pesce",
@@ -3141,7 +3171,9 @@
         "spezie",
         "erbe aromatiche",
         "agrumi",
-        "limone"
+        "limone",
+        "verdure",
+        "aglio"
       ],
       "regole_matchate": [
         "alici",
@@ -3151,7 +3183,8 @@
         "olive",
         "sale",
         "prezzemolo",
-        "limone"
+        "limone",
+        "aglio"
       ],
       "modificato": true
     },

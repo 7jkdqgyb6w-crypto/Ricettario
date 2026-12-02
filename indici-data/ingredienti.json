@@ -1,4 +1,10 @@
 {
+  "acciughe-sotto-sale-del-mar-ligure-igp": {
+    "titolo": "Acciughe Sotto Sale Del Mar Ligure Igp",
+    "immagini": [
+      "../foto/indici/ingredienti/acciughe-sotto-sale-del-mar-ligure-igp/qr-code.png"
+    ]
+  },
   "aceto": {
     "titolo": "Aceto",
     "html": "<p>In generale preferisco l'aceto che faccio in casa. Nell'apposito contenitore in vetro aggiungo periodicamente alla \"madre\" il vino rosso che avanza... e lascio riposare e trasformarsi per alcuni mesi. Poi di tanto in tanto estraggo l'aceto per riempire dei piccoli contenitori in vetro in cui conservo l'aceto.<br>Forse non è eccelso, ma sono certo che sia fatto con vino discreto.<br>Questo non ha nulla a che fare con l'Aceto Balsamico tradizionale di Modena, i cui usi sono molto specifici.</p><p><strong>Aceto Balsamico Tradizionale Di Modena Dop.</strong></p><p>Lo utilizzo raramente perché ritengo che solo pochi piatti meritano di essere accompagnati a questo nettare.<br>Ma ho la fortuna di essere amico di Roberto L. che lo produce per uso proprio...<br>Peraltro oltre al DOP per il \"Tradizionale\" vi è un IGP per un prodotto profumato ma molto diverso. Molto più economico, molto più \"aceto\".<br>Per il ricettario contemplo solo il DOP, ragione per cui indico solo questo prodotto. Senza certificazione si parla di altro. Non contemplo.</p>",
@@ -26,6 +32,12 @@
     "html": "<p>Vi sono diverse varietà di aglio. Io in generale, forse per la mia storia, preferisco l'aglio \"di montagna\", a spicchi più piccoli e un profumo meno invasivo.</p><p><br></p>",
     "immagini": [
       "../foto/indici/ingredienti/aglio/qr-code.png"
+    ]
+  },
+  "aglio-bianco-polesano-dop": {
+    "titolo": "Aglio Bianco Polesano Dop",
+    "immagini": [
+      "../foto/indici/ingredienti/aglio-bianco-polesano-dop/qr-code.png"
     ]
   },
   "agnello": {
@@ -231,6 +243,12 @@
       "../foto/indici/ingredienti/capperi-di-pantelleria-igp/marchio-dop.jpg",
       "../foto/indici/ingredienti/capperi-di-pantelleria-igp/marchio-igp.jpg",
       "../foto/indici/ingredienti/capperi-di-pantelleria-igp/marchio-prodotto-cappero-delle-isole-eolie-dop.png"
+    ]
+  },
+  "cappero-delle-isole-eolie-dop": {
+    "titolo": "Cappero Delle Isole Eolie Dop",
+    "immagini": [
+      "../foto/indici/ingredienti/cappero-delle-isole-eolie-dop/qr-code.png"
     ]
   },
   "carciofi": {
@@ -531,6 +549,12 @@
     "titolo": "Finocchietto",
     "immagini": [
       "../foto/indici/ingredienti/finocchietto/qr-code.png"
+    ]
+  },
+  "finocchietto-sevatico": {
+    "titolo": "Finocchietto Sevatico",
+    "immagini": [
+      "../foto/indici/ingredienti/finocchietto-sevatico/qr-code.png"
     ]
   },
   "funghi-porcini": {

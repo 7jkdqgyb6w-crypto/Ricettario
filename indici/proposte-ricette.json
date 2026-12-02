@@ -989,7 +989,7 @@
     "titolo": "Paccheri di Gragnano IGP con orata, pomodorini, capperi e zenzero",
     "proposte": {
       "porzioni": "4",
-      "tempo_attivo": "30-45 min",
+      "tempo_attivo": "45-60 min",
       "tempo_cottura": "30-45 min",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
@@ -1214,7 +1214,7 @@
     "proposte": {
       "porzioni": "4",
       "tempo_attivo": "30-45 min",
-      "tempo_cottura": "30-45 min",
+      "tempo_cottura": "2 h circa",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
@@ -1271,7 +1271,7 @@
     "titolo": "Paté di fegato",
     "proposte": {
       "porzioni": "4-6",
-      "tempo_attivo": "30-45 min",
+      "tempo_attivo": "45-60 min",
       "tempo_cottura": "2 h circa",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
@@ -1310,7 +1310,7 @@
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
         "Mezze penne rigate",
-        "Capperi di Pantelleria IGP",
+        "Cappero delle Isole Eolie DOP",
         "Alici sotto sale",
         "Pomodorini",
         "Peperoncino",
@@ -1337,7 +1337,7 @@
     "titolo": "Penne con mazzancolle alle verdure",
     "proposte": {
       "porzioni": "4",
-      "tempo_attivo": "30-45 min",
+      "tempo_attivo": "45-60 min",
       "tempo_cottura": "30-45 min",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
@@ -1519,9 +1519,9 @@
     "titolo": "Ribollita",
     "proposte": {
       "porzioni": "4",
-      "tempo_attivo": "15-30 min",
-      "tempo_cottura": "15-30 min",
-      "tempo_riposo": "30 min",
+      "tempo_attivo": "45-60 min",
+      "tempo_cottura": "2 h circa",
+      "tempo_riposo": "24 h",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
         "ribollita"
@@ -1530,13 +1530,13 @@
     "confidenza": "bassa",
     "confidenza_campi": {
       "porzioni": "bassa",
-      "tempi": "bassa",
+      "tempi": "media",
       "ingredienti_chiave": "media"
     },
     "note": [
-      "fallback standard da validare",
-      "riposo dedotto da testo",
-      "cottura breve stimata per assenza di segnali di lunga cottura",
+      "range standard per primo piatto da validare",
+      "riposo/ammollo dedotto da parole chiave",
+      "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
       "ingredienti chiave proposti da tabella ingredienti/titolo"
     ],
@@ -1575,10 +1575,10 @@
     "slug": "riso-cozze-e-patate",
     "titolo": "Riso cozze e patate",
     "proposte": {
-      "porzioni": "4-6",
+      "porzioni": "4",
       "tempo_attivo": "30-45 min",
       "tempo_cottura": "2 h circa",
-      "tempo_riposo": "30 min",
+      "tempo_riposo": "24-48 h",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
         "Cozze",
@@ -1588,15 +1588,15 @@
         "Pomodori pelati san Marzano DOP"
       ]
     },
-    "confidenza": "media",
+    "confidenza": "bassa",
     "confidenza_campi": {
-      "porzioni": "media",
+      "porzioni": "bassa",
       "tempi": "media",
       "ingredienti_chiave": "media"
     },
     "note": [
-      "porzioni stimate dalla quantità di pasta/riso",
-      "riposo dedotto da testo",
+      "range standard per primo piatto da validare",
+      "riposo/ammollo dedotto da parole chiave",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
       "ingredienti chiave proposti da tabella ingredienti/titolo"
@@ -1671,7 +1671,7 @@
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
         "Capperi di Pantelleria IGP",
-        "Alici sotto sale",
+        "Acciughe sotto sale del mar Ligure IGP",
         "Mollica di pane imbevuto di latte"
       ]
     },
@@ -1759,10 +1759,10 @@
     "slug": "soupe-au-pistou",
     "titolo": "Soupe au pistou",
     "proposte": {
-      "porzioni": "20",
+      "porzioni": "4",
       "tempo_attivo": "45-60 min",
       "tempo_cottura": "2 h circa",
-      "tempo_riposo": "30 min",
+      "tempo_riposo": "24-48 h",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
         "Fagioli bianchi e rossi",
@@ -1773,15 +1773,15 @@
         "Porro"
       ]
     },
-    "confidenza": "media",
+    "confidenza": "bassa",
     "confidenza_campi": {
-      "porzioni": "alta",
+      "porzioni": "bassa",
       "tempi": "media",
       "ingredienti_chiave": "media"
     },
     "note": [
-      "porzioni esplicite nel testo",
-      "riposo dedotto da testo",
+      "range standard per primo piatto da validare",
+      "riposo/ammollo dedotto da parole chiave",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
       "ingredienti chiave proposti da tabella ingredienti/titolo"
@@ -1800,7 +1800,8 @@
       "ingredienti_chiave": [
         "Spaghetti",
         "Bottarga di muggine",
-        "Peperoncino"
+        "Peperoncino",
+        "Finocchietto sevatico"
       ]
     },
     "confidenza": "bassa",
@@ -1856,7 +1857,7 @@
     "titolo": "Straccetti di pollo al limone",
     "proposte": {
       "porzioni": "4-6",
-      "tempo_attivo": "15-30 min",
+      "tempo_attivo": "30-45 min",
       "tempo_cottura": "15 min circa",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
@@ -1884,7 +1885,7 @@
     "titolo": "Straccetti su letto di porri con rucola e aceto balsamico di Modena",
     "proposte": {
       "porzioni": "4-6",
-      "tempo_attivo": "15-30 min",
+      "tempo_attivo": "30-45 min",
       "tempo_cottura": "30-45 min",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
@@ -1943,7 +1944,7 @@
     "proposte": {
       "porzioni": "4-6",
       "tempo_attivo": "45-60 min",
-      "tempo_cottura": "1 h 30 min - 2 h",
+      "tempo_cottura": "20 min circa",
       "tempo_riposo": "2-12 h",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
@@ -1958,13 +1959,13 @@
     "confidenza": "bassa",
     "confidenza_campi": {
       "porzioni": "bassa",
-      "tempi": "bassa",
+      "tempi": "media",
       "ingredienti_chiave": "media"
     },
     "note": [
       "range standard per secondo piatto da validare",
       "riposo dedotto da marinatura",
-      "cottura lunga stimata da tecnica/parole chiave",
+      "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
       "ingredienti chiave proposti da tabella ingredienti/titolo"
     ],
@@ -2003,7 +2004,7 @@
     "titolo": "Tortino di alici",
     "proposte": {
       "porzioni": "4-6",
-      "tempo_attivo": "30-45 min",
+      "tempo_attivo": "45-60 min",
       "tempo_cottura": "30-45 min",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
