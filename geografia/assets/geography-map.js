@@ -380,7 +380,10 @@
         });
       }))
         .then(function (resources) {
-          items.forEach(function (container) { initialize(container, resources[0], resources[1], resources[2]); });
+          var points = resources[1].map(function (row) {
+            return row.display_label ? { ...row, label: row.display_label } : row;
+          });
+          items.forEach(function (container) { initialize(container, resources[0], points, resources[2]); });
         })
         .catch(function (error) {
           items.forEach(function (container) {
@@ -398,11 +401,69 @@
       if (!response.ok) throw new Error('Indice geografico non disponibile');
       return response.json();
     }).then(function (rows) {
+      rows = rows.map(function (row) {
+        return row.display_label ? { ...row, label: row.display_label, aliases: [row.label, ...(row.aliases || [])] } : row;
+      });
       var byId = new Map(rows.map(function (row) { return [row.id, row]; }));
-      var adminRows = rows.filter(function (row) { return row.administrative_visible !== false; });
+      var italian = rows.find(function (row) { return row.istat_it; })?.istat_it;
+      var localitiesByMunicipality = new Map();
+      Object.entries(italian?.localizations || {}).forEach(function (entry) {
+        var locality = byId.get(entry[0]);
+        var municipality = entry[1].municipality_key;
+        if (!locality || !municipality) return;
+        if (!localitiesByMunicipality.has(municipality)) localitiesByMunicipality.set(municipality, []);
+        localitiesByMunicipality.get(municipality).push(locality);
+      });
+      var adminRows = rows.filter(function (row) {
+        return row.administrative_visible !== false
+          && !(italian && (row.istat_it_managed || italian.localizations?.[row.id]));
+      });
+      if (italian) {
+        italian.nodes.forEach(function (item) {
+          var row = {
+            id: item.key, label: item.display_label || item.label,
+            kind: item.level === 'stato' ? 'country' : item.level,
+            istatRoute: item.route, istatUrl: item.public_url,
+            broader: item.parent_key ? [{id: item.parent_key, relation: 'amministrativa'}] : []
+          };
+          byId.set(row.id, row);
+          adminRows.push(row);
+        });
+      }
       var territoryRows = rows.filter(function (row) { return row.territorial_visible !== false; });
-      var alphabetRows = rows.filter(function (row) { return row.index_visible !== false; });
-      var searchableRows = rows.filter(function (row) { return row.search_visible !== false; });
+      var istatNodes = new Map((italian?.nodes || []).map(function (node) { return [node.key, node]; }));
+      function publicPlaces(visibility) {
+        var grouped = new Map();
+        var result = [];
+        var kinds = {stato: 'Stato', regione: 'Regione', uts: 'Provincia', comune: 'Comune'};
+        function officialEntry(node) {
+          return {
+            id: node.key, kind: kinds[node.level], label: node.display_label || node.label,
+            href: node.public_url || (node.route ? '/geografia/' + encodeURIComponent(node.route) + '/' : '#istat-' + node.key),
+            aliases: [node.label]
+          };
+        }
+        rows.forEach(function (row) {
+          if (row[visibility] === false) return;
+          var node = istatNodes.get(row.administrative_key || italian?.bound_aliases?.[row.id]);
+          if (node) {
+            if (!grouped.has(node.key)) grouped.set(node.key, officialEntry(node));
+            grouped.get(node.key).aliases.push(row.label, ...(row.aliases || []));
+            return;
+          }
+          if (row.istat_it_managed && ['province', 'provincia', 'metropolitan_city'].includes(row.kind)) {
+            result.push({ ...row, label: row.label + ' (scheda provinciale)' });
+          } else {
+            result.push(row);
+          }
+        });
+        istatNodes.forEach(function (node) {
+          if (!node.route && !grouped.has(node.key)) grouped.set(node.key, officialEntry(node));
+        });
+        return result.concat(Array.from(grouped.values()));
+      }
+      var alphabetRows = publicPlaces('index_visible');
+      var searchableRows = publicPlaces('search_visible');
       function branchFor(edge) {
         return edge.relation === 'amministrativa' ? 'amministrativa'
           : ['territoriale', 'storico_culturale', 'fisico_geografica'].includes(edge.relation)
@@ -461,15 +522,18 @@
       }
       function node(row, branch, trail) {
         var li = document.createElement('li');
+        if (branch === 'amministrativa' && Object.hasOwn(row, 'istatRoute')) li.id = 'istat-' + row.id;
+        var route = Object.hasOwn(row, 'istatRoute') ? row.istatRoute : row.id;
         var link = document.createElement('a');
         link.className = 'geo-tree-link';
-        link.href = '/geografia/' + encodeURIComponent(row.id) + '/';
+        link.href = row.istatUrl || (route ? '/geografia/' + encodeURIComponent(route) + '/' : '#istat-' + row.id);
         link.textContent = row.label;
         li.appendChild(link);
+        var localities = branch === 'amministrativa' ? (localitiesByMunicipality.get(row.id) || []) : [];
         var next = Array.from((children[branch].get(row.id) || new Map()).values()).filter(function (child) {
           return !trail.includes(child.id);
         });
-        if (next.length) {
+        if (next.length || localities.length) {
           var button = document.createElement('button');
           button.type = 'button';
           button.className = 'geo-tree-toggle';
@@ -482,6 +546,24 @@
           function appendChildren() {
             var list = document.createElement('ul');
             ordered(next).forEach(function (child) { list.appendChild(node(child, branch, trail.concat(child.id))); });
+            if (localities.length) {
+              var group = document.createElement('li');
+              var title = document.createElement('span');
+              title.textContent = 'Località collegate';
+              group.appendChild(title);
+              var localityList = document.createElement('ul');
+              ordered(localities).forEach(function (locality) {
+                var item = document.createElement('li');
+                var localityLink = document.createElement('a');
+                localityLink.className = 'geo-tree-link';
+                localityLink.href = '/geografia/' + encodeURIComponent(locality.id) + '/';
+                localityLink.textContent = locality.label;
+                item.appendChild(localityLink);
+                localityList.appendChild(item);
+              });
+              group.appendChild(localityList);
+              list.appendChild(group);
+            }
             li.appendChild(list);
           }
           button.addEventListener('click', function () {
@@ -512,6 +594,74 @@
       var admin = host.querySelector('[data-geo-tree="amministrativa"]');
       ordered(adminRows.filter(function (row) { return ['country', 'stato', 'paese'].includes(row.kind); }))
         .forEach(function (row) { admin.appendChild(node(row, 'amministrativa', [row.id])); });
+      var territoryPanel;
+      function showTerritoryContents(row) {
+        var families = row?.istatRoute === null && italian?.locality_content?.[row.id];
+        var titles = {fotografie: 'Album fotografici', ricette: 'Ricette',
+          eccellenze: 'Eccellenze', approfondimenti: 'Approfondimenti'};
+        if (!families || !Object.values(families).some(function (cards) { return cards.length; })) return;
+        territoryPanel = document.createElement('section');
+        territoryPanel.className = 'place-corpus';
+        territoryPanel.id = 'istat-territory-contents';
+        var title = document.createElement('h2');
+        title.id = 'istat-territory-title';
+        title.tabIndex = -1;
+        title.textContent = row.label;
+        territoryPanel.setAttribute('aria-labelledby', title.id);
+        territoryPanel.appendChild(title);
+        Object.keys(titles).forEach(function (kind) {
+          var cards = families[kind] || [];
+          var list = document.createElement('ul');
+          cards.forEach(function (card) {
+            var urls = card.urls.filter(function (url) { return /^\/(?![\/\\])/.test(url); });
+            if (!urls.length) return;
+            var item = document.createElement('li');
+            urls.forEach(function (url, index) {
+              var link = document.createElement('a');
+              link.href = url;
+              link.textContent = urls.length > 1 ? card.title + ' (' + (index + 1) + ')' : card.title;
+              if (index) item.appendChild(document.createTextNode(' · '));
+              item.appendChild(link);
+            });
+            list.appendChild(item);
+          });
+          if (!list.childElementCount) return;
+          var heading = document.createElement('h3');
+          heading.textContent = titles[kind] + ' (' + list.childElementCount + ')';
+          territoryPanel.append(heading, list);
+        });
+        if (territoryPanel.childElementCount === 1) return;
+        host.before(territoryPanel);
+        return title;
+      }
+
+      function revealAdministrativeNode() {
+        if (territoryPanel) territoryPanel.remove();
+        var anchor;
+        try { anchor = decodeURIComponent(location.hash.slice(1)); } catch (_error) { return; }
+        if (!anchor.startsWith('istat-IT:')) return;
+        var trail = [];
+        var row = byId.get(anchor.slice(6));
+        while (row && Object.hasOwn(row, 'istatRoute') && !trail.includes(row.id)) {
+          trail.unshift(row.id);
+          row = byId.get(row.broader[0]?.id);
+        }
+        for (var id of trail) {
+          var branch = document.getElementById('istat-' + id);
+          if (!branch) return;
+          var button = branch.querySelector(':scope > button.geo-tree-toggle');
+          if (button && button.getAttribute('aria-expanded') === 'false') button.click();
+        }
+        var treeLink = document.getElementById(anchor)?.querySelector(':scope > .geo-tree-link');
+        var target = treeLink && (showTerritoryContents(byId.get(anchor.slice(6))) || treeLink);
+        if (target) {
+          target.tabIndex = -1;
+          target.focus();
+          target.scrollIntoView({block: 'center'});
+        }
+      }
+      revealAdministrativeNode();
+      window.addEventListener('hashchange', revealAdministrativeNode);
       var territorial = host.querySelector('[data-geo-tree="territoriale"]');
       ordered(territoryRows.filter(function (row) {
         return children.territoriale.has(row.id) && !visibleParents(row, 'territoriale').length;
@@ -595,7 +745,7 @@
         ordered(items).forEach(function (row) {
           var link = document.createElement('a');
           if (target === searchResults) link.className = 'geo-search-result';
-          link.href = '/geografia/' + encodeURIComponent(row.id) + '/';
+          link.href = row.href || '/geografia/' + encodeURIComponent(row.id) + '/';
           var strong = document.createElement('strong');
           appendHighlightedText(strong, row.label.trim(), query || '');
           link.appendChild(strong);
