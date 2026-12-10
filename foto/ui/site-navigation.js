@@ -15,6 +15,58 @@
   };
   var mobileQuery = window.matchMedia('(max-width: 54rem)');
 
+  function editorialTarget(href) {
+    if (!href || href.startsWith('#')) return null;
+    var url = new URL(href, document.baseURI);
+    if (url.origin !== siteRoot.origin || !url.pathname.startsWith(siteRoot.pathname)) return null;
+    var relative = url.pathname.slice(siteRoot.pathname.length);
+    var match = relative.match(/^(fotografia|indici\/ingredienti|geografia|approfondimenti|ricette)\/([^/]+)(?:\/index\.html|\/)?$/i);
+    if (!match) return null;
+    var slug;
+    try { slug = decodeURIComponent(match[2]); } catch (error) { return null; }
+    return /^[a-z0-9][a-z0-9_-]*$/i.test(slug) ? { kind: match[1].toLowerCase(), slug: slug } : null;
+  }
+
+  function setupEditorialShortcut() {
+    var selected = null;
+    function remember(event) {
+      var link = event.target.closest && event.target.closest('a[href]');
+      if (link) selected = editorialTarget(link.getAttribute('href'));
+    }
+    document.addEventListener('mouseover', remember, true);
+    document.addEventListener('focusin', remember, true);
+    document.addEventListener('keydown', function (event) {
+      if (!event.ctrlKey || !event.altKey || (event.key || '').toLowerCase() !== 'e' || event.repeat) return;
+      var field = event.target;
+      if (field && (field.isContentEditable || /^(input|textarea|select)$/i.test(field.tagName))) return;
+      var target = selected || editorialTarget(window.location.href);
+      if (!target || target.kind === 'ricette') return;
+
+      var base = 'http://127.0.0.1:5000';
+      var location = window.location;
+      if (location.port === '5000' || /\.app\.github\.dev$/i.test(location.hostname)) base = location.origin;
+      try {
+        base = window.localStorage.getItem('ricettario.cmsBaseUrl') || base;
+      } catch (error) {}
+      var album = target.kind === 'fotografia';
+      var editor;
+      try { editor = new URL(album ? 'fotografia-editor/' : '', base.replace(/\/+$/, '') + '/'); }
+      catch (error) { return; }
+      if (!/^https?:$/.test(editor.protocol)) return;
+      if (album) {
+        editor.searchParams.set('album_slug', target.slug);
+      } else {
+        editor.searchParams.set('mode', 'index-cards');
+        editor.searchParams.set('kind', target.kind === 'indici/ingredienti' ? 'ingredienti' : target.kind);
+        editor.searchParams.set('card', target.slug);
+      }
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      window.open(editor.href, '_blank', 'noopener');
+    }, true);
+  }
+  setupEditorialShortcut();
+
   function shuffledCopy(items, chooseIndex) {
     var shuffled = items.slice();
     for (var index = shuffled.length - 1; index > 0; index -= 1) {

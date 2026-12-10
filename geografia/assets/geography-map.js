@@ -522,11 +522,12 @@
       }
       function node(row, branch, trail) {
         var li = document.createElement('li');
+        if (branch === 'amministrativa' && row.cog_key) li.id = row.id;
         if (branch === 'amministrativa' && Object.hasOwn(row, 'istatRoute')) li.id = 'istat-' + row.id;
         var route = Object.hasOwn(row, 'istatRoute') ? row.istatRoute : row.id;
         var link = document.createElement('a');
         link.className = 'geo-tree-link';
-        link.href = row.istatUrl || (route ? '/geografia/' + encodeURIComponent(route) + '/' : '#istat-' + row.id);
+        link.href = row.href || row.istatUrl || (route ? '/geografia/' + encodeURIComponent(route) + '/' : '#istat-' + row.id);
         link.textContent = row.label;
         li.appendChild(link);
         var localities = branch === 'amministrativa' ? (localitiesByMunicipality.get(row.id) || []) : [];
@@ -639,21 +640,22 @@
         if (territoryPanel) territoryPanel.remove();
         var anchor;
         try { anchor = decodeURIComponent(location.hash.slice(1)); } catch (_error) { return; }
-        if (!anchor.startsWith('istat-IT:')) return;
+        var french = byId.get(anchor)?.cog_structure === true;
+        if (!french && !anchor.startsWith('istat-IT:')) return;
         var trail = [];
-        var row = byId.get(anchor.slice(6));
-        while (row && Object.hasOwn(row, 'istatRoute') && !trail.includes(row.id)) {
+        var row = byId.get(french ? anchor : anchor.slice(6));
+        while (row && (french ? row.cog_key : Object.hasOwn(row, 'istatRoute')) && !trail.includes(row.id)) {
           trail.unshift(row.id);
-          row = byId.get(row.broader[0]?.id);
+          row = byId.get(row.broader.find(function (edge) { return edge.relation === 'amministrativa'; })?.id);
         }
         for (var id of trail) {
-          var branch = document.getElementById('istat-' + id);
+          var branch = document.getElementById(french ? id : 'istat-' + id);
           if (!branch) return;
           var button = branch.querySelector(':scope > button.geo-tree-toggle');
           if (button && button.getAttribute('aria-expanded') === 'false') button.click();
         }
         var treeLink = document.getElementById(anchor)?.querySelector(':scope > .geo-tree-link');
-        var target = treeLink && (showTerritoryContents(byId.get(anchor.slice(6))) || treeLink);
+        var target = treeLink && (french ? treeLink : (showTerritoryContents(byId.get(anchor.slice(6))) || treeLink));
         if (target) {
           target.tabIndex = -1;
           target.focus();
@@ -662,57 +664,45 @@
       }
       revealAdministrativeNode();
       window.addEventListener('hashchange', revealAdministrativeNode);
-      var territorial = host.querySelector('[data-geo-tree="territoriale"]');
-      ordered(territoryRows.filter(function (row) {
-        return children.territoriale.has(row.id) && !visibleParents(row, 'territoriale').length;
-      })).forEach(function (row) { territorial.appendChild(node(row, 'territoriale', [row.id])); });
-      var territoryPrimary = host.querySelector('[data-geo-territory-primary]');
-      if (territoryPrimary) {
-        ordered(territoryRows.filter(function (row) {
-          return row.territorial_visible === true && row.administrative_visible !== true;
-        })).forEach(function (row) {
-          var item = document.createElement('li');
-          var link = document.createElement('a');
-          link.className = 'geo-tree-link';
-          link.href = '/geografia/' + encodeURIComponent(row.id) + '/';
-          link.textContent = row.label;
-          item.appendChild(link);
-          var parents = ordered(visibleParents(row, 'territoriale'));
-          if (parents.length) {
-            var button = document.createElement('button');
-            button.type = 'button';
-            button.className = 'geo-tree-toggle';
-            button.textContent = 'Espandi';
-            button.setAttribute('aria-label', 'Mostra appartenenze di ' + row.label);
-            button.title = button.getAttribute('aria-label');
-            button.setAttribute('aria-expanded', 'false');
-            item.insertBefore(button, link);
-            button.addEventListener('click', function () {
-              var open = button.getAttribute('aria-expanded') === 'true';
-              button.setAttribute('aria-expanded', String(!open));
-              button.textContent = open ? 'Espandi' : 'Comprimi';
-              button.setAttribute('aria-label', (open ? 'Mostra' : 'Nascondi') + ' appartenenze di ' + row.label);
-              button.title = button.getAttribute('aria-label');
-              if (open) {
-                item.querySelector(':scope > ul')?.remove();
-                return;
-              }
-              var list = document.createElement('ul');
-              parents.forEach(function (parent) {
-                var parentItem = document.createElement('li');
-                var parentLink = document.createElement('a');
-                parentLink.className = 'geo-tree-link';
-                parentLink.href = '/geografia/' + encodeURIComponent(parent.id) + '/';
-                parentLink.textContent = parent.label;
-                parentItem.appendChild(parentLink);
-                list.appendChild(parentItem);
-              });
-              item.appendChild(list);
-            });
-          }
-          territoryPrimary.appendChild(item);
-        });
+      function territorialParents(row) { return visibleParents(row, 'territoriale'); }
+      var territoryList = host.querySelector('[data-geo-territory-primary]')
+        || host.querySelector('[data-geo-tree="territoriale"]');
+      function territorialLink(row) {
+        var link = document.createElement('a');
+        link.className = 'geo-tree-link';
+        link.href = row.href || '/geografia/' + encodeURIComponent(row.id) + '/';
+        link.textContent = row.label;
+        return link;
       }
+      ordered(territoryRows.filter(function (row) {
+        return (row.territorial_visible === true && row.administrative_visible !== true)
+          || children.territoriale.has(row.id) || territorialParents(row).length;
+      })).forEach(function (row) {
+        var item = document.createElement('li');
+        item.appendChild(territorialLink(row));
+        var parents = ordered(territorialParents(row));
+        var subordinates = ordered([...(children.territoriale.get(row.id)?.values() || [])]);
+        if (parents.length || subordinates.length) {
+          var details = document.createElement('details');
+          var summary = document.createElement('summary');
+          summary.textContent = 'Appartenenze';
+          details.appendChild(summary);
+          [['Appartiene a', parents], ['Comprende', subordinates]].forEach(function (group) {
+            if (!group[1].length) return;
+            var description = document.createElement('p');
+            description.textContent = group[0];
+            var list = document.createElement('ul');
+            group[1].forEach(function (related) {
+              var entry = document.createElement('li');
+              entry.appendChild(territorialLink(related));
+              list.appendChild(entry);
+            });
+            details.append(description, list);
+          });
+          item.appendChild(details);
+        }
+        territoryList.appendChild(item);
+      });
 
       var alphabet = document.querySelector('[data-geo-alphabet]');
       var letterBar = alphabet.querySelector('[data-geo-letters]');
