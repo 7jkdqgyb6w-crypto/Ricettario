@@ -2,79 +2,23 @@
   "mode": "apply",
   "root": "/workspace/Ricettario-dev/ROOT",
   "recipes": 72,
-  "changed_files": [
-    "lasagne-san-fruttuoso",
-    "pesto-genovese"
-  ],
+  "changed_files": [],
   "totals": {
     "rows": 630,
-    "added": 7,
+    "added": 0,
     "updated": 0,
-    "correct": 520,
-    "excluded": 101,
+    "correct": 526,
+    "excluded": 102,
     "empty": 2,
     "removed": 0,
     "normalized": 0
   },
-  "details": [
-    {
-      "slug": "lasagne-san-fruttuoso",
-      "changes": [
-        {
-          "label": "Lasagne",
-          "canonical": "Lasagne",
-          "old": "",
-          "new": "../../indici/ingredienti/lasagne/"
-        },
-        {
-          "label": "Pesto",
-          "canonical": "Pesto",
-          "old": "",
-          "new": "../../indici/ingredienti/pesto/"
-        }
-      ]
-    },
-    {
-      "slug": "pesto-genovese",
-      "changes": [
-        {
-          "label": "Basilico Genovese DOP",
-          "canonical": "Basilico Genovese DOP",
-          "old": "",
-          "new": "../../indici/ingredienti/basilico-genovese-dop/"
-        },
-        {
-          "label": "Olio extravergine d'oliva Riviera Ligure DOP",
-          "canonical": "Olio extravergine d'oliva Riviera Ligure DOP",
-          "old": "",
-          "new": "../../indici/ingredienti/olio-extravergine-doliva-riviera-ligure-dop/"
-        },
-        {
-          "label": "Pecorino Fiore Sardo DOP",
-          "canonical": "Pecorino Fiore Sardo DOP",
-          "old": "",
-          "new": "../../indici/ingredienti/pecorino-fiore-sardo-dop/"
-        },
-        {
-          "label": "Aglio di Vessalico",
-          "canonical": "Aglio di Vessalico",
-          "old": "",
-          "new": "../../indici/ingredienti/aglio-di-vessalico/"
-        },
-        {
-          "label": "Sale marino grosso",
-          "canonical": "Sale marino grosso",
-          "old": "",
-          "new": "../../indici/ingredienti/sale-marino-grosso/"
-        }
-      ]
-    }
-  ],
+  "details": [],
   "audit": {
     "totals": {
       "rows": 630,
-      "linked": 527,
-      "excluded": 101,
+      "linked": 526,
+      "excluded": 102,
       "missing": 0,
       "wrong": 0,
       "empty": 2
@@ -82,10 +26,9 @@
     "issues": []
   },
   "target_audit": {
-    "links": 601,
+    "links": 600,
     "anchors": 238,
     "missing": [],
     "duplicate_ids": []
-  },
-  "backup_root": "/workspace/Ricettario-dev/CMS/_backups/sync_recipe_ingredient_links/20261211-152148"
+  }
 }

@@ -4,10 +4,10 @@
   "root": "/workspace/Ricettario-dev/ROOT",
   "site_base_url": "https://ricette.pierre.piccotti.it",
   "mode": "APPLY",
-  "created_at": "2026-12-11T15:18:52",
+  "created_at": "2026-12-11T16:04:44",
   "counts": {
-    "UNCHANGED": 80,
-    "UPDATED": 3
+    "UNCHANGED": 74,
+    "UPDATED": 9
   },
   "results": [
     {
@@ -18,9 +18,12 @@
     },
     {
       "path": "informativa.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/informativa.html",
-      "description": "Informativa del sito Ricette (e altro) di Pierre."
+      "description": "Informativa del sito Ricette (e altro) di Pierre.",
+      "notes": [
+        "aggiornato meta description"
+      ]
     },
     {
       "path": "scrivimi.html",
@@ -30,9 +33,14 @@
     },
     {
       "path": "indici/approfondimenti.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/indici/approfondimenti.html",
-      "description": "Approfondimenti del ricettario personale Ricette (e altro) di Pierre."
+      "description": "Approfondimenti del ricettario personale Ricette (e altro) di Pierre.",
+      "notes": [
+        "aggiornato canonical",
+        "aggiornato meta description",
+        "aggiornato og:url"
+      ]
     },
     {
       "path": "indici/autore.html",
@@ -56,27 +64,44 @@
     },
     {
       "path": "indici/fonti.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/indici/fonti.html",
-      "description": "Fonti del ricettario personale Ricette (e altro) di Pierre."
+      "description": "Fonti del ricettario personale Ricette (e altro) di Pierre.",
+      "notes": [
+        "aggiornato meta description",
+        "aggiunto og:url"
+      ]
     },
     {
       "path": "indici/geografia.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/indici/geografia.html",
-      "description": "Geografia del ricettario personale Ricette (e altro) di Pierre."
+      "description": "Geografia del ricettario personale Ricette (e altro) di Pierre.",
+      "notes": [
+        "aggiornato canonical",
+        "aggiornato meta description",
+        "aggiunto og:url"
+      ]
     },
     {
       "path": "indici/ingredienti.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/indici/ingredienti.html",
-      "description": "Ingredienti del ricettario personale Ricette (e altro) di Pierre."
+      "description": "Ingredienti del ricettario personale Ricette (e altro) di Pierre.",
+      "notes": [
+        "aggiornato meta description",
+        "aggiunto og:url"
+      ]
     },
     {
       "path": "indici/ricette.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/indici/ricette.html",
-      "description": "Le ricette del ricettario personale Ricette (e altro) di Pierre."
+      "description": "Le ricette del ricettario personale Ricette (e altro) di Pierre.",
+      "notes": [
+        "aggiornato meta description",
+        "aggiunto og:url"
+      ]
     },
     {
       "path": "indici/tecniche.html",
@@ -248,9 +273,12 @@
     },
     {
       "path": "ricette/lasagne-san-fruttuoso/index.html",
-      "status": "UNCHANGED",
+      "status": "UPDATED",
       "canonical": "https://ricette.pierre.piccotti.it/ricette/lasagne-san-fruttuoso/",
-      "description": "Lasagne San Fruttuoso. Difficile chiamarla ricetta, vista la semplicità. L'ho scoperta a 16 anni durante la prima immersione in mare dopo il corso sub…"
+      "description": "Lasagne San Fruttuoso. Difficile chiamarla ricetta, vista la semplicità. L'ho scoperta a 16 anni durante la prima immersione in mare dopo il corso sub…",
+      "notes": [
+        "aggiunto json-ld"
+      ]
     },
     {
       "path": "ricette/madeleine/index.html",
@@ -368,12 +396,9 @@
     },
     {
       "path": "ricette/pesto-genovese/index.html",
-      "status": "UPDATED",
+      "status": "UNCHANGED",
       "canonical": "https://ricette.pierre.piccotti.it/ricette/pesto-genovese/",
-      "description": "Pesto genovese. La semplicità degli ingredienti del pesto è inversamente proporzionale alla cura che richiede la sua preparazione.",
-      "notes": [
-        "aggiornato json-ld"
-      ]
+      "description": "Pesto genovese. La semplicità degli ingredienti del pesto è inversamente proporzionale alla cura che richiede la sua preparazione."
     },
     {
       "path": "ricette/picaña/index.html",

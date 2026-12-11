@@ -40,6 +40,12 @@
       "../foto/indici/ingredienti/aglio-bianco-polesano-dop/qr-code.png"
     ]
   },
+  "aglio-di-vessalico": {
+    "titolo": "Aglio Di Vessalico",
+    "immagini": [
+      "../foto/indici/ingredienti/aglio-di-vessalico/qr-code.png"
+    ]
+  },
   "agnello": {
     "titolo": "Agnello",
     "html": "<p><strong>Eccellenze.</strong></p><p><em>dal </em><a href=\"https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/15453\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Ministero dell&#x27;agricoltura, della sovranità alimentare e delle foreste</em></a><img src=\"../foto/indici/ingredienti/agnello/marchio-igp.jpg\" alt=\"IGP\" width=\"34\" style=\"display:inline-block;width:34px;height:auto;vertical-align:middle;margin-left:.45rem\"></p><p><a href=\"https://www.masaf.gov.it/flex/files/b/e/0/D.2f20f02dbdef96f3ebe3/ABBACCHIO_ROMANO___DISCIPLINARE.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Abbacchio Romano IGP</strong></a></p><p><em>Dal disciplinare:</em> “Carne di agnelli nati, allevati e macellati nel Lazio, di colore rosa chiaro, con grasso di copertura bianco, tessitura fine e consistenza compatta, leggermente infiltrata di grasso.”</p><p><em>dal registro </em><a href=\"https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>eAmbrosia - registro delle indicazioni geografiche dell&#x27;Unione europea</em></a><img src=\"../foto/indici/ingredienti/agnello/marchio-igp.jpg\" alt=\"IGP\" width=\"34\" style=\"display:inline-block;width:34px;height:auto;vertical-align:middle;margin-left:.45rem\"></p><p><a href=\"https://agnellodelcentroitalia.it/la-filiera-igp/il-disciplinare/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Agnello del Centro Italia IGP</strong></a></p><p><em>Dal disciplinare:</em> “Carne ottenuta da agnelli di età inferiore a dodici mesi, appartenenti alle tipologie leggero, pesante o castrato e allevati nell&#x27;area dell&#x27;Italia centrale definita dal disciplinare.”</p><p><a href=\"https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/details/13308\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Agnello di Sardegna IGP</strong></a></p><p><em>Dal disciplinare:</em> “Carne di agnelli nati e allevati in Sardegna, appartenenti alle tipologie da latte, leggero o da taglio. La carne è chiara, tenera e di tessitura fine, con odore delicato e sapore caratteristico.”</p>",
@@ -112,6 +118,12 @@
     "immagini": [
       "../foto/indici/ingredienti/basilico/marchio-dop.jpg",
       "../foto/indici/ingredienti/basilico/qr-code.png"
+    ]
+  },
+  "basilico-genovese-dop": {
+    "titolo": "Basilico Genovese Dop",
+    "immagini": [
+      "../foto/indici/ingredienti/basilico-genovese-dop/qr-code.png"
     ]
   },
   "battuta-di-manzo": {
@@ -634,6 +646,12 @@
       "../foto/indici/ingredienti/lardo/qr-code.png"
     ]
   },
+  "lasagne": {
+    "titolo": "Lasagne",
+    "immagini": [
+      "../foto/indici/ingredienti/lasagne/qr-code.png"
+    ]
+  },
   "latte": {
     "titolo": "Latte",
     "immagini": [
@@ -967,6 +985,12 @@
       "../foto/indici/ingredienti/olio-extra-vergine-d-oliva/qr-code.png"
     ]
   },
+  "olio-extravergine-doliva-riviera-ligure-dop": {
+    "titolo": "Olio Extravergine Doliva Riviera Ligure Dop",
+    "immagini": [
+      "../foto/indici/ingredienti/olio-extravergine-doliva-riviera-ligure-dop/qr-code.png"
+    ]
+  },
   "olive-di-gaeta": {
     "titolo": "Olive Di Gaeta",
     "immagini": [
@@ -1143,6 +1167,12 @@
       "../foto/indici/ingredienti/pecorino/qr-code.png"
     ]
   },
+  "pecorino-fiore-sardo-dop": {
+    "titolo": "Pecorino Fiore Sardo Dop",
+    "immagini": [
+      "../foto/indici/ingredienti/pecorino-fiore-sardo-dop/qr-code.png"
+    ]
+  },
   "pecorino-romano": {
     "titolo": "Pecorino Romano",
     "immagini": [
@@ -1215,6 +1245,13 @@
     "titolo": "Pesce Spada Affumicato",
     "immagini": [
       "../foto/indici/ingredienti/pesce-spada-affumicato/qr-code.png"
+    ]
+  },
+  "pesto": {
+    "titolo": "Pesto",
+    "html": "<p>Ricetta del <a href=\"/ricette/pesto-genovese/\">Pesto alla genovese</a></p>",
+    "immagini": [
+      "../foto/indici/ingredienti/pesto/qr-code.png"
     ]
   },
   "petto-di-pollo": {
@@ -1376,6 +1413,12 @@
       "../foto/indici/ingredienti/sale/eccellenza-sale-marino-di-trapani.jpg",
       "../foto/indici/ingredienti/sale/marchio-presidio-slow-food.png",
       "../foto/indici/ingredienti/sale/qr-code.png"
+    ]
+  },
+  "sale-marino-grosso": {
+    "titolo": "Sale Marino Grosso",
+    "immagini": [
+      "../foto/indici/ingredienti/sale-marino-grosso/qr-code.png"
     ]
   },
   "salmone-cotto-a-vapore": {
