@@ -1,23 +1,79 @@
 {
   "mode": "apply",
-  "root": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT",
-  "recipes": 70,
-  "changed_files": [],
+  "root": "/workspace/Ricettario-dev/ROOT",
+  "recipes": 72,
+  "changed_files": [
+    "lasagne-san-fruttuoso",
+    "pesto-genovese"
+  ],
   "totals": {
-    "rows": 619,
-    "added": 0,
+    "rows": 630,
+    "added": 7,
     "updated": 0,
-    "correct": 516,
+    "correct": 520,
     "excluded": 101,
     "empty": 2,
     "removed": 0,
     "normalized": 0
   },
-  "details": [],
+  "details": [
+    {
+      "slug": "lasagne-san-fruttuoso",
+      "changes": [
+        {
+          "label": "Lasagne",
+          "canonical": "Lasagne",
+          "old": "",
+          "new": "../../indici/ingredienti/lasagne/"
+        },
+        {
+          "label": "Pesto",
+          "canonical": "Pesto",
+          "old": "",
+          "new": "../../indici/ingredienti/pesto/"
+        }
+      ]
+    },
+    {
+      "slug": "pesto-genovese",
+      "changes": [
+        {
+          "label": "Basilico Genovese DOP",
+          "canonical": "Basilico Genovese DOP",
+          "old": "",
+          "new": "../../indici/ingredienti/basilico-genovese-dop/"
+        },
+        {
+          "label": "Olio extravergine d'oliva Riviera Ligure DOP",
+          "canonical": "Olio extravergine d'oliva Riviera Ligure DOP",
+          "old": "",
+          "new": "../../indici/ingredienti/olio-extravergine-doliva-riviera-ligure-dop/"
+        },
+        {
+          "label": "Pecorino Fiore Sardo DOP",
+          "canonical": "Pecorino Fiore Sardo DOP",
+          "old": "",
+          "new": "../../indici/ingredienti/pecorino-fiore-sardo-dop/"
+        },
+        {
+          "label": "Aglio di Vessalico",
+          "canonical": "Aglio di Vessalico",
+          "old": "",
+          "new": "../../indici/ingredienti/aglio-di-vessalico/"
+        },
+        {
+          "label": "Sale marino grosso",
+          "canonical": "Sale marino grosso",
+          "old": "",
+          "new": "../../indici/ingredienti/sale-marino-grosso/"
+        }
+      ]
+    }
+  ],
   "audit": {
     "totals": {
-      "rows": 619,
-      "linked": 516,
+      "rows": 630,
+      "linked": 527,
       "excluded": 101,
       "missing": 0,
       "wrong": 0,
@@ -26,9 +82,10 @@
     "issues": []
   },
   "target_audit": {
-    "links": 588,
-    "anchors": 231,
+    "links": 601,
+    "anchors": 238,
     "missing": [],
     "duplicate_ids": []
-  }
+  },
+  "backup_root": "/workspace/Ricettario-dev/CMS/_backups/sync_recipe_ingredient_links/20261211-152148"
 }

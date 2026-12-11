@@ -15065,6 +15065,30 @@
     "display_label": "Camlez"
   },
   {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-010007",
+    "label": "Camogli",
+    "kind": "comune",
+    "aliases": []
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": false,
+    "territorial_visible": true,
+    "search_visible": true,
+    "id": "italia-liguria-genova-camogli",
+    "label": "Camogli",
+    "kind": "non_definito",
+    "aliases": []
+  },
+  {
     "id": "lei-1041-campagna",
     "label": "Campagna",
     "kind": "municipality",
@@ -34117,6 +34141,30 @@
     "canonical_index_id": null,
     "cog_key": "COM:39247",
     "display_label": "Genod"
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-uts-210",
+    "label": "Genova",
+    "kind": "citta_metropolitana",
+    "aliases": []
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": false,
+    "territorial_visible": true,
+    "search_visible": true,
+    "id": "italia-liguria-genova",
+    "label": "Genova",
+    "kind": "non_definito",
+    "aliases": []
   },
   {
     "id": "lei-140-genova",

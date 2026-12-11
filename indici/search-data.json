@@ -593,6 +593,27 @@
     "img": "../foto/goulash-variante/01.jpg"
   },
   {
+    "slug": "lasagne-san-fruttuoso",
+    "titolo": "Lasagne San Fruttuoso",
+    "categoria": "Primi",
+    "geografia": "Italia - Liguria - Genova - Camogli",
+    "regime_minimo": "vegetariano",
+    "stagioni": [
+      "tutto_anno"
+    ],
+    "ingredienti_chiave": [],
+    "termini_ricerca": [],
+    "allergeni": [
+      "latte"
+    ],
+    "co2": "",
+    "kcal_classe": "",
+    "search_text": "lasagne san fruttuoso primi italia - liguria - genova - camogli ristorante difficile chiamarla ricetta, vista la semplicità. l'ho scoperta a 16 anni durante la prima immersione in mare dopo il corso sub ara della fias, a san fruttuoso di camogli. lasagne pesto parmigiano reggiano dop burro latte tutto_anno vegetariano",
+    "metadati_fonte": "auto",
+    "href": "../ricette/lasagne-san-fruttuoso/",
+    "img": "../foto/lasagne-san-fruttuoso/01.jpg"
+  },
+  {
     "slug": "madeleine",
     "titolo": "Madeleine",
     "categoria": "Dolci",
@@ -1008,6 +1029,28 @@
     "metadati_fonte": "auto",
     "href": "../ricette/peperoni-alici-e-capperi/",
     "img": "../foto/peperoni-alici-e-capperi/01.jpg"
+  },
+  {
+    "slug": "pesto-genovese",
+    "titolo": "Pesto genovese",
+    "categoria": "Salse",
+    "geografia": "Italia - Liguria - Genova",
+    "regime_minimo": "vegetariano",
+    "stagioni": [
+      "estate"
+    ],
+    "ingredienti_chiave": [],
+    "termini_ricerca": [],
+    "allergeni": [
+      "latte",
+      "frutta a guscio"
+    ],
+    "co2": "",
+    "kcal_classe": "",
+    "search_text": "pesto genovese salse italia - liguria - genova la semplicità degli ingredienti del pesto è inversamente proporzionale alla cura che richiede la sua preparazione. non cerco una salsa perfettamente liscia e omogenea, ma un amalgama nel quale i diversi ingredienti… basilico genovese dop olio extravergine d'oliva riviera ligure dop parmigiano reggiano dop pecorino fiore sardo dop pinoli aglio di vessalico sale marino grosso latte frutta a guscio estate vegetariano",
+    "metadati_fonte": "auto",
+    "href": "../ricette/pesto-genovese/",
+    "img": "../foto/pesto-genovese/01.jpg"
   },
   {
     "slug": "picaña",

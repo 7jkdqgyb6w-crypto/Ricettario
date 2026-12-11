@@ -1,13 +1,13 @@
 {
   "versione": "CMS2-R18-103",
   "semantica_versione": "CMS2-R18-169",
-  "timestamp": "2026-12-09T15:04:27",
-  "root": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT",
-  "search_data": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\ROOT\\indici\\search-data.json",
-  "semantica": "G:\\Il mio Drive\\Esperienze\\Ricette\\Ricettario-dev\\CMS\\ingredienti-semantica.json",
+  "timestamp": "2026-12-11T15:18:49",
+  "root": "/workspace/Ricettario-dev/ROOT",
+  "search_data": "/workspace/Ricettario-dev/ROOT/indici/search-data.json",
+  "semantica": "/workspace/Ricettario-dev/CMS/ingredienti-semantica.json",
   "apply": true,
-  "processed": 70,
-  "changed": 68,
+  "processed": 72,
+  "changed": 70,
   "missing_source": [],
   "no_structural_terms": [
     "antipastino-piemontese",
@@ -1378,6 +1378,35 @@
       "modificato": true
     },
     {
+      "slug": "lasagne-san-fruttuoso",
+      "titolo": "Lasagne San Fruttuoso",
+      "fonte_semantica": "html-ingredienti",
+      "ingredienti_usati": [
+        "Lasagne",
+        "Pesto",
+        "Parmigiano Reggiano DOP",
+        "Burro"
+      ],
+      "termini_ricerca": [
+        "semola grano duro",
+        "pasta",
+        "latte",
+        "formaggio",
+        "parmigiano reggiano igp",
+        "panna"
+      ],
+      "allergeni": [
+        "cereali contenenti glutine"
+      ],
+      "tag_accessori_esclusi": [],
+      "regole_matchate": [
+        "spaghetti",
+        "parmigiano reggiano igp",
+        "panna"
+      ],
+      "modificato": true
+    },
+    {
       "slug": "madeleine",
       "titolo": "Madeleine",
       "fonte_semantica": "html-ingredienti",
@@ -2280,6 +2309,52 @@
         "alici",
         "olio",
         "olive"
+      ],
+      "modificato": true
+    },
+    {
+      "slug": "pesto-genovese",
+      "titolo": "Pesto genovese",
+      "fonte_semantica": "html-ingredienti",
+      "ingredienti_usati": [
+        "Basilico Genovese DOP",
+        "Olio extravergine d'oliva Riviera Ligure DOP",
+        "Parmigiano Reggiano DOP",
+        "Pecorino Fiore Sardo DOP",
+        "Pinoli",
+        "Aglio di Vessalico",
+        "Sale marino grosso"
+      ],
+      "termini_ricerca": [
+        "latte",
+        "formaggio",
+        "parmigiano reggiano igp",
+        "pecorino romano dop",
+        "frutta",
+        "frutta guscio"
+      ],
+      "allergeni": [
+        "noci",
+        "arachidi"
+      ],
+      "tag_accessori_esclusi": [
+        "erbe aromatiche",
+        "olio",
+        "frutti",
+        "olive",
+        "verdure",
+        "aglio",
+        "spezie"
+      ],
+      "regole_matchate": [
+        "prezzemolo",
+        "olio",
+        "olive",
+        "parmigiano reggiano igp",
+        "pecorino",
+        "mandorla",
+        "aglio",
+        "sale"
       ],
       "modificato": true
     },

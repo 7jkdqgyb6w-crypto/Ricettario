@@ -27393,6 +27393,40 @@
     "display_label": "Camlez"
   },
   {
+    "id": "istat-it-comune-010007",
+    "label": "Camogli",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-010007/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 0,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 0
+  },
+  {
+    "id": "italia-liguria-genova-camogli",
+    "label": "Camogli",
+    "kind": "non_definito",
+    "url": "/geografia/italia-liguria-genova-camogli/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 0,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 0
+  },
+  {
     "id": "lei-1041-campagna",
     "label": "Campagna",
     "kind": "municipality",
@@ -61717,6 +61751,40 @@
     "place_active": true,
     "map_visible": true,
     "display_label": "Genod"
+  },
+  {
+    "id": "istat-it-uts-210",
+    "label": "Genova",
+    "kind": "citta_metropolitana",
+    "url": "/geografia/istat-it-uts-210/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 0,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 0
+  },
+  {
+    "id": "italia-liguria-genova",
+    "label": "Genova",
+    "kind": "non_definito",
+    "url": "/geografia/italia-liguria-genova/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 0,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 0
   },
   {
     "id": "lei-140-genova",
