@@ -1,7 +1,7 @@
 {
   "versione": "CMS2-R18-103",
   "semantica_versione": "CMS2-R18-169",
-  "timestamp": "2026-12-11T16:04:42",
+  "timestamp": "2026-12-12T14:09:13",
   "root": "/workspace/Ricettario-dev/ROOT",
   "search_data": "/workspace/Ricettario-dev/ROOT/indici/search-data.json",
   "semantica": "/workspace/Ricettario-dev/CMS/ingredienti-semantica.json",

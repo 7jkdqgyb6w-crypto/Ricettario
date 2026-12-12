@@ -12,7 +12,7 @@
     "@type": "Person",
     "name": "Pierre Piccotti"
   },
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-12",
   "description": "Pesto genovese. La semplicità degli ingredienti del pesto è inversamente proporzionale alla cura che richiede la sua preparazione.",
   "image": [
     "https://ricette.pierre.piccotti.it/foto/pesto-genovese/qr-code.png"
@@ -346,13 +346,12 @@
   }
 }
 
-
 /* R18-068 — header, overlay ricerca e quick-meta unificati */
 .site-header nav{margin-left:auto;justify-content:flex-end;align-items:center;}
-.site-header .recipe-back-link{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
-.site-header .recipe-back-link:hover{text-decoration:none;}
-.site-header .site-search-button.recipe-nav-search{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:.15rem .1rem;cursor:pointer;vertical-align:middle;text-decoration:none;flex:0 0 auto;}
-.site-header .site-search-button.recipe-nav-search svg{width:1.08em;height:1.08em;stroke:currentColor;stroke-width:2;fill:none;display:block;}
+.site-header .recipe-nav-back{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
+.site-header .recipe-nav-back:hover{text-decoration:none;}
+.site-header .site-search-button.recipe-nav-search{min-height:40px;display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:.15rem .1rem;cursor:pointer;vertical-align:middle;text-decoration:none;flex:0 0 auto;}
+.site-header .site-search-button.recipe-nav-search svg{width:1.28em;height:1.28em;stroke:currentColor;stroke-width:2;fill:none;display:block;}
 .site-header .site-search-button.recipe-nav-search:hover{text-decoration:none;}
 .recipe-search-overlay{position:fixed;inset:0;z-index:2000;display:none;}
 .recipe-search-overlay.is-open{display:block;}
@@ -374,10 +373,8 @@
 .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
-@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-back-link{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
+@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-nav-back{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:1.16em;height:1.16em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
 @media (max-width:640px){.recipe-search-dialog{top:4rem;right:1rem;left:1rem;width:auto;}}
-
-
 
 @media print{
   header.site-header,
@@ -638,7 +635,7 @@ main figure a[data-image-link] img{cursor:pointer;}
 <nav aria-label="Percorso" class="recipe-breadcrumb"><a href="../../indici/ricette.html">Ricette</a></nav>
 <div class="recipe-content">
 <h1>Pesto genovese</h1>
-<section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#salse">Salse</a></span></div><div class="meta-card" data-geography-ids="istat-it-uts-210"><strong>Geografia</strong><span><a href="../../geografia/istat-it-uts-210/">Italia - Liguria - Genova</a></span></div><div class="meta-card"><strong>Fonte</strong><span></span></div><div class="meta-card"><strong>Porzioni</strong><span></span></div><div class="meta-card"><strong>Tempo attivo</strong><span>30</span></div><div class="meta-card"><strong>Tempo cottura</strong><span></span></div><div class="meta-card"><strong>Tempo riposo</strong><span></span></div><div class="meta-card"><strong>Tempo totale</strong><span>30</span></div><div class="meta-card recipe-meta-secondary"><strong>Stagione</strong><span>estate</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 30</span><span class="recipe-time-meta"><strong>Totale:</strong> 30</span><span class="recipe-season-meta"><strong>Stagione:</strong> estate</span><span class="recipe-quick-meta-sep" aria-hidden="true">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> arachidi, noci</span></section>
+<section class="meta-grid"><div class="meta-card"><strong>Autore</strong><span><a href="../../indici/autore.html#pierre-piccotti">Pierre Piccotti</a></span></div><div class="meta-card"><strong>Categoria</strong><span><a href="../../indici/categorie.html#salse">Salse</a></span></div><div class="meta-card" data-geography-ids="istat-it-uts-210"><strong>Geografia</strong><span><a href="../../geografia/istat-it-uts-210/">Italia - Liguria - Genova</a></span></div><div class="meta-card"><strong>Fonte</strong><span></span></div><div class="meta-card"><strong>Porzioni</strong><span></span></div><div class="meta-card"><strong>Tempo attivo</strong><span>30</span></div><div class="meta-card"><strong>Tempo cottura</strong><span></span></div><div class="meta-card"><strong>Tempo riposo</strong><span></span></div><div class="meta-card"><strong>Tempo totale</strong><span>30</span></div><div class="meta-card recipe-meta-secondary"><strong>Stagione</strong><span>estate</span></div></section><section aria-label="Tempi, porzioni, stagionalita, kcal indicative, CO2 stimata e allergeni" class="recipe-quick-meta"><span class="recipe-time-meta"><strong>Tempo attivo:</strong> 30</span><span class="recipe-time-meta"><strong>Totale:</strong> 30</span><span class="recipe-season-meta"><strong>Stagione:</strong> estate</span><span aria-hidden="true" class="recipe-quick-meta-sep">|</span><span class="recipe-allergens-meta"><strong>Allergeni:</strong> arachidi, noci</span></section>
 <section class="lead"><h2>Introduzione e contesto</h2><p>La semplicità degli ingredienti del pesto è inversamente proporzionale alla cura che richiede la sua preparazione.</p><p>Non cerco una salsa perfettamente liscia e omogenea, ma un amalgama nel quale i diversi ingredienti conservino la propria identità, senza che nessuno prevalga sugli altri. Il profumo del basilico deve rimanere dominante, l'aglio percepibile ma non aggressivo, il formaggio presente senza coprire la componente vegetale e l'olio capace di legare il tutto senza appesantirlo.</p></section>
 <section class="block ingredients-block">
 <h2>Ingredienti</h2>
@@ -684,7 +681,7 @@ document.addEventListener('DOMContentLoaded', function(){
     const caption = overlay.querySelector('.recipe-lightbox-caption');
     document.querySelectorAll('main img').forEach(function(img){
       if(img.closest('.site-footer') || img.closest('.site-footer-center') || img.closest('.site-footer-right') || img.closest('.site-footer-left')) return;
-      if(img.closest('a.recipe-image-link, a[data-image-link]')) return;
+      if(img.closest('a[href]')) return;
       img.addEventListener('click', function(ev){
         ev.preventDefault();
         ev.stopPropagation();

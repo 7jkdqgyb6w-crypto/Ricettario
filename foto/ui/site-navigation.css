@@ -81,7 +81,7 @@
 .global-nav-search-live-result small{color:var(--muted);font-size:.7rem;line-height:1.25;}
 .global-nav-search-live-result strong{font-size:.86rem;line-height:1.3;}
 .home-search-note .js-global-search-open{display:inline-flex;align-items:center;gap:.18em;}
-.home-term-search-icon{width:1.08em;height:1.08em;stroke:currentColor;stroke-width:2;fill:none;vertical-align:-.12em;flex:0 0 auto;}
+.home-term-search-icon{width:1.28em;height:1.28em;stroke:currentColor;stroke-width:2;fill:none;vertical-align:-.12em;flex:0 0 auto;}
 @media (max-width:54rem){
   .site-header nav[data-global-nav] .global-nav-wide{display:none;}
   .site-header nav[data-global-nav] .global-nav-more{display:block;}
@@ -99,10 +99,10 @@ body :is(.story-actions,.place-corpus-actions) > :is(button,a){
   box-sizing:border-box;
   display:inline-block;
   flex:none;
-  width:36px;
-  min-width:36px;
-  height:36px;
-  min-height:36px;
+  width:44px;
+  min-width:44px;
+  height:44px;
+  min-height:44px;
   margin:0;
   padding:0;
   border:0;
@@ -110,7 +110,7 @@ body :is(.story-actions,.place-corpus-actions) > :is(button,a){
   background-color:transparent;
   background-position:center;
   background-repeat:no-repeat;
-  background-size:22px 22px;
+  background-size:26px 26px;
   color:transparent;
   font-size:0;
   line-height:0;
@@ -159,8 +159,8 @@ body section[data-excellence-list] > .place-corpus-actions:last-child{
 body .ingredient-excellence-details > summary{
   box-sizing:border-box;
   display:block;
-  width:36px;
-  height:36px;
+  width:44px;
+  height:44px;
   padding:0;
   border:0;
   border-radius:0;
@@ -172,9 +172,9 @@ body .ingredient-excellence-details > summary::-webkit-details-marker{display:no
 body .ingredient-excellence-details > summary::before{
   content:"";
   display:block;
-  width:22px;
-  height:22px;
-  margin:7px;
+  width:26px;
+  height:26px;
+  margin:9px;
   background:url('/foto/ui/control-all.svg') center / contain no-repeat;
   transform:rotate(90deg);
 }
@@ -190,12 +190,12 @@ body .ingredient-excellence-details > summary:focus-visible{
 body :is(.place-corpus-continue,.place-corpus-more) > summary{
   box-sizing:border-box;
   display:inline-block;
-  width:36px;
-  height:36px;
+  width:44px;
+  height:44px;
   padding:0;
   border:0;
   border-radius:0;
-  background:transparent url('/foto/ui/control-down.svg') center / 22px 22px no-repeat;
+  background:transparent url('/foto/ui/control-down.svg') center / 26px 26px no-repeat;
   color:transparent;
   font-size:0;
   line-height:0;
@@ -211,9 +211,9 @@ body :is(.place-corpus-continue,.place-corpus-more) > summary::-webkit-details-m
 body .geo-tree button{
   box-sizing:border-box;
   display:inline-block;
-  width:36px;
-  min-width:36px;
-  height:36px;
+  width:44px;
+  min-width:44px;
+  height:44px;
   margin:0 .25rem 0 0;
   padding:0;
   border:0;
@@ -228,9 +228,9 @@ body .geo-tree button{
 body .geo-tree button::before{
   content:"";
   display:block;
-  width:22px;
-  height:22px;
-  margin:7px;
+  width:26px;
+  height:26px;
+  margin:9px;
   background:url('/foto/ui/control-all.svg') center / contain no-repeat;
   transform:rotate(90deg);
 }
@@ -249,8 +249,8 @@ body .photo-neighbors > a[rel="prev"]::before,
 body .photo-neighbors > a[rel="next"]::after{
   content:"";
   display:inline-block;
-  width:1.15em;
-  height:1.15em;
+  width:1.36em;
+  height:1.36em;
   background-position:center;
   background-repeat:no-repeat;
   background-size:contain;

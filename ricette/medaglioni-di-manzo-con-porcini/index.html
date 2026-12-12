@@ -13,7 +13,7 @@
     "name": "Pierre Piccotti"
   },
   "cookTime": "PT20M",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-12",
   "description": "Medaglioni di manzo con porcini. Non sono un fanatico del filetto. Per cui preferisco questa versione forse più \"Toscana\"",
   "image": [
     "https://ricette.pierre.piccotti.it/foto/medaglioni-di-manzo-con-porcini/01.jpg",
@@ -357,13 +357,12 @@
   }
 }
 
-
 /* R18-068 — header, overlay ricerca e quick-meta unificati */
 .site-header nav{margin-left:auto;justify-content:flex-end;align-items:center;}
-.site-header .recipe-back-link{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
-.site-header .recipe-back-link:hover{text-decoration:none;}
-.site-header .site-search-button.recipe-nav-search{display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:.15rem .1rem;cursor:pointer;vertical-align:middle;text-decoration:none;flex:0 0 auto;}
-.site-header .site-search-button.recipe-nav-search svg{width:1.08em;height:1.08em;stroke:currentColor;stroke-width:2;fill:none;display:block;}
+.site-header .recipe-nav-back{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;font-size:24px;line-height:1;text-decoration:none;color:inherit;flex:0 0 auto;position:relative;top:-2px;}
+.site-header .recipe-nav-back:hover{text-decoration:none;}
+.site-header .site-search-button.recipe-nav-search{min-height:40px;display:inline-flex;align-items:center;justify-content:center;border:0;background:transparent;color:inherit;padding:.15rem .1rem;cursor:pointer;vertical-align:middle;text-decoration:none;flex:0 0 auto;}
+.site-header .site-search-button.recipe-nav-search svg{width:1.28em;height:1.28em;stroke:currentColor;stroke-width:2;fill:none;display:block;}
 .site-header .site-search-button.recipe-nav-search:hover{text-decoration:none;}
 .recipe-search-overlay{position:fixed;inset:0;z-index:2000;display:none;}
 .recipe-search-overlay.is-open{display:block;}
@@ -385,10 +384,8 @@
 .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep{display:none !important;}
 .recipe-quick-meta .recipe-quick-meta-sep::after{content:'' !important;margin:0 !important;}
-@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-back-link{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:.98em;height:.98em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
+@media (max-width:760px){.site-header nav{margin-left:auto;justify-content:flex-end;gap:.32rem;}.site-header nav a{font-size:.95rem;letter-spacing:-.015em;}.site-header .recipe-nav-back{width:20px;height:22px;font-size:18px;top:-1px;}.site-header .site-search-button.recipe-nav-search{padding:.05rem 0;}.site-header .site-search-button.recipe-nav-search svg{width:1.16em;height:1.16em;}.recipe-quick-meta{gap:.05rem .34rem;}.recipe-quick-meta span{font-size:.94rem;line-height:1.5;}.recipe-quick-meta span:not(:last-child)::after{margin-left:.34rem;}}
 @media (max-width:640px){.recipe-search-dialog{top:4rem;right:1rem;left:1rem;width:auto;}}
-
-
 
 @media print{
   header.site-header,
@@ -676,7 +673,7 @@ document.addEventListener('DOMContentLoaded', function(){
     const caption = overlay.querySelector('.recipe-lightbox-caption');
     document.querySelectorAll('main img').forEach(function(img){
       if(img.closest('.site-footer') || img.closest('.site-footer-center') || img.closest('.site-footer-right') || img.closest('.site-footer-left')) return;
-      if(img.closest('a.recipe-image-link, a[data-image-link]')) return;
+      if(img.closest('a[href]')) return;
       img.addEventListener('click', function(ev){
         ev.preventDefault();
         ev.stopPropagation();
