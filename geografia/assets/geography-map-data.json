@@ -33433,6 +33433,23 @@
     "map_visible": true
   },
   {
+    "id": "istat-it-comune-081006",
+    "label": "Castelvetrano",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-081006/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-1164-castelvetrano",
     "label": "Castelvetrano",
     "kind": "municipality",
@@ -46044,6 +46061,23 @@
     "map_visible": true
   },
   {
+    "id": "france-auvergne-rhone-alpes-crest",
+    "label": "Crest",
+    "kind": "comune",
+    "url": "/geografia/france-auvergne-rhone-alpes-crest/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-5364-creta",
     "label": "Creta",
     "kind": "isola",
@@ -48243,6 +48277,23 @@
     "display_label": "Cussac-sur-Loire"
   },
   {
+    "id": "istat-it-comune-081007",
+    "label": "Custonaci",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-081007/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-1380-custonaci",
     "label": "Custonaci",
     "kind": "municipality",
@@ -50434,11 +50485,11 @@
     ],
     "counts": {
       "ricette": 0,
-      "fotografie": 9,
+      "fotografie": 10,
       "approfondimenti": 0,
       "eccellenze": 1
     },
-    "total": 10,
+    "total": 11,
     "url": "/geografia/lei-5191-drome/",
     "place_active": true,
     "map_visible": true,
@@ -51627,6 +51678,23 @@
     "coordinate_representation_relation_type": "administrative_parent",
     "place_active": true,
     "map_visible": false
+  },
+  {
+    "id": "istat-it-comune-081008",
+    "label": "Erice",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-081008/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
   },
   {
     "id": "lei-1428-erice",
@@ -58708,11 +58776,11 @@
     ],
     "counts": {
       "ricette": 17,
-      "fotografie": 49,
+      "fotografie": 50,
       "approfondimenti": 0,
       "eccellenze": 16
     },
-    "total": 82,
+    "total": 83,
     "url": "/geografia/lei-5223-francia/",
     "place_active": true,
     "map_visible": true,
@@ -62642,6 +62710,23 @@
     "map_visible": true
   },
   {
+    "id": "istat-it-comune-081010",
+    "label": "Gibellina",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-081010/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-1611-giffoni-valle-piana",
     "label": "Giffoni Valle Piana",
     "kind": "municipality",
@@ -64906,11 +64991,11 @@
     ],
     "counts": {
       "ricette": 0,
-      "fotografie": 3,
+      "fotografie": 4,
       "approfondimenti": 0,
       "eccellenze": 0
     },
-    "total": 3,
+    "total": 4,
     "url": "/geografia/grignan/",
     "place_active": true,
     "map_visible": true,
@@ -90306,6 +90391,23 @@
     "map_visible": false
   },
   {
+    "id": "italia-sicilia-trapani-macari",
+    "label": "Macari",
+    "kind": "comune",
+    "url": "/geografia/italia-sicilia-trapani-macari/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-193-macerata",
     "label": "Macerata",
     "kind": "source_territory",
@@ -93395,6 +93497,23 @@
     "map_visible": false
   },
   {
+    "id": "italia-sicilia-trapani-marinella",
+    "label": "Marinella",
+    "kind": "comune",
+    "url": "/geografia/italia-sicilia-trapani-marinella/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-1982-marjal-de-almenara",
     "label": "Marjal de Almenara",
     "kind": "wetland_rice_cultural_area",
@@ -93791,6 +93910,23 @@
     "coordinate_representation_relation_type": "self",
     "place_active": true,
     "map_visible": true
+  },
+  {
+    "id": "istat-it-comune-081011",
+    "label": "Marsala",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-081011/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
   },
   {
     "id": "lei-1989-marsala",
@@ -95938,6 +96074,23 @@
     "place_active": true,
     "map_visible": true,
     "display_label": "Mayrinhac-Lentour"
+  },
+  {
+    "id": "istat-it-comune-081012",
+    "label": "Mazara del Vallo",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-081012/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
   },
   {
     "id": "lei-2019-mazerat-aurouze",
@@ -112862,12 +113015,12 @@
     "map_visible": true,
     "place_active": true,
     "counts": {
-      "fotografie": 1,
+      "fotografie": 2,
       "ricette": 0,
       "approfondimenti": 0,
       "eccellenze": 0
     },
-    "total": 1
+    "total": 2
   },
   {
     "id": "lei-506-palermo",
@@ -122092,6 +122245,23 @@
     "display_label": "Ponson-Dessus"
   },
   {
+    "id": "france-auvergne-rhone-alpes-pont-de-barret",
+    "label": "Pont-de-Barret",
+    "kind": "comune",
+    "url": "/geografia/france-auvergne-rhone-alpes-pont-de-barret/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-5035-pont-de-cheruy",
     "label": "Pont-de-Chéruy",
     "kind": "comune",
@@ -125499,11 +125669,11 @@
     "marker_candidates": [],
     "counts": {
       "ricette": 0,
-      "fotografie": 8,
+      "fotografie": 9,
       "approfondimenti": 0,
       "eccellenze": 1
     },
-    "total": 9,
+    "total": 10,
     "url": "/geografia/francia-provence-alpes-cote-d-azur/",
     "place_active": true,
     "map_visible": true,
@@ -135080,12 +135250,12 @@
     "map_visible": true,
     "place_active": true,
     "counts": {
-      "fotografie": 1,
+      "fotografie": 2,
       "ricette": 0,
       "approfondimenti": 0,
       "eccellenze": 0
     },
-    "total": 1
+    "total": 2
   },
   {
     "id": "lei-4505-rovon",
@@ -150576,6 +150746,23 @@
     "total": 1
   },
   {
+    "id": "istat-it-comune-081020",
+    "label": "San Vito Lo Capo",
+    "kind": "comune",
+    "url": "/geografia/istat-it-comune-081020/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-2876-san-vito-lo-capo",
     "label": "San Vito Lo Capo",
     "kind": "municipality",
@@ -153790,6 +153977,23 @@
     "map_visible": true
   },
   {
+    "id": "italia-sicilia-trapani-scopello",
+    "label": "Scopello",
+    "kind": "comune",
+    "url": "/geografia/italia-sicilia-trapani-scopello/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
+  },
+  {
     "id": "lei-5438-scozia",
     "label": "Scozia",
     "kind": "regione",
@@ -154142,6 +154346,23 @@
     "coordinate_representation_relation_type": "self",
     "place_active": true,
     "map_visible": true
+  },
+  {
+    "id": "italia-sicilia-trapani-selinunte",
+    "label": "Selinunte",
+    "kind": "comune",
+    "url": "/geografia/italia-sicilia-trapani-selinunte/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
   },
   {
     "id": "lei-3340-sellano",
@@ -158553,6 +158774,23 @@
     "url": "/geografia/lei-3013-stagno-di-cabras/",
     "place_active": true,
     "map_visible": true
+  },
+  {
+    "id": "italia-sicilia-stagnone-isole-dello",
+    "label": "Stagnone, Isole dello",
+    "kind": "non_definito",
+    "url": "/geografia/italia-sicilia-stagnone-isole-dello/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 1,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 1
   },
   {
     "id": "lei-3367-stefanaconi",
@@ -165792,6 +166030,23 @@
       "eccellenze": 0
     },
     "total": 2
+  },
+  {
+    "id": "istat-it-uts-081",
+    "label": "Trapani",
+    "kind": "provincia",
+    "url": "/geografia/istat-it-uts-081/",
+    "coordinates": null,
+    "coordinate_mode": "missing",
+    "map_visible": false,
+    "place_active": true,
+    "counts": {
+      "fotografie": 0,
+      "ricette": 0,
+      "approfondimenti": 0,
+      "eccellenze": 0
+    },
+    "total": 0
   },
   {
     "id": "lei-274-trapani",

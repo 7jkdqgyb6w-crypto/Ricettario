@@ -1,9 +1,29 @@
 {
-  "albums": 267,
-  "explicit_covers": 51,
+  "albums": 271,
+  "explicit_covers": 54,
   "explicit_cover_references": 115,
-  "fallback_covers": 216,
+  "fallback_covers": 217,
   "missing_original_reference": [
+    {
+      "album_id": "album-21d1035eefee",
+      "slug": "sicilia-occidentale-2026-oct-7-16",
+      "title": "Sicilia occidentale 2026"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "slug": "drome-2026-oct-30-nov-6",
+      "title": "Drome 2026"
+    },
+    {
+      "album_id": "album-f94b27753653",
+      "slug": "lussino-2026-sep-20-23",
+      "title": "Lussino 2026"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "title": "Prima neve a Lozzo 2026"
+    },
     {
       "album_id": "album-001",
       "slug": "001-cadore-estate-2022",
@@ -766,6 +786,12 @@
     }
   ],
   "missing_explicit_cover": [
+    {
+      "album_id": "album-83a883b9492a",
+      "slug": "drome-2026-oct-30-nov-6",
+      "title": "Drome 2026",
+      "reason": "media.selection"
+    },
     {
       "album_id": "album-001",
       "slug": "001-cadore-estate-2022",

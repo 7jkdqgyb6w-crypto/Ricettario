@@ -946,6 +946,24 @@
   setupIngredientTerritoryDoors();
   setupReversiblePlaceLists();
   document.querySelectorAll('header.site-header').forEach(setupNavigation);
+
+  // Lo spazio del contenuto segue la barra reale, non un'altezza storica fissa.
+  var pageHeader = document.querySelector('body > .page > header.site-header');
+  if (pageHeader) {
+    var lastHeaderHeight = 0;
+    function reserveHeaderHeight() {
+      var height = Math.ceil(pageHeader.getBoundingClientRect().height);
+      if (height && height !== lastHeaderHeight) {
+        lastHeaderHeight = height;
+        document.documentElement.style.setProperty('--site-header-height', height + 'px');
+      }
+    }
+    reserveHeaderHeight();
+    if ('ResizeObserver' in window) new ResizeObserver(reserveHeaderHeight).observe(pageHeader);
+    window.addEventListener('resize', reserveHeaderHeight);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(reserveHeaderHeight);
+  }
+
 }());
 
 /* The single photographic viewer is shared by Albums, Recipes and editorial text. */

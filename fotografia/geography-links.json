@@ -578,6 +578,7 @@
       "geography_id": "grignan",
       "recipe_anchor": null,
       "album_ids": [
+        "album-83a883b9492a",
         "album-007",
         "album-156",
         "album-209"
@@ -669,6 +670,7 @@
       "geography_id": "isola-di-lussino",
       "recipe_anchor": null,
       "album_ids": [
+        "album-f94b27753653",
         "album-114",
         "album-222"
       ],
@@ -710,6 +712,7 @@
       "geography_id": "la-loupie",
       "recipe_anchor": null,
       "album_ids": [
+        "album-83a883b9492a",
         "album-003",
         "album-049",
         "album-208"
@@ -757,6 +760,7 @@
       "geography_id": "lozzo-di-cadore",
       "recipe_anchor": null,
       "album_ids": [
+        "album-ff3906428d92",
         "album-008",
         "album-012",
         "album-014",
@@ -794,6 +798,7 @@
       "geography_id": "lussingrande",
       "recipe_anchor": null,
       "album_ids": [
+        "album-f94b27753653",
         "album-108"
       ],
       "photography_url": "/fotografia/geografia/lussingrande/"
@@ -818,6 +823,7 @@
       "geography_id": "manas",
       "recipe_anchor": null,
       "album_ids": [
+        "album-83a883b9492a",
         "album-007",
         "album-027",
         "album-086",
@@ -1259,6 +1265,7 @@
       "geography_id": "suzette",
       "recipe_anchor": null,
       "album_ids": [
+        "album-83a883b9492a",
         "album-007",
         "album-157",
         "album-086"
@@ -1520,6 +1527,552 @@
       "eligibility_reason": "",
       "left_path": "Roma",
       "right_path": "Roma"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "anatra-all-arancia",
+        "kind": "ricetta",
+        "title": "Anatra all'arancia",
+        "url": "/ricette/anatra-all-arancia/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "crepes",
+        "kind": "ricetta",
+        "title": "Crêpes",
+        "url": "/ricette/crepes/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "daube",
+        "kind": "ricetta",
+        "title": "Daube",
+        "url": "/ricette/daube/",
+        "geography": [
+          "francia-provenza"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia-provenza",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "right_path": "Francia / Provenza"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "gigot-roti",
+        "kind": "ricetta",
+        "title": "Gigot roti",
+        "url": "/ricette/gigot-roti/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "minestra-di-cavoli",
+        "kind": "ricetta",
+        "title": "Minestra di cavoli",
+        "url": "/ricette/minestra-di-cavoli/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "minestra-di-porri",
+        "kind": "ricetta",
+        "title": "Minestra di porri",
+        "url": "/ricette/minestra-di-porri/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "patatine",
+        "kind": "ricetta",
+        "title": "Patatine*",
+        "url": "/ricette/patatine/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "pate-di-fegato",
+        "kind": "ricetta",
+        "title": "Paté di fegato",
+        "url": "/ricette/pate-di-fegato/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "puree-di-sedano",
+        "kind": "ricetta",
+        "title": "Purée di sedano",
+        "url": "/ricette/puree-di-sedano/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "ratatouille-variante",
+        "kind": "ricetta",
+        "title": "Ratatouille (variante)",
+        "url": "/ricette/ratatouille-variante/",
+        "geography": [
+          "francia-provenza"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia-provenza",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "right_path": "Francia / Provenza"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "roux-brun",
+        "kind": "ricetta",
+        "title": "Roux brun",
+        "url": "/ricette/roux-brun/",
+        "geography": [
+          "francia"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Francia / Provence-Alpes-Côte d’Azur / Suzette",
+      "right_path": "Francia"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "soupe-au-pistou",
+        "kind": "ricetta",
+        "title": "Soupe au pistou",
+        "url": "/ricette/soupe-au-pistou/",
+        "geography": [
+          "francia-provenza"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia-provenza",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "right_path": "Francia / Provenza"
+    },
+    {
+      "album_id": "album-83a883b9492a",
+      "album_slug": "drome-2026-oct-30-nov-6",
+      "reference": {
+        "id": "trancio-di-tonno-con-sesamo-provenzale",
+        "kind": "ricetta",
+        "title": "Trancio di tonno con sesamo provenzale",
+        "url": "/ricette/trancio-di-tonno-con-sesamo-provenzale/",
+        "geography": [
+          "francia-provenza"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "francia-provenza",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Francia / Auvergne-Rhône-Alpes / Département de la Drôme / Manas",
+      "right_path": "Francia / Provenza"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "anatra-in-salsa",
+        "kind": "ricetta",
+        "title": "Anatra in salsa",
+        "url": "/ricette/anatra-in-salsa/",
+        "geography": [
+          "italia-veneto"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-veneto",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia / Veneto"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "antipasto-di-canocce",
+        "kind": "ricetta",
+        "title": "Antipasto di canocce",
+        "url": "/ricette/antipasto-di-canocce/",
+        "geography": [
+          "italia-veneto"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-veneto",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia / Veneto"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "bigoli-in-salsa",
+        "kind": "ricetta",
+        "title": "Bigoli in salsa",
+        "url": "/ricette/bigoli-in-salsa/",
+        "geography": [
+          "italia-veneto"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-veneto",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia / Veneto"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "fusilli-carciofi-e-salmone",
+        "kind": "ricetta",
+        "title": "Fusilli carciofi e salmone",
+        "url": "/ricette/fusilli-carciofi-e-salmone/",
+        "geography": [
+          "italia"
+        ]
+      },
+      "score": 70,
+      "relation": "piu_specifico",
+      "common_id": "italia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "gnocchi-con-le-trombette-dei-morti",
+        "kind": "ricetta",
+        "title": "Gnocchi con le trombette dei morti",
+        "url": "/ricette/gnocchi-con-le-trombette-dei-morti/",
+        "geography": [
+          "italia-veneto"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-veneto",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia / Veneto"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "pasta-con-le-melanzane",
+        "kind": "ricetta",
+        "title": "Pasta con le melanzane",
+        "url": "/ricette/pasta-con-le-melanzane/",
+        "geography": [
+          "italia-veneto"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-veneto",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia / Veneto"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "pasta-e-fagioli",
+        "kind": "ricetta",
+        "title": "Pasta e fagioli",
+        "url": "/ricette/pasta-e-fagioli/",
+        "geography": [
+          "italia-veneto"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-veneto",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia / Veneto"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "penne-con-mazzancolle-alle-verdure",
+        "kind": "ricetta",
+        "title": "Penne con mazzancolle alle verdure",
+        "url": "/ricette/penne-con-mazzancolle-alle-verdure/",
+        "geography": [
+          "italia-veneto"
+        ]
+      },
+      "score": 80,
+      "relation": "piu_specifico",
+      "common_id": "italia-veneto",
+      "automatic": false,
+      "automatic_eligible": true,
+      "eligibility_reason": "",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia / Veneto"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "penne-con-zucchine",
+        "kind": "ricetta",
+        "title": "Penne con zucchine",
+        "url": "/ricette/penne-con-zucchine/",
+        "geography": [
+          "italia"
+        ]
+      },
+      "score": 70,
+      "relation": "piu_specifico",
+      "common_id": "italia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "straccetti-di-pollo-al-limone",
+        "kind": "ricetta",
+        "title": "Straccetti di pollo al limone",
+        "url": "/ricette/straccetti-di-pollo-al-limone/",
+        "geography": [
+          "italia"
+        ]
+      },
+      "score": 70,
+      "relation": "piu_specifico",
+      "common_id": "italia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "straccetti-su-letto-di-porri-con-rucola-e-aceto-balsamico-di-modena",
+        "kind": "ricetta",
+        "title": "Straccetti su letto di porri con rucola e aceto balsamico di Modena",
+        "url": "/ricette/straccetti-su-letto-di-porri-con-rucola-e-aceto-balsamico-di-modena/",
+        "geography": [
+          "italia"
+        ]
+      },
+      "score": 70,
+      "relation": "piu_specifico",
+      "common_id": "italia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "tagliate",
+        "kind": "ricetta",
+        "title": "Tagliate",
+        "url": "/ricette/tagliate/",
+        "geography": [
+          "italia"
+        ]
+      },
+      "score": 70,
+      "relation": "piu_specifico",
+      "common_id": "italia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia"
+    },
+    {
+      "album_id": "album-ff3906428d92",
+      "album_slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
+      "reference": {
+        "id": "zuppa-di-legumi-con-funghi-settembrini-secchi",
+        "kind": "ricetta",
+        "title": "Zuppa di legumi con funghi settembrini secchi",
+        "url": "/ricette/zuppa-di-legumi-con-funghi-settembrini-secchi/",
+        "geography": [
+          "italia"
+        ]
+      },
+      "score": 70,
+      "relation": "piu_specifico",
+      "common_id": "italia",
+      "automatic": false,
+      "automatic_eligible": false,
+      "eligibility_reason": "Ambito troppo generale: solo suggerimento",
+      "left_path": "Italia / Veneto / Provincia di Belluno / Cadore / Lozzo di Cadore",
+      "right_path": "Italia"
     },
     {
       "album_id": "album-001",

@@ -18344,6 +18344,18 @@
     "administrative_key": "IT:comune:101005"
   },
   {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-081006",
+    "label": "Castelvetrano",
+    "kind": "comune",
+    "aliases": []
+  },
+  {
     "id": "lei-1164-castelvetrano",
     "label": "Castelvetrano",
     "kind": "municipality",
@@ -25312,6 +25324,18 @@
     "administrative_key": "IT:comune:029019"
   },
   {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "france-auvergne-rhone-alpes-crest",
+    "label": "Crest",
+    "kind": "comune",
+    "aliases": []
+  },
+  {
     "id": "lei-5364-creta",
     "label": "Creta",
     "kind": "isola",
@@ -26572,6 +26596,18 @@
     "canonical_index_id": null,
     "cog_key": "COM:43084",
     "display_label": "Cussac-sur-Loire"
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-081007",
+    "label": "Custonaci",
+    "kind": "comune",
+    "aliases": []
   },
   {
     "id": "lei-1380-custonaci",
@@ -28481,6 +28517,18 @@
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-081008",
+    "label": "Erice",
+    "kind": "comune",
+    "aliases": []
   },
   {
     "id": "lei-1428-erice",
@@ -34632,6 +34680,18 @@
     "canonical_index_id": null,
     "istat_it_managed": true,
     "administrative_key": "IT:comune:087017"
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-081010",
+    "label": "Gibellina",
+    "kind": "comune",
+    "aliases": []
   },
   {
     "id": "lei-1611-giffoni-valle-piana",
@@ -54311,6 +54371,12 @@
               "urls": [
                 "/fotografia/235-palermo/"
               ]
+            },
+            {
+              "title": "Sicilia occidentale 2026",
+              "urls": [
+                "/fotografia/sicilia-occidentale-2026-oct-7-16/"
+              ]
             }
           ]
         },
@@ -66208,6 +66274,18 @@
     "canonical_index_id": "lei-1763-l-aquila"
   },
   {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "italia-sicilia-trapani-macari",
+    "label": "Macari",
+    "kind": "comune",
+    "aliases": []
+  },
+  {
     "id": "lei-193-macerata",
     "label": "Macerata",
     "kind": "source_territory",
@@ -67793,6 +67871,20 @@
     "aliases": []
   },
   {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "italia-sicilia-trapani-marinella",
+    "label": "Marinella",
+    "kind": "comune",
+    "aliases": [
+      "Marinella Selinunte"
+    ]
+  },
+  {
     "id": "lei-1982-marjal-de-almenara",
     "label": "Marjal de Almenara",
     "kind": "wetland_rice_cultural_area",
@@ -68007,6 +68099,18 @@
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-081011",
+    "label": "Marsala",
+    "kind": "comune",
+    "aliases": []
   },
   {
     "id": "lei-1989-marsala",
@@ -69125,6 +69229,18 @@
     "canonical_index_id": null,
     "cog_key": "COM:46189",
     "display_label": "Mayrinhac-Lentour"
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-081012",
+    "label": "Mazara del Vallo",
+    "kind": "comune",
+    "aliases": []
   },
   {
     "id": "lei-2019-mazerat-aurouze",
@@ -83146,6 +83262,18 @@
     "canonical_index_id": null,
     "cog_key": "COM:64452",
     "display_label": "Ponson-Dessus"
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "france-auvergne-rhone-alpes-pont-de-barret",
+    "label": "Pont-de-Barret",
+    "kind": "comune",
+    "aliases": []
   },
   {
     "id": "lei-5035-pont-de-cheruy",
@@ -99188,6 +99316,18 @@
     "administrative_key": "IT:comune:025051"
   },
   {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-comune-081020",
+    "label": "San Vito Lo Capo",
+    "kind": "comune",
+    "aliases": []
+  },
+  {
     "id": "lei-2876-san-vito-lo-capo",
     "label": "San Vito Lo Capo",
     "kind": "municipality",
@@ -100897,6 +101037,18 @@
     "administrative_key": "IT:comune:063077"
   },
   {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "italia-sicilia-trapani-scopello",
+    "label": "Scopello",
+    "kind": "comune",
+    "aliases": []
+  },
+  {
     "id": "lei-5438-scozia",
     "label": "Scozia",
     "kind": "regione",
@@ -101090,6 +101242,24 @@
     "canonical_index_id": null,
     "istat_it_managed": true,
     "administrative_key": "IT:comune:057065"
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "italia-sicilia-trapani-selinunte",
+    "label": "Selinunte",
+    "kind": "comune",
+    "aliases": [
+      "Rovine di Selinunte",
+      "Selinunte, Rovine di",
+      "Σελινοῦς",
+      "Selinus",
+      "Selinous"
+    ]
   },
   {
     "id": "lei-3340-sellano",
@@ -103451,6 +103621,20 @@
     "territorial_visible": true,
     "search_visible": true,
     "canonical_index_id": null
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": false,
+    "territorial_visible": true,
+    "search_visible": true,
+    "id": "italia-sicilia-stagnone-isole-dello",
+    "label": "Stagnone, Isole dello",
+    "kind": "non_definito",
+    "aliases": [
+      "Isole dello Stagnone"
+    ]
   },
   {
     "id": "lei-3367-stefanaconi",
@@ -107364,6 +107548,18 @@
       "טרנסילבניה",
       "Siebenbürgen"
     ]
+  },
+  {
+    "broader": [],
+    "canonical_index_id": null,
+    "index_visible": true,
+    "administrative_visible": true,
+    "territorial_visible": false,
+    "search_visible": true,
+    "id": "istat-it-uts-081",
+    "label": "Trapani",
+    "kind": "provincia",
+    "aliases": []
   },
   {
     "id": "lei-274-trapani",

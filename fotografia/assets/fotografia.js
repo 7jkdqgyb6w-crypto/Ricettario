@@ -48,6 +48,7 @@
       });
       result.textContent = `${count} ${count === 1 ? 'raccolta' : 'raccolte'} su ${rows.length} · ${orderLabels[order]}`;
       empty.hidden = count !== 0;
+      syncPlaceLabel();
       const url = new URL(location.href);
       for (const name of ['q', 'decade', 'place', 'order']) {
         const value = form.elements[name].value;
@@ -56,12 +57,79 @@
       }
       history.replaceState(null, '', url);
     }
+    const picker = form.querySelector('[data-photo-place-picker]');
+    const placeControl = form.elements.place;
+    const placeOptions = [...placeControl.options].map(option => ({
+      value: option.value, label: option.textContent,
+      search: normalize(option.textContent + ' ' + (option.dataset.search || ''))
+    }));
+    const searchPlace = picker?.querySelector('[data-photo-place-search]');
+    const choices = picker?.querySelector('[data-photo-place-choices]');
+    function syncPlaceLabel() {
+      if (!picker) return;
+      const current = placeOptions.find(option => option.value === placeControl.value) || placeOptions[0];
+      picker.querySelector('#photo-place-current').textContent = current.label;
+      picker.querySelector('summary').title = current.label;
+    }
+    function renderPlaceChoices() {
+      if (!picker) return;
+      const query = normalize(searchPlace.value);
+      const matches = placeOptions.filter(option => option.value && (!query || option.search.includes(query)));
+      // I nomi che iniziano con la ricerca precedono i soli riscontri nel contesto.
+      if (query) matches.sort((a,b) => {
+        const rank = option => normalize(option.label.split(' — ')[0]).startsWith(query) ? 0
+          : normalize(option.label.split(' — ')[0]).includes(query) ? 1 : 2;
+        return rank(a)-rank(b);
+      });
+      choices.replaceChildren();
+      [placeOptions[0], ...matches].forEach(option => {
+        const node = new Option(option.label, option.value);
+        node.title = option.label;
+        choices.add(node);
+      });
+      choices.value = placeControl.value;
+      if ((query && !placeControl.value) || ![...choices.options].some(option => option.value === placeControl.value)) choices.selectedIndex = -1;
+      picker.querySelector('[data-photo-place-count]').textContent = matches.length
+        ? `${matches.length} ${matches.length === 1 ? 'luogo trovato' : 'luoghi trovati'}. Scegli dall’elenco per filtrare gli album.`
+        : 'Nessun luogo trovato. Prova un altro nome oppure scegli Tutti i luoghi.';
+    }
+    if (picker) {
+      let pointerChoice = false;
+      const closePicker = () => { picker.open = false; picker.querySelector('summary').focus(); };
+      const applyPlace = () => {
+        if (choices.selectedIndex < 0) return;
+        placeControl.value = choices.value;
+        syncPlaceLabel(); update();
+      };
+      searchPlace.addEventListener('input', event => { event.stopPropagation(); renderPlaceChoices(); });
+      searchPlace.addEventListener('keydown', event => {
+        if (event.key === 'ArrowDown' || event.key === 'Enter') { event.preventDefault(); choices.focus(); if (choices.selectedIndex < 1 && choices.options.length > 1) choices.selectedIndex = 1; }
+      });
+      choices.addEventListener('pointerdown', () => { pointerChoice = true; });
+      choices.addEventListener('keydown', event => {
+        pointerChoice = false;
+        if (event.key === 'Enter') { event.preventDefault(); applyPlace(); closePicker(); }
+      });
+      choices.addEventListener('input', event => event.stopPropagation());
+      choices.addEventListener('change', event => {
+        event.stopPropagation(); applyPlace();
+        if (pointerChoice) closePicker();
+        pointerChoice = false;
+      });
+      picker.addEventListener('keydown', event => { if (event.key === 'Escape') {event.preventDefault(); closePicker();} });
+      picker.addEventListener('toggle', () => { if (picker.open) {renderPlaceChoices(); searchPlace.focus();} });
+      document.addEventListener('pointerdown', event => { if (picker.open && !picker.contains(event.target)) picker.open = false; });
+      form.addEventListener('reset', () => setTimeout(() => {searchPlace.value = ''; renderPlaceChoices(); syncPlaceLabel(); picker.open = false;}, 0));
+      renderPlaceChoices(); syncPlaceLabel();
+    }
+
     const initial = new URLSearchParams(location.search);
     for (const name of ['q', 'decade', 'place', 'order']) {
       const control = form.elements[name];
       if (!initial.has(name)) continue;
       if (control.tagName !== 'SELECT' || [...control.options].some(option => option.value === initial.get(name))) control.value = initial.get(name);
     }
+    renderPlaceChoices(); syncPlaceLabel();
     form.hidden = false;
     form.addEventListener('input', update);
     form.addEventListener('change', update);
