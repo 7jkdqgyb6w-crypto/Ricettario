@@ -13186,12 +13186,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 3
+      "eccellenze": 4
     },
-    "total": 3,
+    "total": 4,
     "url": "/geografia/lei-644-bari/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Bari (Provincia)"
   },
   {
     "id": "lei-854-barile",
@@ -15935,9 +15936,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 1
+      "eccellenze": 0
     },
-    "total": 1,
+    "total": 0,
     "url": "/geografia/lei-891-belluno/",
     "place_active": true,
     "map_visible": true,
@@ -19210,9 +19211,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 8
+      "eccellenze": 0
     },
-    "total": 8,
+    "total": 0,
     "url": "/geografia/lei-650-bologna/",
     "coordinate_representation_place_id": 650,
     "coordinate_representation_place_name": "Bologna",
@@ -19221,7 +19222,8 @@
     "coordinate_representation_longitude": 7.5,
     "coordinate_representation_relation_type": "self",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Bologna (Provincia)"
   },
   {
     "id": "lei-926-bologna",
@@ -25708,7 +25710,8 @@
     "total": 4,
     "url": "/geografia/lei-647-cagliari/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Cagliari (Provincia)"
   },
   {
     "id": "lei-1007-cagnac-les-mines",
@@ -26617,7 +26620,8 @@
     "total": 1,
     "url": "/geografia/lei-5167-caltanissetta/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Caltanissetta (Provincia)"
   },
   {
     "id": "lei-1023-calvados",
@@ -34335,7 +34339,8 @@
     "coordinate_representation_longitude": 14.666667,
     "coordinate_representation_relation_type": "self",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Catania (Provincia)"
   },
   {
     "id": "lei-112-catanzaro",
@@ -40244,9 +40249,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 2
+      "eccellenze": 9
     },
-    "total": 2,
+    "total": 9,
     "url": "/geografia/lei-5200-citta-metropolitana-di-bologna/",
     "place_active": true,
     "map_visible": true,
@@ -55948,9 +55953,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 6
+      "eccellenze": 5
     },
-    "total": 6,
+    "total": 5,
     "url": "/geografia/lei-653-firenze/",
     "coordinate_representation_place_id": 653,
     "coordinate_representation_place_name": "Firenze",
@@ -55959,7 +55964,8 @@
     "coordinate_representation_longitude": 1.433333,
     "coordinate_representation_relation_type": "self",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Firenze (Provincia)"
   },
   {
     "id": "lei-1495-firmi",
@@ -69663,9 +69669,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 144
+      "eccellenze": 156
     },
-    "total": 144,
+    "total": 156,
     "url": "/geografia/lei-5225-italia/",
     "place_active": true,
     "map_visible": true
@@ -97045,7 +97051,8 @@
     "total": 2,
     "url": "/geografia/lei-5175-messina/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Messina (Provincia)"
   },
   {
     "id": "lei-5688-mestre",
@@ -97681,7 +97688,8 @@
     "total": 1,
     "url": "/geografia/lei-2051-milano/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Milano (Provincia)"
   },
   {
     "id": "lei-224-milano",
@@ -107123,12 +107131,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 5
+      "eccellenze": 6
     },
-    "total": 5,
+    "total": 6,
     "url": "/geografia/lei-5176-napoli/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Napoli (Provincia)"
   },
   {
     "id": "lei-65-napoli",
@@ -113081,12 +113090,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 4
+      "eccellenze": 3
     },
-    "total": 4,
+    "total": 3,
     "url": "/geografia/lei-631-palermo/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Palermo (Provincia)"
   },
   {
     "id": "lei-2279-palestrina",
@@ -122955,12 +122965,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 3
+      "eccellenze": 1
     },
-    "total": 3,
+    "total": 1,
     "url": "/geografia/lei-5177-pordenone/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Pordenone (Provincia)"
   },
   {
     "id": "lei-566-pordenone",
@@ -126096,9 +126107,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 1
+      "eccellenze": 2
     },
-    "total": 1,
+    "total": 2,
     "url": "/geografia/lei-5441-provincia-di-belluno/",
     "place_active": true,
     "map_visible": true,
@@ -126836,9 +126847,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 4
+      "eccellenze": 7
     },
-    "total": 4,
+    "total": 7,
     "url": "/geografia/lei-2488-provincia-di-viterbo/",
     "place_active": true,
     "map_visible": true,
@@ -128839,12 +128850,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 6
+      "eccellenze": 5
     },
-    "total": 6,
+    "total": 5,
     "url": "/geografia/lei-648-ragusa/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Ragusa (Provincia)"
   },
   {
     "id": "lei-2516-rapolla",
@@ -133707,12 +133719,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 5
+      "eccellenze": 6
     },
-    "total": 5,
+    "total": 6,
     "url": "/geografia/lei-651-roma/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Roma (Provincia)"
   },
   {
     "id": "lei-2585-romagna",
@@ -156689,9 +156702,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 6
+      "eccellenze": 8
     },
-    "total": 6,
+    "total": 8,
     "url": "/geografia/lei-642-siracusa/",
     "coordinate_representation_place_id": 642,
     "coordinate_representation_place_name": "Siracusa",
@@ -156700,7 +156713,8 @@
     "coordinate_representation_longitude": 15,
     "coordinate_representation_relation_type": "self",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Siracusa (Provincia)"
   },
   {
     "id": "lei-4194-siradan",
@@ -166173,12 +166187,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 5
+      "eccellenze": 6
     },
-    "total": 5,
+    "total": 6,
     "url": "/geografia/lei-632-trapani/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Trapani (Provincia)"
   },
   {
     "id": "lei-3130-trasacco",
@@ -169073,12 +169088,13 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 1
+      "eccellenze": 3
     },
-    "total": 1,
+    "total": 3,
     "url": "/geografia/lei-5181-udine/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Udine (Provincia)"
   },
   {
     "id": "lei-3172-ugento",
@@ -173435,7 +173451,8 @@
     "total": 1,
     "url": "/geografia/lei-3234-venezia/",
     "place_active": true,
-    "map_visible": true
+    "map_visible": true,
+    "display_label": "Venezia (Provincia)"
   },
   {
     "id": "lei-458-venezia",
@@ -179263,9 +179280,9 @@
       "ricette": 0,
       "fotografie": 0,
       "approfondimenti": 0,
-      "eccellenze": 3
+      "eccellenze": 0
     },
-    "total": 3,
+    "total": 0,
     "url": "/geografia/lei-3299-viterbo/",
     "place_active": true,
     "map_visible": true,

@@ -174,7 +174,12 @@
     "label": "Acate",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -205,7 +210,12 @@
     "label": "Acerra",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -219,7 +229,12 @@
     "label": "Aci Bonaccorsi",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -233,7 +248,12 @@
     "label": "Aci Castello",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -247,7 +267,12 @@
     "label": "Aci Catena",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -261,7 +286,12 @@
     "label": "Aci Sant'Antonio",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -275,7 +305,12 @@
     "label": "Acireale",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -403,7 +438,12 @@
     "label": "Afragola",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -1749,7 +1789,12 @@
     "label": "Altamura",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -1987,7 +2032,12 @@
     "label": "Alì",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -2001,7 +2051,12 @@
     "label": "Alì Terme",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -2268,7 +2323,12 @@
     "label": "Anacapri",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -3451,7 +3511,12 @@
     "label": "Arcinazzo Romano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -4451,7 +4516,12 @@
     "label": "Artena",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -5301,7 +5371,12 @@
     "label": "Augusta",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -6139,7 +6214,12 @@
     "label": "Avola",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -6348,7 +6428,12 @@
     "label": "Bagheria",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-631-palermo",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -7130,7 +7215,12 @@
     "display_label": "Barges"
   },
   {
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -7198,13 +7288,20 @@
     "label": "Bari",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "italia-puglia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:272",
+    "display_label": "Bari (Provincia)"
   },
   {
     "id": "lei-854-barile",
@@ -10501,13 +10598,20 @@
     "label": "Bologna",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-641-emilia-romagna",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:237",
+    "display_label": "Bologna (Provincia)"
   },
   {
     "id": "lei-926-bologna",
@@ -11154,7 +11258,12 @@
     "label": "Boscoreale",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -11168,7 +11277,12 @@
     "label": "Boscotrecase",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -12951,7 +13065,12 @@
     "label": "Brusciano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -13312,7 +13431,12 @@
     "label": "Buseto Palizzolo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -14154,13 +14278,20 @@
     "label": "Cagliari",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-638-sardegna",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": true,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:318",
+    "display_label": "Cagliari (Provincia)"
   },
   {
     "id": "lei-1007-cagnac-les-mines",
@@ -14348,7 +14479,12 @@
     "label": "Caivano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -14470,7 +14606,12 @@
     "label": "Calatabiano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -14598,7 +14739,12 @@
     "label": "Caltagirone",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -14636,13 +14782,20 @@
     "label": "Caltanissetta",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3346-sicilia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:085",
+    "display_label": "Caltanissetta (Provincia)"
   },
   {
     "id": "lei-1023-calvados",
@@ -14998,7 +15151,12 @@
     "label": "Camerata Nuova",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -15394,7 +15552,12 @@
     "label": "Campobello di Mazara",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -15470,7 +15633,12 @@
     "label": "Camposano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -15719,7 +15887,12 @@
     "label": "Canicattini Bagni",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -15900,7 +16073,12 @@
     "label": "Caorle",
     "kind": "comune",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3234-venezia",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -16164,7 +16342,12 @@
     "label": "Capri",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -17000,7 +17183,12 @@
     "label": "Casalnuovo di Napoli",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -17014,7 +17202,12 @@
     "label": "Casalvecchio Siculo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -17047,7 +17240,12 @@
     "label": "Casape",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -17378,7 +17576,12 @@
     "label": "Cassano delle Murge",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -17735,7 +17938,12 @@
     "label": "Castel Madama",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -17768,7 +17976,12 @@
     "label": "Castel San Pietro Romano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -17954,7 +18167,12 @@
     "label": "Castellammare di Stabia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -18004,7 +18222,12 @@
     "label": "Castello di Cisterna",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -18360,7 +18583,12 @@
     "label": "Castelvetrano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -18488,7 +18716,12 @@
     "label": "Castiglione di Sicilia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -18820,13 +19053,20 @@
     "label": "Catania",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3346-sicilia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:287",
+    "display_label": "Catania (Provincia)"
   },
   {
     "id": "lei-112-catanzaro",
@@ -19046,7 +19286,12 @@
     "label": "Cavasso Nuovo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5177-pordenone",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -19497,7 +19742,12 @@
     "label": "Cercola",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -19677,7 +19927,12 @@
     "label": "Cervara di Roma",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -21154,7 +21409,12 @@
     "label": "Chiaramonte Gulfi",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -21737,7 +21997,12 @@
     "label": "Cicciano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -21835,7 +22100,12 @@
     "label": "Cimitile",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -22242,7 +22512,12 @@
     "search_visible": true
   },
   {
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5181-udine",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -23250,7 +23525,12 @@
     "label": "Comiso",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -24008,7 +24288,12 @@
     "label": "Corato",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -26614,7 +26899,12 @@
     "label": "Custonaci",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -28492,7 +28782,12 @@
     "label": "Ercolano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -28535,7 +28830,12 @@
     "label": "Erice",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -28648,7 +28948,12 @@
     "label": "Erto e Casso",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5177-pordenone",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -30882,13 +31187,20 @@
     "label": "Firenze",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-667-toscana",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:248",
+    "display_label": "Firenze (Provincia)"
   },
   {
     "id": "lei-1495-firmi",
@@ -30933,7 +31245,12 @@
     "label": "Fiumedinisi",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -30947,7 +31264,12 @@
     "label": "Fiumefreddo di Sicilia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -31204,7 +31526,12 @@
     "label": "Floridia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -32108,7 +32435,12 @@
     "label": "Forza d'Agrò",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -33222,7 +33554,12 @@
     "label": "Furci Siculo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -34641,7 +34978,12 @@
     "label": "Giardini Naxos",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -34672,7 +35014,12 @@
     "label": "Giarre",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -35478,7 +35825,12 @@
     "label": "Gragnano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -35776,7 +36128,12 @@
     "label": "Gravina in Puglia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -38443,7 +38800,12 @@
     "label": "Ispica",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -38579,7 +38941,12 @@
     "label": "Itala",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -38768,6 +39135,7 @@
           "routes": [],
           "route": null,
           "display_label": "Sulcis Iglesiente (Provincia)",
+          "public_label": "Sulcis Iglesiente (Provincia)",
           "public_url": "/geografia/istat-uts-119/"
         },
         {
@@ -38807,7 +39175,8 @@
             "lei-643-salerno"
           ],
           "route": "lei-643-salerno",
-          "display_label": "Salerno (Provincia)"
+          "display_label": "Salerno (Provincia)",
+          "public_label": "Salerno (Provincia)"
         },
         {
           "key": "IT:comune:065131",
@@ -38840,10 +39209,12 @@
           "label": "Udine",
           "official_subtype": 5,
           "parent_key": "IT:regione:06",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-5181-udine"
+          ],
+          "route": "lei-5181-udine",
           "display_label": "Udine (Provincia)",
-          "public_url": "/geografia/istat-uts-030/"
+          "public_label": "Udine (Provincia)"
         },
         {
           "key": "IT:comune:030189",
@@ -38881,7 +39252,8 @@
             "italia-valle-d-aosta-aosta"
           ],
           "route": "italia-valle-d-aosta-aosta",
-          "display_label": "Valle d'Aosta/Vallée d'Aoste (Provincia)"
+          "display_label": "Valle d'Aosta/Vallée d'Aoste (Provincia)",
+          "public_label": "Valle d'Aosta/Vallée d'Aoste (Provincia)"
         },
         {
           "key": "IT:comune:007071",
@@ -38917,7 +39289,8 @@
             "lei-5376-provincia-autonoma-di-bolzano"
           ],
           "route": "lei-5376-provincia-autonoma-di-bolzano",
-          "display_label": "Bolzano/Bozen (Provincia)"
+          "display_label": "Bolzano/Bozen (Provincia)",
+          "public_label": "Bolzano/Bozen (Provincia)"
         },
         {
           "key": "IT:comune:021046",
@@ -38954,7 +39327,8 @@
             "lei-891-belluno"
           ],
           "route": "lei-5441-provincia-di-belluno",
-          "display_label": "Belluno (Provincia)"
+          "display_label": "Belluno (Provincia)",
+          "public_label": "Belluno (Provincia)"
         },
         {
           "key": "IT:comune:025015",
@@ -38985,10 +39359,12 @@
           "label": "Ragusa",
           "official_subtype": 4,
           "parent_key": "IT:regione:19",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-648-ragusa"
+          ],
+          "route": "lei-648-ragusa",
           "display_label": "Ragusa (Provincia)",
-          "public_url": "/geografia/istat-uts-088/"
+          "public_label": "Ragusa (Provincia)"
         },
         {
           "key": "IT:comune:088001",
@@ -39009,10 +39385,12 @@
           "label": "Napoli",
           "official_subtype": 3,
           "parent_key": "IT:regione:15",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-5176-napoli"
+          ],
+          "route": "lei-5176-napoli",
           "display_label": "Napoli (Provincia)",
-          "public_url": "/geografia/istat-uts-263/"
+          "public_label": "Napoli (Provincia)"
         },
         {
           "key": "IT:comune:063001",
@@ -39033,10 +39411,12 @@
           "label": "Catania",
           "official_subtype": 3,
           "parent_key": "IT:regione:19",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-630-catania"
+          ],
+          "route": "lei-630-catania",
           "display_label": "Catania (Provincia)",
-          "public_url": "/geografia/istat-uts-287/"
+          "public_label": "Catania (Provincia)"
         },
         {
           "key": "IT:comune:087001",
@@ -39121,7 +39501,8 @@
             "lei-1560-frosinone"
           ],
           "route": "lei-1560-frosinone",
-          "display_label": "Frosinone (Provincia)"
+          "display_label": "Frosinone (Provincia)",
+          "public_label": "Frosinone (Provincia)"
         },
         {
           "key": "IT:comune:060001",
@@ -39147,7 +39528,8 @@
             "lei-3299-viterbo"
           ],
           "route": "lei-2488-provincia-di-viterbo",
-          "display_label": "Viterbo (Provincia)"
+          "display_label": "Viterbo (Provincia)",
+          "public_label": "Viterbo (Provincia)"
         },
         {
           "key": "IT:comune:056001",
@@ -39184,7 +39566,8 @@
             "lei-5169-cosenza"
           ],
           "route": "lei-5169-cosenza",
-          "display_label": "Cosenza (Provincia)"
+          "display_label": "Cosenza (Provincia)",
+          "public_label": "Cosenza (Provincia)"
         },
         {
           "key": "IT:comune:078003",
@@ -39209,7 +39592,8 @@
             "lei-2613-rovigo"
           ],
           "route": "lei-2613-rovigo",
-          "display_label": "Rovigo (Provincia)"
+          "display_label": "Rovigo (Provincia)",
+          "public_label": "Rovigo (Provincia)"
         },
         {
           "key": "IT:comune:029001",
@@ -39270,7 +39654,8 @@
             "lei-5168-caserta"
           ],
           "route": "lei-5168-caserta",
-          "display_label": "Caserta (Provincia)"
+          "display_label": "Caserta (Provincia)",
+          "public_label": "Caserta (Provincia)"
         },
         {
           "key": "IT:comune:061001",
@@ -39307,7 +39692,8 @@
             "lei-2323-pescara"
           ],
           "route": "lei-2323-pescara",
-          "display_label": "Pescara (Provincia)"
+          "display_label": "Pescara (Provincia)",
+          "public_label": "Pescara (Provincia)"
         },
         {
           "key": "IT:comune:068002",
@@ -39345,7 +39731,8 @@
             "provincia-di-cuneo"
           ],
           "route": "lei-1373-cuneo",
-          "display_label": "Cuneo (Provincia)"
+          "display_label": "Cuneo (Provincia)",
+          "public_label": "Cuneo (Provincia)"
         },
         {
           "key": "IT:comune:004003",
@@ -39370,7 +39757,8 @@
             "lei-669-catanzaro"
           ],
           "route": "lei-669-catanzaro",
-          "display_label": "Catanzaro (Provincia)"
+          "display_label": "Catanzaro (Provincia)",
+          "public_label": "Catanzaro (Provincia)"
         },
         {
           "key": "IT:comune:079002",
@@ -39394,6 +39782,7 @@
           "routes": [],
           "route": null,
           "display_label": "Sassari (Provincia)",
+          "public_label": "Sassari (Provincia)",
           "public_url": "/geografia/istat-uts-312/"
         },
         {
@@ -39415,10 +39804,12 @@
           "label": "Messina",
           "official_subtype": 3,
           "parent_key": "IT:regione:19",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-5175-messina"
+          ],
+          "route": "lei-5175-messina",
           "display_label": "Messina (Provincia)",
-          "public_url": "/geografia/istat-uts-283/"
+          "public_label": "Messina (Provincia)"
         },
         {
           "key": "IT:comune:083002",
@@ -39480,7 +39871,8 @@
             "lei-3071-terni"
           ],
           "route": "lei-3071-terni",
-          "display_label": "Terni (Provincia)"
+          "display_label": "Terni (Provincia)",
+          "public_label": "Terni (Provincia)"
         },
         {
           "key": "IT:comune:055002",
@@ -39518,7 +39910,8 @@
             "lei-5173-lecce"
           ],
           "route": "lei-5173-lecce",
-          "display_label": "Lecce (Provincia)"
+          "display_label": "Lecce (Provincia)",
+          "public_label": "Lecce (Provincia)"
         },
         {
           "key": "IT:comune:075004",
@@ -39539,10 +39932,12 @@
           "label": "Bari",
           "official_subtype": 3,
           "parent_key": "IT:regione:16",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-644-bari"
+          ],
+          "route": "lei-644-bari",
           "display_label": "Bari (Provincia)",
-          "public_url": "/geografia/istat-uts-272/"
+          "public_label": "Bari (Provincia)"
         },
         {
           "key": "IT:comune:072004",
@@ -39567,7 +39962,8 @@
             "lei-1246-chieti"
           ],
           "route": "lei-1246-chieti",
-          "display_label": "Chieti (Provincia)"
+          "display_label": "Chieti (Provincia)",
+          "public_label": "Chieti (Provincia)"
         },
         {
           "key": "IT:comune:069001",
@@ -39601,10 +39997,12 @@
           "official_subtype": 3,
           "parent_key": "IT:regione:08",
           "routes": [
-            "lei-5200-citta-metropolitana-di-bologna"
+            "lei-5200-citta-metropolitana-di-bologna",
+            "lei-650-bologna"
           ],
           "route": "lei-5200-citta-metropolitana-di-bologna",
-          "display_label": "Bologna (Provincia)"
+          "display_label": "Bologna (Provincia)",
+          "public_label": "Bologna (Provincia)"
         },
         {
           "key": "IT:comune:037062",
@@ -39677,7 +40075,8 @@
             "lei-3068-teramo"
           ],
           "route": "lei-3068-teramo",
-          "display_label": "Teramo (Provincia)"
+          "display_label": "Teramo (Provincia)",
+          "public_label": "Teramo (Provincia)"
         },
         {
           "key": "IT:comune:067002",
@@ -39714,7 +40113,8 @@
             "lei-5165-barletta-andria-trani"
           ],
           "route": "lei-5165-barletta-andria-trani",
-          "display_label": "Barletta-Andria-Trani (Provincia)"
+          "display_label": "Barletta-Andria-Trani (Provincia)",
+          "public_label": "Barletta-Andria-Trani (Provincia)"
         },
         {
           "key": "IT:comune:110001",
@@ -39763,7 +40163,8 @@
             "lei-5172-latina"
           ],
           "route": "lei-5172-latina",
-          "display_label": "Latina (Provincia)"
+          "display_label": "Latina (Provincia)",
+          "public_label": "Latina (Provincia)"
         },
         {
           "key": "IT:comune:059001",
@@ -39812,7 +40213,8 @@
             "lei-649-grosseto"
           ],
           "route": "lei-649-grosseto",
-          "display_label": "Grosseto (Provincia)"
+          "display_label": "Grosseto (Provincia)",
+          "public_label": "Grosseto (Provincia)"
         },
         {
           "key": "IT:comune:053001",
@@ -39833,10 +40235,12 @@
           "label": "Roma",
           "official_subtype": 3,
           "parent_key": "IT:regione:12",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-651-roma"
+          ],
+          "route": "lei-651-roma",
           "display_label": "Roma (Provincia)",
-          "public_url": "/geografia/istat-uts-258/"
+          "public_label": "Roma (Provincia)"
         },
         {
           "key": "IT:comune:058008",
@@ -39861,7 +40265,8 @@
             "lei-1488-ferrara"
           ],
           "route": "lei-1488-ferrara",
-          "display_label": "Ferrara (Provincia)"
+          "display_label": "Ferrara (Provincia)",
+          "public_label": "Ferrara (Provincia)"
         },
         {
           "key": "IT:comune:038001",
@@ -39887,7 +40292,8 @@
             "lei-819-avellino"
           ],
           "route": "italia-campania-avellino",
-          "display_label": "Avellino (Provincia)"
+          "display_label": "Avellino (Provincia)",
+          "public_label": "Avellino (Provincia)"
         },
         {
           "key": "IT:comune:064005",
@@ -39984,7 +40390,8 @@
             "lei-663-perugia"
           ],
           "route": "lei-663-perugia",
-          "display_label": "Perugia (Provincia)"
+          "display_label": "Perugia (Provincia)",
+          "public_label": "Perugia (Provincia)"
         },
         {
           "key": "IT:comune:054001",
@@ -40021,7 +40428,8 @@
             "lei-5178-potenza"
           ],
           "route": "lei-5178-potenza",
-          "display_label": "Potenza (Provincia)"
+          "display_label": "Potenza (Provincia)",
+          "public_label": "Potenza (Provincia)"
         },
         {
           "key": "IT:comune:076006",
@@ -40090,10 +40498,12 @@
           "label": "Siracusa",
           "official_subtype": 4,
           "parent_key": "IT:regione:19",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-642-siracusa"
+          ],
+          "route": "lei-642-siracusa",
           "display_label": "Siracusa (Provincia)",
-          "public_url": "/geografia/istat-uts-089/"
+          "public_label": "Siracusa (Provincia)"
         },
         {
           "key": "IT:comune:089001",
@@ -40118,7 +40528,8 @@
             "lei-655-massa-carrara"
           ],
           "route": "lei-655-massa-carrara",
-          "display_label": "Massa-Carrara (Provincia)"
+          "display_label": "Massa-Carrara (Provincia)",
+          "public_label": "Massa-Carrara (Provincia)"
         },
         {
           "key": "IT:comune:045001",
@@ -40167,7 +40578,8 @@
             "lei-5180-taranto"
           ],
           "route": "lei-5180-taranto",
-          "display_label": "Taranto (Provincia)"
+          "display_label": "Taranto (Provincia)",
+          "public_label": "Taranto (Provincia)"
         },
         {
           "key": "IT:comune:073001",
@@ -40228,7 +40640,8 @@
             "lei-652-imperia"
           ],
           "route": "lei-652-imperia",
-          "display_label": "Imperia (Provincia)"
+          "display_label": "Imperia (Provincia)",
+          "public_label": "Imperia (Provincia)"
         },
         {
           "key": "IT:comune:008006",
@@ -40249,10 +40662,12 @@
           "label": "Palermo",
           "official_subtype": 3,
           "parent_key": "IT:regione:19",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-631-palermo"
+          ],
+          "route": "lei-631-palermo",
           "display_label": "Palermo (Provincia)",
-          "public_url": "/geografia/istat-uts-282/"
+          "public_label": "Palermo (Provincia)"
         },
         {
           "key": "IT:comune:082006",
@@ -40385,7 +40800,8 @@
             "lei-3329-l-aquila"
           ],
           "route": "lei-3329-l-aquila",
-          "display_label": "L'Aquila (Provincia)"
+          "display_label": "L'Aquila (Provincia)",
+          "public_label": "L'Aquila (Provincia)"
         },
         {
           "key": "IT:comune:066009",
@@ -40542,7 +40958,8 @@
             "lei-2537-rieti"
           ],
           "route": "lei-2537-rieti",
-          "display_label": "Rieti (Provincia)"
+          "display_label": "Rieti (Provincia)",
+          "public_label": "Rieti (Provincia)"
         },
         {
           "key": "IT:comune:057005",
@@ -40593,7 +41010,8 @@
             "lei-898-bergamo"
           ],
           "route": "italia-lombardia-bergamo",
-          "display_label": "Bergamo (Provincia)"
+          "display_label": "Bergamo (Provincia)",
+          "public_label": "Bergamo (Provincia)"
         },
         {
           "key": "IT:comune:016024",
@@ -40800,7 +41218,8 @@
             "lei-3243-verona"
           ],
           "route": "italia-veneto-verona",
-          "display_label": "Verona (Provincia)"
+          "display_label": "Verona (Provincia)",
+          "public_label": "Verona (Provincia)"
         },
         {
           "key": "IT:comune:023012",
@@ -40837,7 +41256,8 @@
             "lei-5182-vibo-valentia"
           ],
           "route": "lei-5182-vibo-valentia",
-          "display_label": "Vibo Valentia (Provincia)"
+          "display_label": "Vibo Valentia (Provincia)",
+          "public_label": "Vibo Valentia (Provincia)"
         },
         {
           "key": "IT:comune:102003",
@@ -40862,7 +41282,8 @@
             "lei-5166-brindisi"
           ],
           "route": "lei-5166-brindisi",
-          "display_label": "Brindisi (Provincia)"
+          "display_label": "Brindisi (Provincia)",
+          "public_label": "Brindisi (Provincia)"
         },
         {
           "key": "IT:comune:074001",
@@ -40887,7 +41308,8 @@
             "lei-635-ravenna"
           ],
           "route": "lei-635-ravenna",
-          "display_label": "Ravenna (Provincia)"
+          "display_label": "Ravenna (Provincia)",
+          "public_label": "Ravenna (Provincia)"
         },
         {
           "key": "IT:comune:039004",
@@ -40924,7 +41346,8 @@
             "lei-659-siena"
           ],
           "route": "lei-659-siena",
-          "display_label": "Siena (Provincia)"
+          "display_label": "Siena (Provincia)",
+          "public_label": "Siena (Provincia)"
         },
         {
           "key": "IT:comune:052003",
@@ -40957,10 +41380,12 @@
           "label": "Trapani",
           "official_subtype": 4,
           "parent_key": "IT:regione:19",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-632-trapani"
+          ],
+          "route": "lei-632-trapani",
           "display_label": "Trapani (Provincia)",
-          "public_url": "/geografia/istat-uts-081/"
+          "public_label": "Trapani (Provincia)"
         },
         {
           "key": "IT:comune:081002",
@@ -40997,7 +41422,8 @@
             "lei-5217-oristano"
           ],
           "route": "lei-5217-oristano",
-          "display_label": "Oristano (Provincia)"
+          "display_label": "Oristano (Provincia)",
+          "public_label": "Oristano (Provincia)"
         },
         {
           "key": "IT:comune:115019",
@@ -41022,7 +41448,8 @@
             "lei-5170-crotone"
           ],
           "route": "lei-5170-crotone",
-          "display_label": "Crotone (Provincia)"
+          "display_label": "Crotone (Provincia)",
+          "public_label": "Crotone (Provincia)"
         },
         {
           "key": "IT:comune:101002",
@@ -41288,7 +41715,8 @@
             "lei-5377-provincia-autonoma-di-trento"
           ],
           "route": "lei-3151-trento",
-          "display_label": "Trento (Provincia)"
+          "display_label": "Trento (Provincia)",
+          "public_label": "Trento (Provincia)"
         },
         {
           "key": "IT:comune:022039",
@@ -41393,10 +41821,12 @@
           "label": "Venezia",
           "official_subtype": 3,
           "parent_key": "IT:regione:05",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-3234-venezia"
+          ],
+          "route": "lei-3234-venezia",
           "display_label": "Venezia (Provincia)",
-          "public_url": "/geografia/istat-uts-227/"
+          "public_label": "Venezia (Provincia)"
         },
         {
           "key": "IT:comune:027005",
@@ -41517,7 +41947,8 @@
             "lei-800-asti"
           ],
           "route": "lei-800-asti",
-          "display_label": "Asti (Provincia)"
+          "display_label": "Asti (Provincia)",
+          "public_label": "Asti (Provincia)"
         },
         {
           "key": "IT:comune:005019",
@@ -41650,7 +42081,8 @@
             "lei-634-pesaro-e-urbino"
           ],
           "route": "lei-634-pesaro-e-urbino",
-          "display_label": "Pesaro e Urbino (Provincia)"
+          "display_label": "Pesaro e Urbino (Provincia)",
+          "public_label": "Pesaro e Urbino (Provincia)"
         },
         {
           "key": "IT:comune:041009",
@@ -42191,7 +42623,8 @@
             "lei-1938-macerata"
           ],
           "route": "lei-1938-macerata",
-          "display_label": "Macerata (Provincia)"
+          "display_label": "Macerata (Provincia)",
+          "public_label": "Macerata (Provincia)"
         },
         {
           "key": "IT:comune:043010",
@@ -42332,10 +42765,12 @@
           "label": "Pordenone",
           "official_subtype": 5,
           "parent_key": "IT:regione:06",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-5177-pordenone"
+          ],
+          "route": "lei-5177-pordenone",
           "display_label": "Pordenone (Provincia)",
-          "public_url": "/geografia/istat-uts-093/"
+          "public_label": "Pordenone (Provincia)"
         },
         {
           "key": "IT:comune:093012",
@@ -42516,7 +42951,8 @@
             "lei-5171-foggia"
           ],
           "route": "lei-5171-foggia",
-          "display_label": "Foggia (Provincia)"
+          "display_label": "Foggia (Provincia)",
+          "public_label": "Foggia (Provincia)"
         },
         {
           "key": "IT:comune:071020",
@@ -42616,7 +43052,8 @@
             "lei-1533-forli-cesena"
           ],
           "route": "lei-1533-forli-cesena",
-          "display_label": "Forlì-Cesena (Provincia)"
+          "display_label": "Forlì-Cesena (Provincia)",
+          "public_label": "Forlì-Cesena (Provincia)"
         },
         {
           "key": "IT:comune:040007",
@@ -42787,7 +43224,8 @@
             "lei-5442-provincia-di-treviso"
           ],
           "route": "italia-veneto-treviso",
-          "display_label": "Treviso (Provincia)"
+          "display_label": "Treviso (Provincia)",
+          "public_label": "Treviso (Provincia)"
         },
         {
           "key": "IT:comune:026018",
@@ -44421,7 +44859,8 @@
             "lei-5174-matera"
           ],
           "route": "lei-5174-matera",
-          "display_label": "Matera (Provincia)"
+          "display_label": "Matera (Provincia)",
+          "public_label": "Matera (Provincia)"
         },
         {
           "key": "IT:comune:077013",
@@ -44784,7 +45223,8 @@
             "lei-5447-provincia-di-livorno"
           ],
           "route": "italia-toscana-livorno",
-          "display_label": "Livorno (Provincia)"
+          "display_label": "Livorno (Provincia)",
+          "public_label": "Livorno (Provincia)"
         },
         {
           "key": "IT:comune:049009",
@@ -45673,7 +46113,8 @@
             "lei-2369-pisa"
           ],
           "route": "lei-2369-pisa",
-          "display_label": "Pisa (Provincia)"
+          "display_label": "Pisa (Provincia)",
+          "public_label": "Pisa (Provincia)"
         },
         {
           "key": "IT:comune:050019",
@@ -46054,10 +46495,12 @@
           "label": "Caltanissetta",
           "official_subtype": 4,
           "parent_key": "IT:regione:19",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-5167-caltanissetta"
+          ],
+          "route": "lei-5167-caltanissetta",
           "display_label": "Caltanissetta (Provincia)",
-          "public_url": "/geografia/istat-uts-085/"
+          "public_label": "Caltanissetta (Provincia)"
         },
         {
           "key": "IT:comune:085013",
@@ -46250,7 +46693,8 @@
             "lei-654-nuoro"
           ],
           "route": "lei-654-nuoro",
-          "display_label": "Nuoro (Provincia)"
+          "display_label": "Nuoro (Provincia)",
+          "public_label": "Nuoro (Provincia)"
         },
         {
           "key": "IT:comune:114036",
@@ -46647,7 +47091,8 @@
             "lei-2372-pistoia"
           ],
           "route": "lei-2372-pistoia",
-          "display_label": "Pistoia (Provincia)"
+          "display_label": "Pistoia (Provincia)",
+          "public_label": "Pistoia (Provincia)"
         },
         {
           "key": "IT:comune:047012",
@@ -48291,6 +48736,7 @@
           "routes": [],
           "route": null,
           "display_label": "Medio Campidano (Provincia)",
+          "public_label": "Medio Campidano (Provincia)",
           "public_url": "/geografia/istat-uts-117/"
         },
         {
@@ -50742,7 +51188,8 @@
             "lei-3260-vicenza"
           ],
           "route": "italia-veneto-vicenza-provincia",
-          "display_label": "Vicenza (Provincia)"
+          "display_label": "Vicenza (Provincia)",
+          "public_label": "Vicenza (Provincia)"
         },
         {
           "key": "IT:comune:024116",
@@ -51189,7 +51636,8 @@
             "lei-633-alessandria"
           ],
           "route": "lei-633-alessandria",
-          "display_label": "Alessandria (Provincia)"
+          "display_label": "Alessandria (Provincia)",
+          "public_label": "Alessandria (Provincia)"
         },
         {
           "key": "IT:uts:042",
@@ -51202,7 +51650,8 @@
             "lei-749-ancona"
           ],
           "route": "lei-749-ancona",
-          "display_label": "Ancona (Provincia)"
+          "display_label": "Ancona (Provincia)",
+          "public_label": "Ancona (Provincia)"
         },
         {
           "key": "IT:uts:051",
@@ -51215,7 +51664,8 @@
             "lei-662-arezzo"
           ],
           "route": "lei-662-arezzo",
-          "display_label": "Arezzo (Provincia)"
+          "display_label": "Arezzo (Provincia)",
+          "public_label": "Arezzo (Provincia)"
         },
         {
           "key": "IT:uts:044",
@@ -51228,7 +51678,8 @@
             "lei-794-ascoli-piceno"
           ],
           "route": "lei-794-ascoli-piceno",
-          "display_label": "Ascoli Piceno (Provincia)"
+          "display_label": "Ascoli Piceno (Provincia)",
+          "public_label": "Ascoli Piceno (Provincia)"
         },
         {
           "key": "IT:uts:062",
@@ -51241,7 +51692,8 @@
             "lei-896-benevento"
           ],
           "route": "lei-896-benevento",
-          "display_label": "Benevento (Provincia)"
+          "display_label": "Benevento (Provincia)",
+          "public_label": "Benevento (Provincia)"
         },
         {
           "key": "IT:uts:096",
@@ -51254,7 +51706,8 @@
             "lei-912-biella"
           ],
           "route": "lei-912-biella",
-          "display_label": "Biella (Provincia)"
+          "display_label": "Biella (Provincia)",
+          "public_label": "Biella (Provincia)"
         },
         {
           "key": "IT:uts:017",
@@ -51267,7 +51720,8 @@
             "lei-668-brescia"
           ],
           "route": "lei-668-brescia",
-          "display_label": "Brescia (Provincia)"
+          "display_label": "Brescia (Provincia)",
+          "public_label": "Brescia (Provincia)"
         },
         {
           "key": "IT:uts:070",
@@ -51280,7 +51734,8 @@
             "lei-1047-campobasso"
           ],
           "route": "lei-1047-campobasso",
-          "display_label": "Campobasso (Provincia)"
+          "display_label": "Campobasso (Provincia)",
+          "public_label": "Campobasso (Provincia)"
         },
         {
           "key": "IT:uts:013",
@@ -51293,7 +51748,8 @@
             "lei-1297-como"
           ],
           "route": "lei-1297-como",
-          "display_label": "Como (Provincia)"
+          "display_label": "Como (Provincia)",
+          "public_label": "Como (Provincia)"
         },
         {
           "key": "IT:uts:019",
@@ -51306,7 +51762,8 @@
             "lei-1348-cremona"
           ],
           "route": "lei-1348-cremona",
-          "display_label": "Cremona (Provincia)"
+          "display_label": "Cremona (Provincia)",
+          "public_label": "Cremona (Provincia)"
         },
         {
           "key": "IT:uts:109",
@@ -51319,7 +51776,8 @@
             "lei-1485-fermo"
           ],
           "route": "lei-1485-fermo",
-          "display_label": "Fermo (Provincia)"
+          "display_label": "Fermo (Provincia)",
+          "public_label": "Fermo (Provincia)"
         },
         {
           "key": "IT:uts:094",
@@ -51332,7 +51790,8 @@
             "lei-1692-isernia"
           ],
           "route": "lei-1692-isernia",
-          "display_label": "Isernia (Provincia)"
+          "display_label": "Isernia (Provincia)",
+          "public_label": "Isernia (Provincia)"
         },
         {
           "key": "IT:uts:011",
@@ -51345,7 +51804,8 @@
             "lei-5378-la-spezia"
           ],
           "route": "lei-5378-la-spezia",
-          "display_label": "La Spezia (Provincia)"
+          "display_label": "La Spezia (Provincia)",
+          "public_label": "La Spezia (Provincia)"
         },
         {
           "key": "IT:uts:097",
@@ -51358,7 +51818,8 @@
             "lei-1862-lecco"
           ],
           "route": "lei-1862-lecco",
-          "display_label": "Lecco (Provincia)"
+          "display_label": "Lecco (Provincia)",
+          "public_label": "Lecco (Provincia)"
         },
         {
           "key": "IT:uts:098",
@@ -51371,7 +51832,8 @@
             "lei-1906-lodi"
           ],
           "route": "lei-1906-lodi",
-          "display_label": "Lodi (Provincia)"
+          "display_label": "Lodi (Provincia)",
+          "public_label": "Lodi (Provincia)"
         },
         {
           "key": "IT:uts:046",
@@ -51384,7 +51846,8 @@
             "lei-658-lucca"
           ],
           "route": "lei-658-lucca",
-          "display_label": "Lucca (Provincia)"
+          "display_label": "Lucca (Provincia)",
+          "public_label": "Lucca (Provincia)"
         },
         {
           "key": "IT:uts:020",
@@ -51397,7 +51860,8 @@
             "lei-1971-mantova"
           ],
           "route": "lei-1971-mantova",
-          "display_label": "Mantova (Provincia)"
+          "display_label": "Mantova (Provincia)",
+          "public_label": "Mantova (Provincia)"
         },
         {
           "key": "IT:uts:036",
@@ -51410,7 +51874,8 @@
             "lei-660-modena"
           ],
           "route": "lei-660-modena",
-          "display_label": "Modena (Provincia)"
+          "display_label": "Modena (Provincia)",
+          "public_label": "Modena (Provincia)"
         },
         {
           "key": "IT:uts:003",
@@ -51423,7 +51888,8 @@
             "lei-2225-novara"
           ],
           "route": "lei-2225-novara",
-          "display_label": "Novara (Provincia)"
+          "display_label": "Novara (Provincia)",
+          "public_label": "Novara (Provincia)"
         },
         {
           "key": "IT:uts:028",
@@ -51436,7 +51902,8 @@
             "lei-2271-padova"
           ],
           "route": "lei-2271-padova",
-          "display_label": "Padova (Provincia)"
+          "display_label": "Padova (Provincia)",
+          "public_label": "Padova (Provincia)"
         },
         {
           "key": "IT:uts:034",
@@ -51449,7 +51916,8 @@
             "lei-661-parma"
           ],
           "route": "lei-661-parma",
-          "display_label": "Parma (Provincia)"
+          "display_label": "Parma (Provincia)",
+          "public_label": "Parma (Provincia)"
         },
         {
           "key": "IT:uts:018",
@@ -51462,7 +51930,8 @@
             "lei-2303-pavia"
           ],
           "route": "lei-2303-pavia",
-          "display_label": "Pavia (Provincia)"
+          "display_label": "Pavia (Provincia)",
+          "public_label": "Pavia (Provincia)"
         },
         {
           "key": "IT:uts:033",
@@ -51475,7 +51944,8 @@
             "lei-2336-piacenza"
           ],
           "route": "lei-2336-piacenza",
-          "display_label": "Piacenza (Provincia)"
+          "display_label": "Piacenza (Provincia)",
+          "public_label": "Piacenza (Provincia)"
         },
         {
           "key": "IT:uts:100",
@@ -51488,7 +51958,8 @@
             "lei-2471-prato"
           ],
           "route": "lei-2471-prato",
-          "display_label": "Prato (Provincia)"
+          "display_label": "Prato (Provincia)",
+          "public_label": "Prato (Provincia)"
         },
         {
           "key": "IT:uts:280",
@@ -51501,7 +51972,8 @@
             "lei-5215-reggio-calabria"
           ],
           "route": "lei-5215-reggio-calabria",
-          "display_label": "Reggio Calabria (Provincia)"
+          "display_label": "Reggio Calabria (Provincia)",
+          "public_label": "Reggio Calabria (Provincia)"
         },
         {
           "key": "IT:uts:035",
@@ -51514,7 +51986,8 @@
             "lei-2527-reggio-nell-emilia"
           ],
           "route": "lei-2527-reggio-nell-emilia",
-          "display_label": "Reggio nell'Emilia (Provincia)"
+          "display_label": "Reggio nell'Emilia (Provincia)",
+          "public_label": "Reggio nell'Emilia (Provincia)"
         },
         {
           "key": "IT:uts:099",
@@ -51527,7 +52000,8 @@
             "lei-2543-rimini"
           ],
           "route": "lei-2543-rimini",
-          "display_label": "Rimini (Provincia)"
+          "display_label": "Rimini (Provincia)",
+          "public_label": "Rimini (Provincia)"
         },
         {
           "key": "IT:uts:009",
@@ -51540,7 +52014,8 @@
             "lei-657-savona"
           ],
           "route": "lei-657-savona",
-          "display_label": "Savona (Provincia)"
+          "display_label": "Savona (Provincia)",
+          "public_label": "Savona (Provincia)"
         },
         {
           "key": "IT:uts:014",
@@ -51553,7 +52028,8 @@
             "lei-2983-sondrio"
           ],
           "route": "lei-2983-sondrio",
-          "display_label": "Sondrio (Provincia)"
+          "display_label": "Sondrio (Provincia)",
+          "public_label": "Sondrio (Provincia)"
         },
         {
           "key": "IT:uts:012",
@@ -51566,7 +52042,8 @@
             "lei-3219-varese"
           ],
           "route": "lei-3219-varese",
-          "display_label": "Varese (Provincia)"
+          "display_label": "Varese (Provincia)",
+          "public_label": "Varese (Provincia)"
         },
         {
           "key": "IT:uts:103",
@@ -51579,7 +52056,8 @@
             "lei-76-verbano-cusio-ossola"
           ],
           "route": "lei-76-verbano-cusio-ossola",
-          "display_label": "Verbano-Cusio-Ossola (Provincia)"
+          "display_label": "Verbano-Cusio-Ossola (Provincia)",
+          "public_label": "Verbano-Cusio-Ossola (Provincia)"
         },
         {
           "key": "IT:uts:002",
@@ -51592,7 +52070,8 @@
             "lei-3236-vercelli"
           ],
           "route": "lei-3236-vercelli",
-          "display_label": "Vercelli (Provincia)"
+          "display_label": "Vercelli (Provincia)",
+          "public_label": "Vercelli (Provincia)"
         },
         {
           "key": "IT:comune:022038",
@@ -51616,6 +52095,7 @@
           "routes": [],
           "route": null,
           "display_label": "Genova (Provincia)",
+          "public_label": "Genova (Provincia)",
           "public_url": "/geografia/istat-uts-210/"
         },
         {
@@ -51625,10 +52105,12 @@
           "label": "Milano",
           "official_subtype": 3,
           "parent_key": "IT:regione:03",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-2051-milano"
+          ],
+          "route": "lei-2051-milano",
           "display_label": "Milano (Provincia)",
-          "public_url": "/geografia/istat-uts-215/"
+          "public_label": "Milano (Provincia)"
         },
         {
           "key": "IT:uts:031",
@@ -51640,6 +52122,7 @@
           "routes": [],
           "route": null,
           "display_label": "Gorizia (Provincia)",
+          "public_label": "Gorizia (Provincia)",
           "public_url": "/geografia/istat-uts-031/"
         },
         {
@@ -51652,6 +52135,7 @@
           "routes": [],
           "route": null,
           "display_label": "Trieste (Provincia)",
+          "public_label": "Trieste (Provincia)",
           "public_url": "/geografia/istat-uts-032/"
         },
         {
@@ -51661,10 +52145,12 @@
           "label": "Firenze",
           "official_subtype": 3,
           "parent_key": "IT:regione:09",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-653-firenze"
+          ],
+          "route": "lei-653-firenze",
           "display_label": "Firenze (Provincia)",
-          "public_url": "/geografia/istat-uts-248/"
+          "public_label": "Firenze (Provincia)"
         },
         {
           "key": "IT:uts:084",
@@ -51676,6 +52162,7 @@
           "routes": [],
           "route": null,
           "display_label": "Agrigento (Provincia)",
+          "public_label": "Agrigento (Provincia)",
           "public_url": "/geografia/istat-uts-084/"
         },
         {
@@ -51688,6 +52175,7 @@
           "routes": [],
           "route": null,
           "display_label": "Enna (Provincia)",
+          "public_label": "Enna (Provincia)",
           "public_url": "/geografia/istat-uts-086/"
         },
         {
@@ -51700,6 +52188,7 @@
           "routes": [],
           "route": null,
           "display_label": "Monza e della Brianza (Provincia)",
+          "public_label": "Monza e della Brianza (Provincia)",
           "public_url": "/geografia/istat-uts-108/"
         },
         {
@@ -51712,6 +52201,7 @@
           "routes": [],
           "route": null,
           "display_label": "Gallura Nord-Est Sardegna (Provincia)",
+          "public_label": "Gallura Nord-Est Sardegna (Provincia)",
           "public_url": "/geografia/istat-uts-113/"
         },
         {
@@ -51724,6 +52214,7 @@
           "routes": [],
           "route": null,
           "display_label": "Ogliastra (Provincia)",
+          "public_label": "Ogliastra (Provincia)",
           "public_url": "/geografia/istat-uts-116/"
         },
         {
@@ -51733,16 +52224,318 @@
           "label": "Cagliari",
           "official_subtype": 3,
           "parent_key": "IT:regione:20",
-          "routes": [],
-          "route": null,
+          "routes": [
+            "lei-647-cagliari"
+          ],
+          "route": "lei-647-cagliari",
           "display_label": "Cagliari (Provincia)",
-          "public_url": "/geografia/istat-uts-318/"
+          "public_label": "Cagliari (Provincia)"
+        }
+      ],
+      "reconciliations": [
+        {
+          "place_id": "644",
+          "route": "lei-644-bari",
+          "key": "IT:uts:272",
+          "regional_parent": "IT:regione:16",
+          "original_binding": {
+            "route": "lei-644-bari",
+            "aliases": [
+              "italia-puglia-bari-provincia",
+              "lei-644-bari"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "650",
+          "route": "lei-650-bologna",
+          "key": "IT:uts:237",
+          "regional_parent": "IT:regione:08",
+          "original_binding": {
+            "route": "lei-650-bologna",
+            "aliases": [
+              "lei-650-bologna"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "647",
+          "route": "lei-647-cagliari",
+          "key": "IT:uts:318",
+          "regional_parent": "IT:regione:20",
+          "original_binding": {
+            "route": "lei-647-cagliari",
+            "aliases": [
+              "italia-sardegna-cagliari",
+              "lei-647-cagliari"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "5167",
+          "route": "lei-5167-caltanissetta",
+          "key": "IT:uts:085",
+          "regional_parent": "IT:regione:19",
+          "original_binding": {
+            "route": "lei-5167-caltanissetta",
+            "aliases": [
+              "lei-5167-caltanissetta"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "630",
+          "route": "lei-630-catania",
+          "key": "IT:uts:287",
+          "regional_parent": "IT:regione:19",
+          "original_binding": {
+            "route": "lei-630-catania",
+            "aliases": [
+              "lei-630-catania"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "653",
+          "route": "lei-653-firenze",
+          "key": "IT:uts:248",
+          "regional_parent": "IT:regione:09",
+          "original_binding": {
+            "route": "lei-653-firenze",
+            "aliases": [
+              "lei-653-firenze"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "5175",
+          "route": "lei-5175-messina",
+          "key": "IT:uts:283",
+          "regional_parent": "IT:regione:19",
+          "original_binding": {
+            "route": "lei-5175-messina",
+            "aliases": [
+              "italia-sicilia-messina-provincia",
+              "lei-5175-messina"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "2051",
+          "route": "lei-2051-milano",
+          "key": "IT:uts:215",
+          "regional_parent": "IT:regione:03",
+          "original_binding": {
+            "route": "lei-2051-milano",
+            "aliases": [
+              "lei-2051-milano"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "5176",
+          "route": "lei-5176-napoli",
+          "key": "IT:uts:263",
+          "regional_parent": "IT:regione:15",
+          "original_binding": {
+            "route": "lei-5176-napoli",
+            "aliases": [
+              "lei-5176-napoli"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "631",
+          "route": "lei-631-palermo",
+          "key": "IT:uts:282",
+          "regional_parent": "IT:regione:19",
+          "original_binding": {
+            "route": "lei-631-palermo",
+            "aliases": [
+              "italia-sicilia-palermo",
+              "lei-631-palermo"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "5177",
+          "route": "lei-5177-pordenone",
+          "key": "IT:uts:093",
+          "regional_parent": "IT:regione:06",
+          "original_binding": {
+            "route": "lei-5177-pordenone",
+            "aliases": [
+              "lei-5177-pordenone"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "648",
+          "route": "lei-648-ragusa",
+          "key": "IT:uts:088",
+          "regional_parent": "IT:regione:19",
+          "original_binding": {
+            "route": "lei-648-ragusa",
+            "aliases": [
+              "italia-sicilia-ragusa",
+              "lei-648-ragusa"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "651",
+          "route": "lei-651-roma",
+          "key": "IT:uts:258",
+          "regional_parent": "IT:regione:12",
+          "original_binding": {
+            "route": "lei-651-roma",
+            "aliases": [
+              "italia-lazio-provincia-di-roma",
+              "lei-651-roma"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "642",
+          "route": "lei-642-siracusa",
+          "key": "IT:uts:089",
+          "regional_parent": "IT:regione:19",
+          "original_binding": {
+            "route": "lei-642-siracusa",
+            "aliases": [
+              "lei-642-siracusa"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "632",
+          "route": "lei-632-trapani",
+          "key": "IT:uts:081",
+          "regional_parent": "IT:regione:19",
+          "original_binding": {
+            "route": "lei-632-trapani",
+            "aliases": [
+              "italia-sicilia-trapani",
+              "lei-632-trapani"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "5181",
+          "route": "lei-5181-udine",
+          "key": "IT:uts:030",
+          "regional_parent": "IT:regione:06",
+          "original_binding": {
+            "route": "lei-5181-udine",
+            "aliases": [
+              "italia-friuli-venezia-giulia-udine",
+              "lei-5181-udine"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
+        },
+        {
+          "place_id": "3234",
+          "route": "lei-3234-venezia",
+          "key": "IT:uts:227",
+          "regional_parent": "IT:regione:05",
+          "original_binding": {
+            "route": "lei-3234-venezia",
+            "aliases": [
+              "italia-veneto-venezia",
+              "lei-3234-venezia"
+            ],
+            "status": "ambiguo",
+            "key": null,
+            "evidence": "tipo ISTAT diverso o possibile ente storico"
+          },
+          "rule": "current_uts_same_name_and_attested_region"
         }
       ],
       "route_keys": {
         "lei-5426-carloforte": "IT:comune:119004",
         "italia-campania-avellino-santomenna": "IT:comune:065131",
         "italia-veneto-belluno-sappada": "IT:comune:030189",
+        "lei-644-bari": "IT:uts:272",
+        "lei-650-bologna": "IT:uts:237",
+        "lei-647-cagliari": "IT:uts:318",
+        "lei-5167-caltanissetta": "IT:uts:085",
+        "lei-630-catania": "IT:uts:287",
+        "lei-653-firenze": "IT:uts:248",
+        "lei-5175-messina": "IT:uts:283",
+        "lei-2051-milano": "IT:uts:215",
+        "lei-5176-napoli": "IT:uts:263",
+        "lei-631-palermo": "IT:uts:282",
+        "lei-5177-pordenone": "IT:uts:093",
+        "lei-648-ragusa": "IT:uts:088",
+        "lei-651-roma": "IT:uts:258",
+        "lei-642-siracusa": "IT:uts:089",
+        "lei-632-trapani": "IT:uts:081",
+        "lei-5181-udine": "IT:uts:030",
+        "lei-3234-venezia": "IT:uts:227",
         "lei-5670-italia-trentino-alto-adige-trento-canale-san-bovo": "IT:comune:022038",
         "lei-673-acate": "IT:comune:088001",
         "lei-675-acerra": "IT:comune:063001",
@@ -52815,6 +53608,32 @@
         "lei-5426-carloforte": "IT:comune:119004",
         "italia-campania-avellino-santomenna": "IT:comune:065131",
         "italia-veneto-belluno-sappada": "IT:comune:030189",
+        "italia-puglia-bari-provincia": "IT:uts:272",
+        "lei-644-bari": "IT:uts:272",
+        "lei-650-bologna": "IT:uts:237",
+        "italia-sardegna-cagliari": "IT:uts:318",
+        "lei-647-cagliari": "IT:uts:318",
+        "lei-5167-caltanissetta": "IT:uts:085",
+        "lei-630-catania": "IT:uts:287",
+        "lei-653-firenze": "IT:uts:248",
+        "italia-sicilia-messina-provincia": "IT:uts:283",
+        "lei-5175-messina": "IT:uts:283",
+        "lei-2051-milano": "IT:uts:215",
+        "lei-5176-napoli": "IT:uts:263",
+        "italia-sicilia-palermo": "IT:uts:282",
+        "lei-631-palermo": "IT:uts:282",
+        "lei-5177-pordenone": "IT:uts:093",
+        "italia-sicilia-ragusa": "IT:uts:088",
+        "lei-648-ragusa": "IT:uts:088",
+        "italia-lazio-provincia-di-roma": "IT:uts:258",
+        "lei-651-roma": "IT:uts:258",
+        "lei-642-siracusa": "IT:uts:089",
+        "italia-sicilia-trapani": "IT:uts:081",
+        "lei-632-trapani": "IT:uts:081",
+        "italia-friuli-venezia-giulia-udine": "IT:uts:030",
+        "lei-5181-udine": "IT:uts:030",
+        "italia-veneto-venezia": "IT:uts:227",
+        "lei-3234-venezia": "IT:uts:227",
         "italia-trentino-alto-adige-trento-canale-san-bovo": "IT:comune:022038",
         "lei-5670-italia-trentino-alto-adige-trento-canale-san-bovo": "IT:comune:022038",
         "lei-673-acate": "IT:comune:088001",
@@ -54353,135 +55172,11 @@
           "relation": "territoriale"
         }
       },
-      "replaced_edges": 1077,
+      "replaced_edges": 1078,
       "territorial_content_edges": [
         "5436:1044:territorial_parent"
       ],
       "locality_content": {
-        "IT:uts:282": {
-          "fotografie": [
-            {
-              "title": "Bagheria Aspra 1988",
-              "urls": [
-                "/fotografia/117-bagheria-aspra-1988/"
-              ]
-            },
-            {
-              "title": "Palermo",
-              "urls": [
-                "/fotografia/235-palermo/"
-              ]
-            },
-            {
-              "title": "Sicilia occidentale 2026",
-              "urls": [
-                "/fotografia/sicilia-occidentale-2026-oct-7-16/"
-              ]
-            }
-          ]
-        },
-        "IT:uts:093": {
-          "fotografie": [
-            {
-              "title": "Erto 2008",
-              "urls": [
-                "/fotografia/076-erto-2008/"
-              ]
-            }
-          ]
-        },
-        "IT:uts:227": {
-          "fotografie": [
-            {
-              "title": "Arsenale di Venezia",
-              "urls": [
-                "/fotografia/195-arsenale-di-venezia/"
-              ]
-            },
-            {
-              "title": "Caorle 1987",
-              "urls": [
-                "/fotografia/123-caorle-1987/"
-              ]
-            },
-            {
-              "title": "Caorle 2009",
-              "urls": [
-                "/fotografia/201-caorle-2009/"
-              ]
-            },
-            {
-              "title": "Festa della Salute 2008",
-              "urls": [
-                "/fotografia/075-festa-della-salute-2008/"
-              ]
-            },
-            {
-              "title": "Incendio Mulino Stucky",
-              "urls": [
-                "/fotografia/217-incendio-mulino-stucky/"
-              ]
-            },
-            {
-              "title": "Iuav ex-cotonificio",
-              "urls": [
-                "/fotografia/161-iuav-ex-cotonificio/"
-              ]
-            },
-            {
-              "title": "Mestre Neve",
-              "urls": [
-                "/fotografia/231-mestre-neve/"
-              ]
-            },
-            {
-              "title": "Mestre-USA 1984",
-              "urls": [
-                "/fotografia/132-mestre-1984/"
-              ]
-            },
-            {
-              "title": "Piccolo itinerario palladiano fra Malcontenta e Vicenza 2008",
-              "urls": [
-                "/fotografia/074-piccolo-itinerario-palladiano-fra-malcontenta-e-vicenza-2008/"
-              ]
-            },
-            {
-              "title": "Proteo",
-              "urls": [
-                "/fotografia/180-proteo/"
-              ]
-            },
-            {
-              "title": "Venezia - Architetture",
-              "urls": [
-                "/fotografia/150-venezia-architetture/"
-              ]
-            }
-          ]
-        },
-        "IT:uts:088": {
-          "fotografie": [
-            {
-              "title": "Marina di Modica 1989",
-              "urls": [
-                "/fotografia/112-marina-di-modica-1989/"
-              ]
-            },
-            {
-              "title": "Modica",
-              "urls": [
-                "/fotografia/159-modica/"
-              ]
-            },
-            {
-              "title": "Modica",
-              "urls": [
-                "/fotografia/233-modica/"
-              ]
-            }
-          ]
-        },
         "IT:comune:021046": {
           "fotografie": [
             {
@@ -54530,60 +55225,6 @@
               "title": "Viaggio a Alghero 2002",
               "urls": [
                 "/fotografia/143-viaggio-a-alghero-2002/"
-              ]
-            }
-          ]
-        },
-        "IT:uts:258": {
-          "fotografie": [
-            {
-              "title": "Centrale Montemartini 2026",
-              "urls": [
-                "/fotografia/162-centrale-montemartini-2026/"
-              ]
-            },
-            {
-              "title": "Ravenna, Roma e Siena 2022",
-              "urls": [
-                "/fotografia/006-ravenna-e-roma-2022/"
-              ]
-            },
-            {
-              "title": "Roma",
-              "urls": [
-                "/fotografia/247-roma/"
-              ]
-            },
-            {
-              "title": "Roma 2019",
-              "urls": [
-                "/fotografia/016-roma-2019/"
-              ]
-            }
-          ]
-        },
-        "IT:uts:263": {
-          "fotografie": [
-            {
-              "title": "Napoli",
-              "urls": [
-                "/fotografia/234-napoli/"
-              ]
-            }
-          ]
-        },
-        "IT:uts:030": {
-          "fotografie": [
-            {
-              "title": "Cadore - Estate 2019",
-              "urls": [
-                "/fotografia/017-cadore-estate-2019/"
-              ]
-            },
-            {
-              "title": "Cividale del Friuli",
-              "urls": [
-                "/fotografia/205-cividale-del-friuli/"
               ]
             }
           ]
@@ -55000,7 +55641,12 @@
     "label": "Jenne",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -58530,7 +59176,12 @@
     "label": "Labico",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -62639,7 +63290,12 @@
     "label": "Leni",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -63552,7 +64208,12 @@
     "label": "Letojanni",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -66974,7 +67635,12 @@
     "label": "Malfa",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -67166,7 +67832,12 @@
     "label": "Mandanici",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -67779,7 +68450,12 @@
     "label": "Mariglianella",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -67793,7 +68469,12 @@
     "label": "Marigliano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -68579,7 +69260,12 @@
     "label": "Mascali",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -68729,7 +69415,12 @@
     "label": "Massa di Somma",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -68756,7 +69447,12 @@
     "label": "Massa Lubrense",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -69325,7 +70021,12 @@
     "label": "Mazzano Romano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -69469,7 +70170,12 @@
     "label": "Melilli",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -69742,13 +70448,20 @@
     "label": "Messina",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3346-sicilia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:283",
+    "display_label": "Messina (Provincia)"
   },
   {
     "id": "lei-5688-mestre",
@@ -69785,7 +70498,12 @@
     "label": "Meta",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -70050,13 +70768,20 @@
     "label": "Milano",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-666-lombardia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:215",
+    "display_label": "Milano (Provincia)"
   },
   {
     "id": "lei-224-milano",
@@ -70801,7 +71526,12 @@
     "label": "Modica",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -75140,7 +75870,12 @@
     "display_label": "Nanchez"
   },
   {
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -75202,13 +75937,20 @@
     "label": "Napoli",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-1044-campania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:263",
+    "display_label": "Napoli (Provincia)"
   },
   {
     "id": "lei-65-napoli",
@@ -75651,7 +76393,12 @@
     "label": "Niscemi",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5167-caltanissetta",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -75703,7 +76450,12 @@
     "label": "Nizza di Sicilia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -75898,7 +76650,12 @@
     "label": "Nola",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -76151,7 +76908,12 @@
     "label": "Noto",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -77690,7 +78452,12 @@
     "label": "Ottaviano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -77964,7 +78731,12 @@
     "label": "Pachino",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -78405,7 +79177,12 @@
     "label": "Pagliara",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -78493,7 +79270,12 @@
     "canonical_index_id": null
   },
   {
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-631-palermo",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -78533,20 +79315,32 @@
     "label": "Palermo",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3346-sicilia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:282",
+    "display_label": "Palermo (Provincia)"
   },
   {
     "id": "lei-2279-palestrina",
     "label": "Palestrina",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -78617,7 +79411,12 @@
     "label": "Palma Campania",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -78757,7 +79556,12 @@
     "label": "Pantelleria",
     "kind": "island_municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": true,
     "administrative_visible": false,
     "territorial_visible": true,
@@ -79279,7 +80083,12 @@
     "label": "Partanna",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -80995,7 +81804,12 @@
     "label": "Piano di Sorrento",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -81144,7 +81958,12 @@
     "label": "Piedimonte Etneo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -82823,7 +83642,12 @@
     "label": "Poggiomarino",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -82837,7 +83661,12 @@
     "label": "Poggioreale",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -82851,7 +83680,12 @@
     "label": "Poggiorsini",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -82901,7 +83735,12 @@
     "label": "Polcenigo",
     "kind": "comune",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5177-pordenone",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": true,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -82953,7 +83792,12 @@
     "label": "Poli",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -83022,7 +83866,12 @@
     "label": "Pollena Trocchia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -83055,7 +83904,12 @@
     "label": "Pomigliano d’Arco",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -83143,7 +83997,12 @@
     "label": "Pompei",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -83568,7 +84427,12 @@
     "label": "Ponzano Romano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -83625,13 +84489,20 @@
     "label": "Pordenone",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3330-friuli-venezia-giulia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:093",
+    "display_label": "Pordenone (Provincia)"
   },
   {
     "id": "lei-566-pordenone",
@@ -83727,7 +84598,12 @@
     "label": "Portici",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -83970,7 +84846,12 @@
     "label": "Portopalo di Capo Passero",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -84413,7 +85294,12 @@
     "label": "Pozzallo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -85031,7 +85917,12 @@
     "label": "Priolo Gargallo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -87068,13 +87959,20 @@
     "label": "Ragusa",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3346-sicilia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:088",
+    "display_label": "Ragusa (Provincia)"
   },
   {
     "id": "lei-2516-rapolla",
@@ -88071,7 +88969,12 @@
     "label": "Resia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5181-udine",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -88679,7 +89582,12 @@
     "label": "Riposto",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -89166,7 +90074,12 @@
     "label": "Roccalumera",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -89729,7 +90642,12 @@
     "label": "Roma",
     "kind": "comune",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -89743,13 +90661,20 @@
     "label": "Roma",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-665-lazio",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:258",
+    "display_label": "Roma (Provincia)"
   },
   {
     "id": "lei-2585-romagna",
@@ -90269,7 +91194,12 @@
     "label": "Rosolini",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -90876,7 +91806,12 @@
     "label": "Ruvo di Puglia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -97652,7 +98587,12 @@
     "label": "Salaparuta",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -98392,7 +99332,12 @@
     "label": "San Daniele del Friuli",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5181-udine",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -98592,7 +99537,12 @@
     "label": "San Giorgio a Cremano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -98678,7 +99628,12 @@
     "label": "San Giuseppe Vesuviano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -98692,7 +99647,12 @@
     "label": "San Gregorio da Sassola",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -98706,7 +99666,12 @@
     "label": "San Gregorio di Catania",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99194,7 +100159,12 @@
     "label": "San Sebastiano al Vesuvio",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99265,7 +100235,12 @@
     "label": "San Vitaliano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99332,7 +100307,12 @@
     "label": "San Vito Lo Capo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99496,7 +100476,12 @@
     "label": "Sant'Agnello",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99510,7 +100495,12 @@
     "label": "Sant'Alessio Siculo",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99524,7 +100514,12 @@
     "label": "Sant'Anastasia",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99614,7 +100609,12 @@
     "label": "Sant'Oreste",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99646,7 +100646,12 @@
     "label": "Santa Croce Camerina",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99717,7 +100722,12 @@
     "label": "Santa Maria la Carità",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99743,7 +100753,12 @@
     "label": "Santa Ninfa",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99776,7 +100791,12 @@
     "label": "Santa Teresa di Riva",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99790,7 +100810,12 @@
     "label": "Santa Venerina",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99823,7 +100848,12 @@
     "label": "Santeramo in Colle",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -99939,7 +100969,12 @@
     "label": "Sant’Antonio Abate",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -100039,7 +101074,12 @@
     ]
   },
   {
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5181-udine",
+        "relation": "amministrativa"
+      }
+    ],
     "canonical_index_id": null,
     "index_visible": true,
     "administrative_visible": true,
@@ -100487,7 +101527,12 @@
     "label": "Sauris",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5181-udine",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -100670,7 +101715,12 @@
     "label": "Savoca",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -100923,7 +101973,12 @@
     "label": "Scaletta Zanclea",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -100994,7 +102049,12 @@
     "label": "Scicli",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -101027,7 +102087,12 @@
     "label": "Scisciano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -102519,7 +103584,12 @@
     "label": "Siracusa",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -102545,13 +103615,20 @@
     "label": "Siracusa",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3346-sicilia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:089",
+    "display_label": "Siracusa (Provincia)"
   },
   {
     "id": "lei-4194-siradan",
@@ -102622,7 +103699,12 @@
     "label": "Solarino",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -102801,7 +103883,12 @@
     "label": "Somma Vesuviana",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -103051,7 +104138,12 @@
     "label": "Sorrento",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -103065,7 +104157,12 @@
     "label": "Sortino",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-642-siracusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -103777,7 +104874,12 @@
     "label": "Striano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -103858,7 +104960,12 @@
     "label": "Subiaco",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -104915,7 +106022,12 @@
     "label": "Taormina",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5175-messina",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -105971,7 +107083,12 @@
     "label": "Terzigno",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -106650,7 +107767,12 @@
     "label": "Tivoli",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -107050,7 +108172,12 @@
     "label": "Toritto",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-644-bari",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -107081,7 +108208,12 @@
     "label": "Torre Annunziata",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -107114,7 +108246,12 @@
     "label": "Torre del Greco",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -107599,7 +108736,12 @@
     "label": "Trapani",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -107613,13 +108755,20 @@
     "label": "Trapani",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3346-sicilia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:081",
+    "display_label": "Trapani (Provincia)"
   },
   {
     "id": "lei-3130-trasacco",
@@ -107662,7 +108811,12 @@
     "label": "Trecase",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -109113,13 +110267,20 @@
     "label": "Udine",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3330-friuli-venezia-giulia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:030",
+    "display_label": "Udine (Provincia)"
   },
   {
     "id": "lei-3172-ugento",
@@ -110142,7 +111303,12 @@
     "label": "Valderice",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-632-trapani",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -110625,7 +111791,12 @@
     "label": "Vallepietra",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -110730,7 +111901,12 @@
     "label": "Vallinfreda",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -110744,7 +111920,12 @@
     "label": "Valmontone",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -110830,7 +112011,12 @@
     "label": "Valverde",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -111629,13 +112815,20 @@
     "label": "Venezia",
     "kind": "province",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-664-veneto",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
     "search_visible": true,
     "canonical_index_id": null,
-    "istat_it_managed": true
+    "istat_it_managed": true,
+    "administrative_key": "IT:uts:227",
+    "display_label": "Venezia (Provincia)"
   },
   {
     "id": "lei-458-venezia",
@@ -111666,7 +112859,12 @@
     "label": "Venezia",
     "kind": "comune",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-3234-venezia",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -112944,7 +114142,12 @@
     "label": "Vico Equense",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-5176-napoli",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -114829,7 +116032,12 @@
     "label": "Vittoria",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-648-ragusa",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -114862,7 +116070,12 @@
     "label": "Vivaro Romano",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-651-roma",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
@@ -115485,7 +116698,12 @@
     "label": "Zafferana Etnea",
     "kind": "municipality",
     "aliases": [],
-    "broader": [],
+    "broader": [
+      {
+        "id": "lei-630-catania",
+        "relation": "amministrativa"
+      }
+    ],
     "index_visible": false,
     "administrative_visible": true,
     "territorial_visible": false,
