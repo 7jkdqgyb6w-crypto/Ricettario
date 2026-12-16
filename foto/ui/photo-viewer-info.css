@@ -15,7 +15,7 @@ button.photo-information-button[hidden]{display:none!important}
 .photo-viewer-stage{position:absolute;inset:calc(var(--photo-top) + env(safe-area-inset-top)) calc(var(--photo-side) + env(safe-area-inset-right)) calc(var(--photo-bottom) + env(safe-area-inset-bottom)) calc(var(--photo-side) + env(safe-area-inset-left));display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none}
 .photo-viewer-framed .photo-viewer-stage img{max-width:100%;max-height:100%;width:auto;height:auto;flex:none;margin:auto;grid-column:auto;grid-row:auto}
 button.photo-information-button{border:0;border-radius:0;background:transparent;box-shadow:none;font-size:0}
-button.photo-information-button svg{display:block;width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6}
+button.photo-information-button svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6}
 .photo-viewer-framed .site-image-viewer-controls,.photo-viewer-framed .photo-lightbox-bar{top:calc(10px + env(safe-area-inset-top));gap:4px}
 .photo-viewer-framed .photo-information-controls{top:calc(10px + env(safe-area-inset-top))}
 @media(max-width:480px){.photo-viewer-framed{--photo-side:56px;--photo-bottom:12px}}
@@ -24,7 +24,7 @@ button.photo-information-button svg{display:block;width:28px;height:28px;fill:no
 
 /* Compact mobile controls and an opt-in, browser-independent immersive view. */
 button.photo-immersive-button{display:grid;place-items:center;flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;border-radius:0;background:transparent!important;box-shadow:none;color:#24546b;cursor:pointer}
-button.photo-immersive-button svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6}
+button.photo-immersive-button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6}
 button.photo-immersive-button:focus-visible{outline:3px solid #24546b;outline-offset:2px}
 .photo-viewer-framed.photo-viewer-immersive .photo-viewer-stage{inset:0}
 .photo-viewer-immersive button,.photo-viewer-immersive .photo-information-panel,.photo-viewer-immersive .site-image-viewer-caption{visibility:hidden!important;pointer-events:none!important}
@@ -38,3 +38,6 @@ button.photo-immersive-button:focus-visible{outline:3px solid #24546b;outline-of
  .photo-viewer-framed [data-image-next],.photo-viewer-framed .photo-lightbox-next{right:env(safe-area-inset-right)!important}
  .photo-viewer-framed .photo-information-close{font-size:20px}
 }
+
+/* All seven viewer controls share the same visible and interactive sizes. */
+.photo-viewer-framed button:not(.photo-information-close){min-width:44px!important;min-height:44px!important;width:44px!important;height:44px!important}
