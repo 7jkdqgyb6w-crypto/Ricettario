@@ -13,7 +13,7 @@
     "name": "Pierre Piccotti"
   },
   "cookTime": "PT20M",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-16",
   "description": "Tagliate. Le carni.",
   "image": [
     "https://ricette.pierre.piccotti.it/foto/tagliate/01.jpg",
@@ -608,6 +608,12 @@ main figure a[data-image-link] img{cursor:pointer;}
 </main>
 </div>
 <script id="recipe-lightbox-script">(function(){
+ if(!window.RicettarioPhotoInformation && !document.querySelector('script[data-photo-information]')){
+  var helper=document.createElement('script');helper.src='/foto/ui/photo-viewer-info.js?v=2';
+  helper.dataset.photoInformation='';document.head.appendChild(helper);
+ }
+})();
+(function(){
   function ensureLightbox(){
     let overlay = document.getElementById('recipeLightbox');
     if(overlay) return overlay;
@@ -629,6 +635,7 @@ document.addEventListener('DOMContentLoaded', function(){
     const overlay = ensureLightbox();
     const outImg = overlay.querySelector('img');
     const caption = overlay.querySelector('.recipe-lightbox-caption');
+    let photoInfo = null;
     document.querySelectorAll('main img').forEach(function(img){
       if(img.closest('.site-footer') || img.closest('.site-footer-center') || img.closest('.site-footer-right') || img.closest('.site-footer-left')) return;
       if(img.closest('a[href]')) return;
@@ -639,7 +646,12 @@ document.addEventListener('DOMContentLoaded', function(){
         outImg.alt = img.alt || '';
         const fig = img.closest('figure');
         const cap = fig ? fig.querySelector('figcaption') : null;
-        caption.textContent = (cap && cap.textContent.trim()) || img.alt || '';
+        caption.textContent = '';
+        caption.hidden = true;
+        if(window.RicettarioPhotoInformation){
+          if(!photoInfo){var controls=document.createElement('div');controls.className='photo-information-controls';overlay.appendChild(controls);photoInfo=window.RicettarioPhotoInformation.create(overlay,controls);}
+          photoInfo.button.hidden=false;photoInfo.reset();photoInfo.update(window.RicettarioPhotoInformation.read(img,cap ? cap.textContent.trim() : ''));
+        }
         overlay.classList.remove('is-hidden');
       });
     });
@@ -647,6 +659,7 @@ document.addEventListener('DOMContentLoaded', function(){
       link.addEventListener('click', function(ev){
         ev.preventDefault();
         ev.stopPropagation();
+        if(photoInfo){photoInfo.reset();photoInfo.button.hidden=true;}
         var img = link.querySelector('img');
         if(!img) return;
         outImg.src = img.currentSrc || img.src;
@@ -658,13 +671,17 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 })();</script>
 <script id="recipe-tools-script">(function(){
-  function isInternalListReferrer(ref){
+  function recipeBackHref(){
+    var fallback = '../../indici/ricette.html';
     try{
-      if(!ref) return false;
-      var u = new URL(ref);
-      return u.origin === window.location.origin && (/\/indici\/(ricette|ingredienti|fonti|geografia)\.html$/i.test(u.pathname) || /\/geografia(?:\/[^/?#]+)*\/?$/i.test(u.pathname));
+      if(!document.referrer) return fallback;
+      var previous = new URL(document.referrer, window.location.href);
+      var current = new URL(window.location.href);
+      if(previous.origin !== current.origin) return fallback;
+      if(previous.pathname === current.pathname && previous.search === current.search) return fallback;
+      return previous.href;
     }catch(e){
-      return false;
+      return fallback;
     }
   }
 
@@ -750,6 +767,10 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   function openExternalOverlay(link){
+    if(window.RicettarioDocumentarySource){
+      window.RicettarioDocumentarySource.open(link);
+      return;
+    }
     var overlay = ensureLicenseOverlay();
     var frame = overlay.querySelector('.recipe-license-frame');
     var title = overlay.querySelector('.recipe-license-title');
@@ -806,19 +827,10 @@ document.addEventListener('DOMContentLoaded', function(){
     bindCmsEditShortcut();
     var printBtn = document.querySelector('.recipe-tool-print, .js-editorial-print-link, .js-print-link');
     var linkBtn = document.querySelector('.recipe-tool-link');
-    var backBtn = document.querySelector('.recipe-nav-back');
+    var backBtn = document.querySelector('.recipe-back-link');
     var ccLink = document.querySelector('.cc-link');
 
-    if(backBtn){
-      backBtn.addEventListener('click', function(ev){
-        ev.preventDefault();
-        if(isInternalListReferrer(document.referrer)){
-          history.back();
-          return;
-        }
-        window.location.href = '../../indici/ricette.html';
-      });
-    }
+    if(backBtn) backBtn.setAttribute('href', recipeBackHref());
 
     if(printBtn){
       printBtn.addEventListener('click', function(ev){
@@ -1247,6 +1259,6 @@ document.addEventListener('DOMContentLoaded', function(){
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',initRecipeSearch); else initRecipeSearch();
 })();
 </script>
-<script src="../../foto/ui/site-navigation.js?v=0823bfee9262"></script>
+<script src="../../foto/ui/site-navigation.js?v=410cdb3d1078"></script>
 </body>
 </html>

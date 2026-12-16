@@ -164,6 +164,9 @@
   zoomOut.title = 'Riduci fotografia';
   bar.insertBefore(zoomIn, closeButton);
   bar.insertBefore(zoomOut, closeButton);
+  const information = window.RicettarioPhotoInformation;
+  const info = information.create(dialog, bar);
+  let swipe = null;
   let current = 0;
   let scale = 1;
   let panX = 0;
@@ -176,22 +179,24 @@
   let pinchScale = 1;
   const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
   function renderZoom() {
-    const maxX = Math.max(0, (image.offsetWidth * scale - dialog.clientWidth) / 2);
-    const maxY = Math.max(0, (image.offsetHeight * scale - dialog.clientHeight) / 2);
+    const maxX = Math.max(0, (image.offsetWidth * scale - image.parentElement.clientWidth) / 2);
+    const maxY = Math.max(0, (image.offsetHeight * scale - image.parentElement.clientHeight) / 2);
     panX = clamp(panX, -maxX, maxX);
     panY = clamp(panY, -maxY, maxY);
     image.style.transform = `translate(${panX}px, ${panY}px) scale(${scale})`;
     image.classList.toggle('is-zoomed', scale > 1);
     zoomOut.disabled = scale <= 1;
     zoomIn.disabled = scale >= 6;
+    if (document.activeElement === zoomOut && zoomOut.disabled) zoomIn.focus();
+    if (document.activeElement === zoomIn && zoomIn.disabled) zoomOut.focus();
   }
-  function setZoom(next, x = dialog.clientWidth / 2, y = dialog.clientHeight / 2) {
+  function setZoom(next, x = image.parentElement.getBoundingClientRect().left + image.parentElement.clientWidth / 2, y = image.parentElement.getBoundingClientRect().top + image.parentElement.clientHeight / 2) {
     const old = scale;
     scale = clamp(next, 1, 6);
     if (scale === 1) panX = panY = 0;
     else {
-      panX = (panX + dialog.clientWidth / 2 - x) * scale / old - (dialog.clientWidth / 2 - x);
-      panY = (panY + dialog.clientHeight / 2 - y) * scale / old - (dialog.clientHeight / 2 - y);
+      panX = (panX + (image.parentElement.getBoundingClientRect().left + image.parentElement.clientWidth / 2) - x) * scale / old - ((image.parentElement.getBoundingClientRect().left + image.parentElement.clientWidth / 2) - x);
+      panY = (panY + (image.parentElement.getBoundingClientRect().top + image.parentElement.clientHeight / 2) - y) * scale / old - ((image.parentElement.getBoundingClientRect().top + image.parentElement.clientHeight / 2) - y);
     }
     renderZoom();
   }
@@ -204,13 +209,15 @@
     const link = links[current];
     image.src = link.dataset.large;
     image.alt = link.dataset.caption;
-    caption.textContent = `${current + 1} / ${links.length}${link.dataset.caption ? ' · ' + link.dataset.caption : ''}`;
+    caption.textContent = ''; caption.hidden = true;
+    info.update(information.read(link, ''));
     scale = 1;
     panX = panY = 0;
     renderZoom();
   }
   links.forEach((link, index) => link.addEventListener('click', event => {
     event.preventDefault();
+    info.reset();
     show(index);
     dialog.showModal();
     document.body.classList.add('photo-lightbox-open');
@@ -250,6 +257,7 @@
     if (scale === 1) setZoom(2, event.clientX, event.clientY);
   });
   image.addEventListener('touchstart', event => {
+    swipe = information.swipeStart(event, scale);
     if (event.touches.length === 2) {
       pinchDistance = touchDistance(event.touches);
       pinchScale = scale;
@@ -259,6 +267,8 @@
     }
   }, {passive: false});
   image.addEventListener('touchmove', event => {
+    swipe = information.swipeMove(swipe, event, scale);
+    if (swipe && swipe.moved) moved = true;
     event.preventDefault();
     if (event.touches.length === 2 && pinchDistance) {
       const centerX = (event.touches[0].clientX + event.touches[1].clientX) / 2;
@@ -275,12 +285,16 @@
     }
   }, {passive: false});
   image.addEventListener('touchend', event => {
+    const step = information.swipeEnd(swipe, event, scale);
+    if (step) { show(current + step); moved = true; }
+    if (!event.touches.length) swipe = null;
     if (event.touches.length < 2) pinchDistance = 0;
     if (event.touches.length === 1) {
       lastX = event.touches[0].clientX;
       lastY = event.touches[0].clientY;
     }
   });
+  image.addEventListener('touchcancel', () => {swipe = null; pinchDistance = 0; moved = true;});
   image.addEventListener('dragstart', event => event.preventDefault());
   dialog.addEventListener('keydown', event => {
     if (event.key === '+' || event.key === '=') { event.preventDefault(); setZoom(scale * 1.5); }
@@ -289,7 +303,7 @@
     if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
   });
   dialog.addEventListener('close', () => {
-    image.removeAttribute('src');
+    image.removeAttribute('src'); info.reset(); swipe = null;
     document.body.classList.remove('photo-lightbox-open');
     links[current].focus();
   });

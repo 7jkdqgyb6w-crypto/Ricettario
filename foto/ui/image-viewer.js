@@ -4,7 +4,7 @@
 
   var style = document.createElement('link');
   style.rel = 'stylesheet';
-  style.href = '/foto/ui/image-viewer.css?v=5';
+  style.href = '/foto/ui/image-viewer.css?v=photo-info-2';
   document.head.appendChild(style);
 
   var dialog = document.createElement('dialog');
@@ -21,6 +21,9 @@
   document.body.appendChild(dialog);
   var image = dialog.querySelector('img');
   var caption = dialog.querySelector('.site-image-viewer-caption');
+  var information = window.RicettarioPhotoInformation;
+  var info = information.create(dialog, dialog.querySelector('.site-image-viewer-controls'));
+  var swipe = null;
   var zoomIn = dialog.querySelector('[data-image-zoom="in"]');
   var zoomOut = dialog.querySelector('[data-image-zoom="out"]');
   var previousButton = dialog.querySelector('[data-image-previous]');
@@ -44,24 +47,26 @@
   var clamp = function (value, min, max) { return Math.min(max, Math.max(min, value)); };
 
   function render() {
-    var maxX = Math.max(0, (image.offsetWidth * scale - dialog.clientWidth) / 2);
-    var maxY = Math.max(0, (image.offsetHeight * scale - dialog.clientHeight) / 2);
+    var maxX = Math.max(0, (image.offsetWidth * scale - image.parentElement.clientWidth) / 2);
+    var maxY = Math.max(0, (image.offsetHeight * scale - image.parentElement.clientHeight) / 2);
     panX = clamp(panX, -maxX, maxX);
     panY = clamp(panY, -maxY, maxY);
     image.style.transform = 'translate(' + panX + 'px, ' + panY + 'px) scale(' + scale + ')';
     zoomIn.disabled = scale >= 6;
     zoomOut.disabled = scale <= 1;
+    if (document.activeElement === zoomOut && zoomOut.disabled) zoomIn.focus();
+    if (document.activeElement === zoomIn && zoomIn.disabled) zoomOut.focus();
   }
 
   function setZoom(next, x, y) {
-    x = x == null ? dialog.clientWidth / 2 : x;
-    y = y == null ? dialog.clientHeight / 2 : y;
+    x = x == null ? image.parentElement.getBoundingClientRect().left + image.parentElement.clientWidth / 2 : x;
+    y = y == null ? image.parentElement.getBoundingClientRect().top + image.parentElement.clientHeight / 2 : y;
     var previous = scale;
     scale = clamp(next, 1, 6);
     if (scale === 1) panX = panY = 0;
     else {
-      panX = (panX + dialog.clientWidth / 2 - x) * scale / previous - (dialog.clientWidth / 2 - x);
-      panY = (panY + dialog.clientHeight / 2 - y) * scale / previous - (dialog.clientHeight / 2 - y);
+      panX = (panX + (image.parentElement.getBoundingClientRect().left + image.parentElement.clientWidth / 2) - x) * scale / previous - ((image.parentElement.getBoundingClientRect().left + image.parentElement.clientWidth / 2) - x);
+      panY = (panY + (image.parentElement.getBoundingClientRect().top + image.parentElement.clientHeight / 2) - y) * scale / previous - ((image.parentElement.getBoundingClientRect().top + image.parentElement.clientHeight / 2) - y);
     }
     render();
   }
@@ -78,8 +83,9 @@
   function showSource(source) {
     image.src = source.src;
     image.alt = source.alt || '';
-    caption.textContent = source.caption || '';
-    caption.hidden = !caption.textContent;
+    caption.textContent = '';
+    caption.hidden = true;
+    info.update(source.info || information.read(image, source.caption || ''));
     scale = 1;
     panX = panY = 0;
     moved = false;
@@ -94,6 +100,7 @@
       ? Array.prototype.slice.call(gallery.querySelectorAll('a[data-photo-open]')) : [];
     albumIndex = albumLinks.indexOf(opener);
     previousButton.hidden = nextButton.hidden = albumLinks.length < 2;
+    info.reset();
     showSource(source);
     dialog.showModal();
     document.body.classList.add('site-image-viewer-open');
@@ -112,7 +119,7 @@
     if (albumLink && albumLink.closest('[data-photo-gallery]')) {
       return {
         source: {src: albumLink.dataset.large, alt: albumLink.dataset.caption || '',
-          caption: albumLink.dataset.caption ? albumLink.dataset.caption + ' · Foto di Pierre' : 'Foto di Pierre'},
+          info: information.read(albumLink, '')},
         opener: albumLink
       };
     }
@@ -125,7 +132,7 @@
     var note = figure && figure.querySelector('figcaption');
     return {
       source: {src: photo.currentSrc || photo.src, alt: photo.alt || '',
-        caption: note ? note.textContent.trim() : ''},
+        info: information.read(photo, note ? note.textContent.trim() : '')},
       opener: photo
     };
   }
@@ -187,6 +194,7 @@
     close();
   });
   image.addEventListener('touchstart', function (event) {
+    swipe = information.swipeStart(event, scale);
     if (event.touches.length === 2) {
       pinchDistance = distance(event.touches);
       pinchScale = scale;
@@ -203,6 +211,8 @@
     }
   }, {passive: false});
   image.addEventListener('touchmove', function (event) {
+    swipe = information.swipeMove(swipe, event, scale);
+    if (swipe && swipe.moved) moved = true;
     event.preventDefault();
     if (event.touches.length === 2 && pinchDistance) {
       var centerX = (event.touches[0].clientX + event.touches[1].clientX) / 2;
@@ -229,6 +239,9 @@
     }
   }, {passive: false});
   image.addEventListener('touchend', function (event) {
+    var step = information.swipeEnd(swipe, event, scale);
+    if (step) { navigateAlbum(step); moved = true; }
+    if (!event.touches.length) swipe = null;
     if (event.touches.length < 2 && twoFingerGesture) {
       var deltaX = twoFingerGesture.lastX - twoFingerGesture.startX;
       var deltaY = twoFingerGesture.lastY - twoFingerGesture.startY;
@@ -245,6 +258,7 @@
       lastY = event.touches[0].clientY;
     }
   });
+  image.addEventListener('touchcancel', function () { swipe = null; twoFingerGesture = null; pinchDistance = 0; moved = true; });
   image.addEventListener('dragstart', function (event) { event.preventDefault(); });
   dialog.addEventListener('keydown', function (event) {
     if (event.key === '+' || event.key === '=') { event.preventDefault(); setZoom(scale * 1.5); }
@@ -254,6 +268,7 @@
   });
   dialog.addEventListener('close', function () {
     image.removeAttribute('src');
+    info.reset(); swipe = null;
     albumLinks = [];
     albumIndex = -1;
     previousButton.hidden = nextButton.hidden = true;

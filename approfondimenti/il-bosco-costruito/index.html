@@ -126,7 +126,7 @@
   });
 })();
 </script>
-<script id="article-lightbox-script">
+<script src="../../foto/ui/photo-viewer-info.js?v=2" data-photo-information></script><script id="article-lightbox-script">
 (function(){
   var images=Array.from(document.querySelectorAll('.article-body figure > img, .article-hero > img'));
   if(!images.length) return;
@@ -144,6 +144,7 @@
   var zoomed=lightbox.querySelector('.site-lightbox-image');
   var caption=lightbox.querySelector('.site-lightbox-caption');
   var closeButton=lightbox.querySelector('.site-lightbox-close');
+  var photoInfo=null;
   function close(){
     if(!lightbox.classList.contains('is-open')) return;
     lightbox.classList.remove('is-open');
@@ -157,8 +158,11 @@
     lastFocus=source;
     zoomed.src=source.currentSrc || source.src;
     zoomed.alt=source.alt || '';
-    caption.textContent=captionText;
-    caption.hidden=!captionText;
+    caption.textContent='';caption.hidden=true;
+    if(window.RicettarioPhotoInformation){
+      if(!photoInfo){var controls=document.createElement('div');controls.className='photo-information-controls';lightbox.appendChild(controls);photoInfo=window.RicettarioPhotoInformation.create(lightbox,controls);}
+      photoInfo.reset();photoInfo.update(window.RicettarioPhotoInformation.read(source,captionText));
+    }
     lightbox.classList.add('is-open');
     closeButton.focus();
   }
@@ -182,6 +186,6 @@
   });
 })();
 </script>
-<script src="../../foto/ui/site-navigation.js?v=0823bfee9262"></script>
+<script src="../../foto/ui/site-navigation.js?v=410cdb3d1078"></script>
 </body>
 </html>

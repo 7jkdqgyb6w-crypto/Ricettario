@@ -968,9 +968,19 @@
 
 /* The single photographic viewer is shared by Albums, Recipes and editorial text. */
 (function () {
-  if (document.querySelector('script[data-site-image-viewer]')) return;
-  var script = document.createElement('script');
-  script.src = '/foto/ui/image-viewer.js?v=4';
-  script.dataset.siteImageViewer = '';
-  document.head.appendChild(script);
+  function viewer() {
+    if (document.querySelector('script[data-site-image-viewer]')) return;
+    var script = document.createElement('script');
+    script.src = '/foto/ui/image-viewer.js?v=photo-info-2';
+    script.dataset.siteImageViewer = '';
+    document.head.appendChild(script);
+  }
+  if (window.RicettarioPhotoInformation) { viewer(); return; }
+  var helper = document.querySelector('script[data-photo-information]');
+  if (!helper) {
+    helper = document.createElement('script');
+    helper.src = '/foto/ui/photo-viewer-info.js?v=2'; helper.dataset.photoInformation = '';
+    document.head.appendChild(helper);
+  }
+  helper.addEventListener('load', viewer, {once:true});
 }());
