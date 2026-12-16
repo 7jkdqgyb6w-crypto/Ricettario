@@ -165,7 +165,7 @@
   bar.insertBefore(zoomIn, closeButton);
   bar.insertBefore(zoomOut, closeButton);
   const information = window.RicettarioPhotoInformation;
-  const info = information.create(dialog, bar);
+  const info = information.create(dialog, bar, renderZoom);
   let swipe = null;
   let current = 0;
   let scale = 1;
@@ -254,9 +254,11 @@
   });
   image.addEventListener('click', event => {
     if (moved) { moved = false; return; }
+    if (info.reveal()) { event.stopPropagation(); return; }
     if (scale === 1) setZoom(2, event.clientX, event.clientY);
   });
   image.addEventListener('touchstart', event => {
+    if (event.touches.length === 1) moved = false;
     swipe = information.swipeStart(event, scale);
     if (event.touches.length === 2) {
       pinchDistance = touchDistance(event.touches);

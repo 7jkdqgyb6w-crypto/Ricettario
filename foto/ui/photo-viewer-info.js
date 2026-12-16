@@ -2,7 +2,7 @@
   'use strict';
   if (window.RicettarioPhotoInformation) return;
   var style = document.createElement('link');
-  style.rel = 'stylesheet'; style.href = '/foto/ui/photo-viewer-info.css?v=2';
+  style.rel = 'stylesheet'; style.href = '/foto/ui/photo-viewer-info.css?v=3';
   document.head.appendChild(style);
   var serial = 0;
   var fields = [
@@ -36,7 +36,7 @@
     if (!info.description && !creditOnly && authentic(caption)) info.description = authentic(caption);
     return info;
   }
-  function create(host, controls) {
+  function create(host, controls, onLayout) {
     // Reserve a clipped image area: zoomed pixels cannot cover the controls.
     var photograph = host.querySelector('img');
     if (photograph && !photograph.parentElement.classList.contains('photo-viewer-stage')) {
@@ -56,6 +56,36 @@
     var heading = document.createElement('h2'); heading.textContent = 'Informazioni';
     var list = document.createElement('dl'); panel.append(close, heading, list);
     controls.appendChild(button); host.appendChild(panel);
+    var immersive = document.createElement('button'); immersive.type = 'button';
+    immersive.className = 'photo-immersive-button';
+    immersive.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12V4h8M20 4h8v8M28 20v8h-8M12 28H4v-8"/></svg>';
+    immersive.setAttribute('aria-label', 'Nascondi comandi');
+    immersive.setAttribute('aria-pressed', 'false');
+    immersive.title = 'Nascondi comandi; tocca la foto per mostrarli';
+    controls.insertBefore(immersive, button);
+    if (!host.hasAttribute('tabindex')) host.setAttribute('tabindex', '-1');
+    function setImmersive(active, focus) {
+      host.classList.toggle('photo-viewer-immersive', active);
+      immersive.setAttribute('aria-pressed', String(active));
+      if (active) visible(false, false);
+      if (focus) (active ? host : immersive).focus({preventScroll:true});
+      if (onLayout) onLayout();
+    }
+    function reveal() {
+      if (!host.classList.contains('photo-viewer-immersive')) return false;
+      setImmersive(false, true); return true;
+    }
+    immersive.addEventListener('click', function(event) {event.stopPropagation();setImmersive(true, true);});
+    host.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape' && host.classList.contains('photo-viewer-immersive')) {
+        event.preventDefault(); event.stopImmediatePropagation(); reveal();
+      }
+    }, true);
+    // Legacy single-image fallbacks have no pan/swipe handler to arbitrate taps.
+    if (!onLayout) host.addEventListener('click', function(event) {
+      if (event.target === photograph && reveal()) {event.preventDefault();event.stopImmediatePropagation();}
+    }, true);
+
     function visible(open, focus) {
       panel.hidden = !open; button.setAttribute('aria-expanded', String(open));
       if (focus) (open ? close : button).focus();
@@ -72,7 +102,8 @@
           var content = document.createElement('dd'); content.textContent = value; list.append(label, content);
         });
       },
-      reset: function () { visible(false, false); list.replaceChildren(); },
+      reset: function () { setImmersive(false, false); visible(false, false); list.replaceChildren(); },
+      reveal: reveal,
       button: button, panel: panel
     };
   }

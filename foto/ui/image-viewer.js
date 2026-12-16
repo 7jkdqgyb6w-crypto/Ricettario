@@ -4,7 +4,7 @@
 
   var style = document.createElement('link');
   style.rel = 'stylesheet';
-  style.href = '/foto/ui/image-viewer.css?v=photo-info-2';
+  style.href = '/foto/ui/image-viewer.css?v=photo-info-3';
   document.head.appendChild(style);
 
   var dialog = document.createElement('dialog');
@@ -22,7 +22,7 @@
   var image = dialog.querySelector('img');
   var caption = dialog.querySelector('.site-image-viewer-caption');
   var information = window.RicettarioPhotoInformation;
-  var info = information.create(dialog, dialog.querySelector('.site-image-viewer-controls'));
+  var info = information.create(dialog, dialog.querySelector('.site-image-viewer-controls'), render);
   var swipe = null;
   var zoomIn = dialog.querySelector('[data-image-zoom="in"]');
   var zoomOut = dialog.querySelector('[data-image-zoom="out"]');
@@ -190,10 +190,12 @@
   });
   image.addEventListener('click', function (event) {
     if (moved) { moved = false; return; }
+    if (info.reveal()) { event.stopPropagation(); return; }
     event.stopPropagation();
     close();
   });
   image.addEventListener('touchstart', function (event) {
+    if (event.touches.length === 1) moved = false;
     swipe = information.swipeStart(event, scale);
     if (event.touches.length === 2) {
       pinchDistance = distance(event.touches);

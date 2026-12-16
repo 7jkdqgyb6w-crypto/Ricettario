@@ -287,7 +287,7 @@ document.addEventListener('DOMContentLoaded', function () {
   suppressUrlUpdate = true; restoreFromUrl(); apply(); suppressUrlUpdate = false;
 });
 </script>
-<footer class="site-footer"><div class="site-footer-left"></div>
+<script src="/foto/ui/photo-viewer-info.js?v=3" data-photo-information></script><footer class="site-footer"><div class="site-footer-left"></div>
   <nav class="site-footer-center" aria-label="Strumenti pagina">
     <a class="site-footer-text" href="../informativa.html" aria-label="Informativa" title="Informativa"><img src="../foto/ui/info-light.svg" alt=""></a>
     <a class="site-footer-icon" href="../scrivimi.html" aria-label="Scrivimi" title="Scrivimi">
@@ -389,7 +389,6 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 })();
 </script>
-<script src="/foto/ui/photo-viewer-info.js?v=2" data-photo-information></script>
 <script id="site-footer-script">
 (function(){
   function ensureLightbox(){
@@ -475,6 +474,6 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 })();
 </script>
-<script src="../foto/ui/site-navigation.js?v=410cdb3d1078"></script>
+<script src="../foto/ui/site-navigation.js?v=40fde01c1606"></script>
 </body>
 </html>

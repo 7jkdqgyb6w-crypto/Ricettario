@@ -971,7 +971,7 @@
   function viewer() {
     if (document.querySelector('script[data-site-image-viewer]')) return;
     var script = document.createElement('script');
-    script.src = '/foto/ui/image-viewer.js?v=photo-info-2';
+    script.src = '/foto/ui/image-viewer.js?v=photo-info-3';
     script.dataset.siteImageViewer = '';
     document.head.appendChild(script);
   }
@@ -979,7 +979,7 @@
   var helper = document.querySelector('script[data-photo-information]');
   if (!helper) {
     helper = document.createElement('script');
-    helper.src = '/foto/ui/photo-viewer-info.js?v=2'; helper.dataset.photoInformation = '';
+    helper.src = '/foto/ui/photo-viewer-info.js?v=3'; helper.dataset.photoInformation = '';
     document.head.appendChild(helper);
   }
   helper.addEventListener('load', viewer, {once:true});
