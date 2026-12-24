@@ -1,0 +1,388 @@
+{
+  "featured_article": {
+    "id": "il-gusto",
+    "title": "Il gusto",
+    "href": "/approfondimenti/il-gusto/",
+    "excerpt": "Posso dire che è buona un'azione, una persona, una legge, un oggetto che svolge bene la propria funzione e, naturalmente, un cibo. Nella stessa parola convivono quindi giudizi morali, sociali, funzionali e sensibili. Quando dico che un piatto è buono sembra che stia formulando il più elementare dei giudizi. In realtà sto utilizzando una parola che appartiene contemporaneamente alla filosofia, all'etica e alla fisiologia dei sensi. La relazione fra Buono e Bello viene da molto lontano. Nel pensiero greco agathón , il bene, e kalón , termine che traduciamo frequentemente con bello, non coincidono. Ma nemmeno corrispondono esattamente alle categorie con le quali oggi separiamo il bene morale dalla bellezza estetica. Kalón può indicare ciò che è bello da vedere, ma anche ciò che è nobile, ammirevole, degno. La stessa espressione kalòs kagathós unisce kalón e agathón in un ideale nel quale qualità estetiche, morali e sociali non sono ancora nettamente separate secondo le categorie moderne . In Aristotele il bello e il bene rimangono distinti. Nella Metafisica lo afferma espressamente e indica nell'ordine, nella simmetria e nella determinatezza alcune delle principali forme del bello. Mi interessa tuttavia utilizzare quella vicinanza antica fra kalón e agathón come punto di partenza per una domanda che attraversa questo ricettario: posso pensare al Bello come a una manifestazione sensibile del Buono? Non attribuisco questa formula ad Aristotele. La utilizzo come chiave di lettura: il buono che diventa percepibile attraverso i sensi — visibile, udibile, odorabile, tangibile e, nel caso della cucina, assaporabile. Il cibo rende particolarmente concreta questa relazione. Prima ancora di giudicarlo vedo un alimento, ne sento il profumo, ne percepisco temperatura e consistenza e i"
+  },
+  "excellences": [
+    {
+      "id": "18",
+      "title": "Aglio Bianco Polesano DOP",
+      "href": "/indici/ingredienti/aglio/#eccellenza-18",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Italian%20garlic%20PDO.JPG",
+      "excerpt": "Bulbi bianchi, compatti e regolari, con tuniche rosate nella parte concava dei bulbilli."
+    },
+    {
+      "id": "20",
+      "title": "Aglio di Voghiera DOP",
+      "href": "/indici/ingredienti/aglio/#eccellenza-20",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Aglio%20di%20voghiera%20bulbi.jpg",
+      "excerpt": "Bulbo bianco luminoso e uniforme, rotondeggiante, regolare e compatto, formato da bulbilli strettamente adiacenti."
+    },
+    {
+      "id": "21",
+      "title": "Aglio rosso di Nubia",
+      "href": "/indici/ingredienti/aglio/#eccellenza-21",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Aglio%20Rosso%20di%20Nubia%20%28Italia%20-%20Sicilia%29.JPG",
+      "excerpt": "Aglio tradizionale del Trapanese, caratterizzato dalle tuniche rosse e da un bulbo generalmente composto da circa dodici bulbilli."
+    },
+    {
+      "id": "145",
+      "title": "Acciughe sotto sale del mar Ligure IGP",
+      "href": "/indici/ingredienti/alici-sotto-sale/#eccellenza-145",
+      "src": "/foto/indici/ingredienti/alici-sotto-sale/alici-igp.jpg",
+      "excerpt": "Acciughe intere conservate sotto sale, dai filetti morbidi e compatti, colore dal rosa al bruno e sapore asciutto e vivacemente sapido."
+    },
+    {
+      "id": "159",
+      "title": "Arancia Rossa di Sicilia",
+      "href": "/indici/ingredienti/arancia/#eccellenza-159",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Blood%20oranges.jpg",
+      "excerpt": "Arance pigmentate delle varietà Tarocco, Moro e Sanguinello, apprezzate per colore della polpa, succosità e profilo aromatico."
+    },
+    {
+      "id": "167",
+      "title": "Basilico Genovese DOP",
+      "href": "/indici/ingredienti/basilico/#eccellenza-167",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Basilico_Genovese_di_Prà-5.jpg",
+      "excerpt": "Basilico dall’aroma intenso e caratteristico, privo di aroma di menta, destinato al consumo fresco o alla trasformazione."
+    },
+    {
+      "id": "341",
+      "title": "Pasta di Gragnano IGP",
+      "href": "/indici/ingredienti/bucatini/#eccellenza-341",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Via%20Roma%20-%20Gragnano.jpg",
+      "excerpt": "Pasta di semola di grano duro e acqua della falda locale, trafilata al bronzo e caratterizzata dalla tradizione pastaia gragnanese."
+    },
+    {
+      "id": "523",
+      "title": "Beurre d'Isigny",
+      "href": "/indici/ingredienti/burro/#eccellenza-523",
+      "src": "/foto/indici/ingredienti/beurre-disigny-aop/beurre-isigny.jpg",
+      "excerpt": "Burro AOP legato a latte ricco e pascoli della Normandia occidentale; tipicamente giallo soprattutto in primavera."
+    },
+    {
+      "id": "185",
+      "title": "Cappero di Pantelleria IGP",
+      "href": "/indici/ingredienti/capperi/#eccellenza-185",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fiori%20e%20capperi%20di%20Pantelleria.jpg",
+      "excerpt": "Bottoni fiorali di Capparis spinosa varietà inermis, cultivar Nocellara, raccolti a mano e conservati sotto sale marino."
+    },
+    {
+      "id": "188",
+      "title": "Carciofo Romanesco del Lazio IGP",
+      "href": "/indici/ingredienti/carciofi/#eccellenza-188",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Carciofo%20romanesco.jpg",
+      "excerpt": "Carciofo romanesco tardivo, con capolini di grandi dimensioni e caratteri morfologici disciplinati."
+    },
+    {
+      "id": "40",
+      "title": "Cipolla di Certaldo",
+      "href": "/indici/ingredienti/cipolla/#eccellenza-40",
+      "src": "/foto/indici/ingredienti/cipolla/eccellenza-cipolla-di-certaldo.jpg",
+      "excerpt": "Cipolla tradizionale di Certaldo, coltivata in due varietà locali e legata storicamente all’identità cittadina."
+    },
+    {
+      "id": "41",
+      "title": "Cipolla di Giarratana",
+      "href": "/indici/ingredienti/cipolla/#eccellenza-41",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cipolla%20di%20Giarratana%20-%20Giarratana%20Onion%20closeup.JPG",
+      "excerpt": "Cipolla molto grande e dolce, con bulbo leggermente schiacciato, tunica bianco-brunastra e polpa bianca, sapida e non pungente."
+    },
+    {
+      "id": "7",
+      "title": "Cipolla Rossa di Tropea Calabria IGP",
+      "href": "/indici/ingredienti/cipolla/#eccellenza-7",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Cipolle-di-tropea.jpg",
+      "excerpt": "Cipolla rossa dolce, tenera e croccante, tutelata nelle tipologie cipollotto, consumo fresco e serbo."
+    },
+    {
+      "id": "238",
+      "title": "Fagiolo di Lamon della Vallata Bellunese IGP",
+      "href": "/indici/ingredienti/fagioli-bianchi-e-rossi/#eccellenza-238",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Fagiolo_di_Lamon.jpg",
+      "excerpt": "Fagiolo tradizionale a seme screziato, articolato nei tipi locali previsti dal disciplinare, selezionato e coltivato nella vallata bellunese."
+    },
+    {
+      "id": "49",
+      "title": "Grana Padano DOP",
+      "href": "/indici/ingredienti/grana-padano/#eccellenza-49",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Grana_Padano_DOP.jpg",
+      "excerpt": "Formaggio duro a pasta cotta, prodotto durante tutto l’anno con latte crudo di vacca parzialmente decremato per affioramento naturale."
+    },
+    {
+      "id": "50",
+      "title": "Lardo di Colonnata IGP",
+      "href": "/indici/ingredienti/lardo/#eccellenza-50",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pezzi%20di%20lardo%20di%20Colonnata.jpg",
+      "excerpt": "Prodotto di salumeria ottenuto dallo strato adiposo che ricopre il dorso del suino, con spessore superiore a 3 cm."
+    },
+    {
+      "id": "340",
+      "title": "Parmigiano Reggiano DOP",
+      "href": "/indici/ingredienti/lei-135-parmigiano-reggiano/#eccellenza-340",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Parmigiano_Reggiano.jpg",
+      "excerpt": "Formaggio duro a lunga stagionatura da latte vaccino crudo, senza additivi, con struttura granulosa e frattura a scaglia."
+    },
+    {
+      "id": "353",
+      "title": "Pecorino Romano DOP",
+      "href": "/indici/ingredienti/lei-146-pecorino-romano-dop/#eccellenza-353",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pecorino%20romano%20%28ov%C4%8D%C3%AD%20s%C3%BDr%20z%20%C5%98%C3%ADma%29%2001.jpg",
+      "excerpt": "Formaggio ovino a pasta dura e cotta, sapido e aromatico, ottenuto da latte fresco intero di pecora."
+    },
+    {
+      "id": "377",
+      "title": "Pomodoro San Marzano dell'Agro Sarnese-Nocerino DOP",
+      "href": "/indici/ingredienti/lei-164-pomodori-pelati-san-marzano-dop/#eccellenza-377",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pomodoro%20S.%20Marzano%20dell%27Agro%20Sarnese-Nocerino%20in%20a%20can.jpg",
+      "excerpt": "Pomodoro allungato San Marzano, con polpa consistente, pochi semi e caratteristiche idonee alla trasformazione in pelato."
+    },
+    {
+      "id": "53",
+      "title": "Lenticchia di Castelluccio di Norcia IGP",
+      "href": "/indici/ingredienti/lenticchie/#eccellenza-53",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/I%20Piani%20di%20Castelluccio%20durante%20la%20fioritura%20della%20lenticchia.jpg",
+      "excerpt": "Ecotipi locali con semi tondeggianti e appiattiti; pianta annuale eretta o semieretta, tradizionalmente adattata all’altopiano."
+    },
+    {
+      "id": "55",
+      "title": "Lenticchia di Rascino",
+      "href": "/indici/ingredienti/lenticchie/#eccellenza-55",
+      "src": "/foto/indici/ingredienti/lenticchie/eccellenza-lenticchia-di-rascino-pres-di-slow-food-fondazione-slow-food.jpg",
+      "excerpt": "Lenticchia dal seme piccolo e marrone, con poche maculature e sfumature rossastre, coltivata sull’altopiano con tecniche tradizionali."
+    },
+    {
+      "id": "56",
+      "title": "Lenticchia di Santo Stefano di Sessanio",
+      "href": "/indici/ingredienti/lenticchie/#eccellenza-56",
+      "src": "/foto/indici/ingredienti/lenticchie/eccellenza-lenticchia-di-santo-stefano-di-sessanio-pres-di-slow-food-fondazione-slow-food.jpg",
+      "excerpt": "Piccola lenticchia globosa, scura, marrone-violacea, molto saporita e permeabile; non richiede ammollo preliminare."
+    },
+    {
+      "id": "57",
+      "title": "Lenticchia di Ustica",
+      "href": "/indici/ingredienti/lenticchie/#eccellenza-57",
+      "src": "/foto/indici/ingredienti/lenticchie/eccellenza-lenticchia-di-ustica-pres-di-slow-food-fondazione-slow-food.jpg",
+      "excerpt": "Piccolissima lenticchia marrone scuro con sfumature verdoline, coltivata sui terreni lavici dell’isola."
+    },
+    {
+      "id": "58",
+      "title": "Lenticchia di Villalba",
+      "href": "/indici/ingredienti/lenticchie/#eccellenza-58",
+      "src": "/foto/indici/ingredienti/lenticchie/eccellenza-lenticchia-di-villalba-pres-di-slow-food-fondazione-slow-food.jpg",
+      "excerpt": "Lenticchia tradizionale a seme grande, fino a quasi un centimetro di diametro."
+    },
+    {
+      "id": "59",
+      "title": "Lenticchia nera delle colline ennesi",
+      "href": "/indici/ingredienti/lenticchie/#eccellenza-59",
+      "src": "/foto/indici/ingredienti/lenticchie/eccellenza-lenticchia-nera-delle-colline-ennesi-pres-di-slow-food-fondazione-slow-food.jpg",
+      "excerpt": "Lenticchia piccola dal tegumento nero e interno rosso-brunastro, varietà tradizionale adattata ai terreni asciutti."
+    },
+    {
+      "id": "274",
+      "title": "Limone di Rocca Imperiale IGP",
+      "href": "/indici/ingredienti/limone/#eccellenza-274",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/LimoneIgpRoccaTagliato.jpg",
+      "excerpt": "Limone del gruppo Femminello, profumato e succoso, con polpa giallo citrino quasi priva di semi e resa in succo almeno del 30%. "
+    },
+    {
+      "id": "275",
+      "title": "Limone di Siracusa IGP",
+      "href": "/indici/ingredienti/limone/#eccellenza-275",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Limone%20di%20Siracusa%20IGP%209.jpg",
+      "excerpt": "Limone Femminello siracusano nelle tipologie Primofiore, Bianchetto e Verdello: frutti medio-grossi, succosi, acidi e dalla buccia relativamente fine."
+    },
+    {
+      "id": "276",
+      "title": "Limone di Sorrento IGP",
+      "href": "/indici/ingredienti/limone/#eccellenza-276",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Limone%20di%20Sorrento.jpg",
+      "excerpt": "Ecotipo Ovale di Sorrento: frutto medio-grande, buccia giallo citrino ricca di oli essenziali, succo abbondante e acido."
+    },
+    {
+      "id": "67",
+      "title": "Razza suina mora romagnola",
+      "href": "/indici/ingredienti/maiale/#eccellenza-67",
+      "src": "/foto/indici/ingredienti/maiale/eccellenza-razza-suina-mora-romagnola.jpg",
+      "excerpt": "Razza suina autoctona romagnola dal mantello scuro, recuperata dopo aver rischiato la scomparsa."
+    },
+    {
+      "id": "68",
+      "title": "Suino nero dei Nebrodi",
+      "href": "/indici/ingredienti/maiale/#eccellenza-68",
+      "src": "/foto/indici/ingredienti/maiale/eccellenza-suino-nero-dei-nebrodi.jpg",
+      "excerpt": "Suino siciliano di piccola taglia e mantello scuro, tradizionalmente allevato allo stato brado o semibrado."
+    },
+    {
+      "id": "72",
+      "title": "Melanzana Rossa di Rotonda DOP",
+      "href": "/indici/ingredienti/melanzane-lunghe/#eccellenza-72",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Melanzana%20rossa%20di%20Rotonda.jpg",
+      "excerpt": "Ecotipo della specie Solanum aethiopicum: bacca fino a 8 cm e 200 g, colore da verde-arancio ad arancione vivo tendente al rosso lucido; polpa carnosa che non annerisce dopo il taglio."
+    },
+    {
+      "id": "259",
+      "title": "Garda",
+      "href": "/indici/ingredienti/olio-extra-vergine-d-oliva/#eccellenza-259",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/OLIVI_SUL_GARDA.jpg",
+      "excerpt": "Olio extravergine delicato, con fruttato di erba fresca, erbe aromatiche e carciofo, amaro e piccante equilibrati e lieve mandorla."
+    },
+    {
+      "id": "344",
+      "title": "Patata del Fucino IGP",
+      "href": "/indici/ingredienti/patate/#eccellenza-344",
+      "src": "/foto/indici/ingredienti/patate/eccellenza-patata-del-fucino-igp.jpg",
+      "excerpt": "Patata a pasta soda, dal bianco al giallo, con sapore tipico pronunciato e buona attitudine sia alla cottura sia alla trasformazione."
+    },
+    {
+      "id": "101",
+      "title": "Pecorino Crotonese DOP",
+      "href": "/indici/ingredienti/pecorino/#eccellenza-101",
+      "src": "/foto/indici/ingredienti/pecorino/eccellenza-pecorino-crotonese-dop.jpg",
+      "excerpt": "Formaggio ovino a pasta dura semicotta, dal profilo aromatico legato ai pascoli e alla tradizione casearia locale."
+    },
+    {
+      "id": "103",
+      "title": "Pecorino delle Balze Volterrane DOP",
+      "href": "/indici/ingredienti/pecorino/#eccellenza-103",
+      "src": "/foto/indici/ingredienti/pecorino/eccellenza-pecorino-delle-balze-volterrane-dop.jpg",
+      "excerpt": "Pecorino di latte ovino crudo coagulato esclusivamente con caglio vegetale, proposto da fresco fino alla tipologia da asserbo."
+    },
+    {
+      "id": "104",
+      "title": "Pecorino di Filiano DOP",
+      "href": "/indici/ingredienti/pecorino/#eccellenza-104",
+      "src": "/foto/indici/ingredienti/pecorino/eccellenza-pecorino-di-filiano-dop.jpg",
+      "excerpt": "Pecorino ovino dal gusto inizialmente dolce e delicato, che diventa progressivamente più piccante con la stagionatura."
+    },
+    {
+      "id": "107",
+      "title": "Pecorino Sardo DOP",
+      "href": "/indici/ingredienti/pecorino/#eccellenza-107",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pecorino_Sardo_DOP.png",
+      "excerpt": "Formaggio ovino a pasta semicotta nelle tipologie Dolce e Maturo, dal gusto aromatico fino a più intenso con la stagionatura."
+    },
+    {
+      "id": "108",
+      "title": "Pecorino Siciliano DOP",
+      "href": "/indici/ingredienti/pecorino/#eccellenza-108",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pecorino%20siciliano%20DOP.jpg",
+      "excerpt": "Pecorino a latte crudo e pasta semicotta, nelle tipologie Fresco, Semistagionato e Stagionato; può presentare pepe nelle tipologie ammesse."
+    },
+    {
+      "id": "109",
+      "title": "Pecorino Toscano DOP",
+      "href": "/indici/ingredienti/pecorino/#eccellenza-109",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pecorino%20Toscano%20DOP.JPG",
+      "excerpt": "Pecorino di latte ovino intero, a pasta tenera o semidura, riconoscibile per il profilo tradizionalmente dolce, mai sapido né piccante."
+    },
+    {
+      "id": "360",
+      "title": "Peperoni di Senise IGP",
+      "href": "/indici/ingredienti/peperoni-gialli-e-rossi/#eccellenza-360",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Peperoni%20secchi.jpg",
+      "excerpt": "Peperone dolce a polpa sottile nei tipi appuntito, tronco e uncino; commercializzato fresco, essiccato in serte o ridotto in polvere."
+    },
+    {
+      "id": "111",
+      "title": "Papaccella napoletana",
+      "href": "/indici/ingredienti/peperoni/#eccellenza-111",
+      "src": "/foto/indici/ingredienti/peperoni/eccellenza-papaccella-napoletana.jpg",
+      "excerpt": "Peperone dolce di piccola pezzatura, tondeggiante e costoluto, giallo, rosso o verde."
+    },
+    {
+      "id": "16",
+      "title": "Peperone corno di bue di Carmagnola",
+      "href": "/indici/ingredienti/peperoni/#eccellenza-16",
+      "src": "/foto/indici/ingredienti/peperoni/eccellenza-peperone-corno-di-bue-di-carmagnola.jpg",
+      "excerpt": "Peperone lungo oltre 20 centimetri, conico, a tre o quattro lobi, giallo intenso o rosso vivace."
+    },
+    {
+      "id": "115",
+      "title": "Cappone di Morozzo",
+      "href": "/indici/ingredienti/pollo/#eccellenza-115",
+      "src": "/foto/indici/ingredienti/pollo/eccellenza-cappone-di-morozzo.jpg",
+      "excerpt": "Cappone tradizionale di Morozzo, allevato all’aperto; carne morbida, tenera e delicata."
+    },
+    {
+      "id": "375",
+      "title": "Pomodorino del Piennolo del Vesuvio DOP",
+      "href": "/indici/ingredienti/pomodori/#eccellenza-375",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/28%20Tomatoes%20sold%20in%20plastic%20packaging%20-%20transparent%20plastic%20punnet%20tray.jpg",
+      "excerpt": "Pomodorino di piccola pezzatura, sapore vivace e intenso, buccia consistente e forte attaccatura al peduncolo, adatto alla conservazione in piennolo."
+    },
+    {
+      "id": "376",
+      "title": "Pomodoro di Pachino IGP",
+      "href": "/indici/ingredienti/pomodori/#eccellenza-376",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Pachino%20IGP.jpg",
+      "excerpt": "Pomodori tondo liscio, costoluto, cherry/ciliegino, plum e miniplum, caratterizzati da elevata qualità merceologica e concentrazione zuccherina."
+    },
+    {
+      "id": "381",
+      "title": "Prosciutto di Carpegna DOP",
+      "href": "/indici/ingredienti/prosciutto-crudo/#eccellenza-381",
+      "src": "/foto/indici/ingredienti/prosciutto-crudo/eccellenza-prosciutto-di-carpegna-dop.jpg",
+      "excerpt": "Prosciutto crudo stagionato, dalla carne rosata e dal gusto delicato, ottenuto da cosce di suino pesante."
+    },
+    {
+      "id": "382",
+      "title": "Prosciutto di Modena DOP",
+      "href": "/indici/ingredienti/prosciutto-crudo/#eccellenza-382",
+      "src": "/foto/indici/ingredienti/prosciutto-crudo/eccellenza-prosciutto-di-modena-dop.jpg",
+      "excerpt": "Prosciutto crudo stagionato ottenuto da suino pesante, con profilo aromatico maturato grazie a sale, tempo e condizioni microclimatiche locali."
+    },
+    {
+      "id": "383",
+      "title": "Prosciutto di Norcia IGP",
+      "href": "/indici/ingredienti/prosciutto-crudo/#eccellenza-383",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Prosciutto_di_Norcia.jpg",
+      "excerpt": "Prosciutto crudo stagionato, sapido ma non salato, con profumo caratteristico e struttura compatta."
+    },
+    {
+      "id": "384",
+      "title": "Prosciutto di Parma DOP",
+      "href": "/indici/ingredienti/prosciutto-crudo/#eccellenza-384",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Prosciutto_di_Parma.jpg",
+      "excerpt": "Prosciutto crudo stagionato dal gusto dolce e delicato, ottenuto da cosce di suino pesante e lavorato con sale, tempo e aria."
+    },
+    {
+      "id": "385",
+      "title": "Prosciutto di San Daniele DOP",
+      "href": "/indici/ingredienti/prosciutto-crudo/#eccellenza-385",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Prosciutto_di_San_Daniele.jpg",
+      "excerpt": "Prosciutto crudo stagionato con tipica forma a chitarra e piedino, profumo delicato e sapore dolce."
+    },
+    {
+      "id": "11",
+      "title": "Sale marino artigianale di Cervia",
+      "href": "/indici/ingredienti/sale/#eccellenza-11",
+      "src": "/foto/indici/ingredienti/sale/eccellenza-sale-marino-artigianale-di-cervia.jpg",
+      "excerpt": "Sale marino integrale raccolto artigianalmente nella salina Camillone, senza essiccazione artificiale, dal gusto meno amaro."
+    },
+    {
+      "id": "1",
+      "title": "Sale Marino di Trapani",
+      "href": "/indici/ingredienti/sale/#eccellenza-1",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sale_marino_di_Trapani.jpg",
+      "excerpt": "Sale marino bianco a cristalli consistenti, senza additivi, sbiancanti, conservanti o antiagglomeranti."
+    },
+    {
+      "id": "136",
+      "title": "Sedano rosso di Orbassano",
+      "href": "/indici/ingredienti/sedano/#eccellenza-136",
+      "src": "/foto/indici/ingredienti/sedano/eccellenza-sedano-rosso-di-orbassano.jpg",
+      "excerpt": "Sedano locale piemontese derivato da un antico sedano violetto, caratterizzato dalla particolare colorazione delle coste."
+    },
+    {
+      "id": "434",
+      "title": "Speck Alto Adige / Südtiroler Markenspeck / Südtiroler Speck IGP",
+      "href": "/indici/ingredienti/speck/#eccellenza-434",
+      "src": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Speck_of_South_Tyrol.jpg",
+      "excerpt": "Prosciutto da coscia suina, delicatamente affumicato e stagionato all’aria alpina, dal gusto equilibrato e caratteristico."
+    }
+  ]
+}
