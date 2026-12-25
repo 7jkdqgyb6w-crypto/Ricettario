@@ -114,7 +114,7 @@ section[data-excellence-list]:not(:has([data-excellence-position][hidden])) .pla
   column-gap: .85rem;
   align-content: start;
 }
-.geography-page .place-corpus-sequence:not([data-related-total]).is-expanded .place-content-card:has(> img):has(> .place-content-copy) {
+.geography-page .place-corpus-sequence.is-expanded .place-content-card:has(> img):has(> .place-content-copy) {
   grid-template-columns: minmax(0, 5rem) minmax(0, 1fr);
 }
 .geography-page .place-content-card:has(> .place-content-copy) > img {

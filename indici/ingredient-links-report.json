@@ -1,6 +1,6 @@
 {
   "mode": "apply",
-  "root": "/candidate/ROOT",
+  "root": "/workspace/Ricettario-dev/ROOT",
   "recipes": 72,
   "changed_files": [],
   "totals": {
@@ -26,7 +26,7 @@
     "issues": []
   },
   "target_audit": {
-    "links": 602,
+    "links": 600,
     "anchors": 238,
     "missing": [],
     "duplicate_ids": []

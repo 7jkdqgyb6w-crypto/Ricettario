@@ -1,6 +1,6 @@
 {
-  "albums": 272,
-  "explicit_covers": 55,
+  "albums": 271,
+  "explicit_covers": 54,
   "explicit_cover_references": 115,
   "fallback_covers": 217,
   "missing_original_reference": [
@@ -23,11 +23,6 @@
       "album_id": "album-ff3906428d92",
       "slug": "prima-neve-a-lozzo-2026-nov-21-dec-4",
       "title": "Prima neve a Lozzo 2026"
-    },
-    {
-      "album_id": "album-c916650f47ff",
-      "slug": "neve-a-lozzo-2024",
-      "title": "Neve a Lozzo 2024"
     },
     {
       "album_id": "album-001",
