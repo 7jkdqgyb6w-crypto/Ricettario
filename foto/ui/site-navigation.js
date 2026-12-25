@@ -244,6 +244,7 @@
 
   function setupIngredientExcellenceLists() {
     document.querySelectorAll('[data-excellence-list]').forEach(function (section) {
+      if(section.dataset.excellenceControlsReady==='true') return;
       var rows = Array.from(section.querySelectorAll(':scope > [data-excellence-position]'));
       var more = section.querySelector('[data-excellence-more]');
       if (!more || rows.length < 4) return;
@@ -256,37 +257,46 @@
         toggle.dataset.excellenceAll = '';
         moreRow.appendChild(toggle);
       }
-      var actions = toggle.parentElement;
+      var actions = more.parentElement;
+      var previousActions = toggle.parentElement;
+      actions.appendChild(more);actions.appendChild(toggle);
+      if(previousActions!==actions && !previousActions.children.length && !previousActions.textContent.trim()) previousActions.remove();
+      section.dataset.excellenceControlsReady='true';
       var count = section.querySelector('[data-excellence-count]');
-      var initial = document.createComment('excellence list controls');
-      actions.before(initial);
-      function update(expanded, focus) {
-        toggle.textContent = expanded ? 'Riduci ↑' : 'Tutti ↓';
-        toggle.setAttribute('aria-expanded', String(expanded));
-        more.hidden = expanded;
-        moreRow.hidden = expanded && moreRow !== actions;
-        if (expanded) rows[rows.length - 1].after(actions);
-        else initial.after(actions);
-        if (count) count.textContent = rows.filter(function (row) { return !row.hidden; }).length + ' di ' + rows.length;
-        if (focus) toggle.focus();
+      var marker = document.createComment('excellence list controls');
+      actions.before(marker);
+      var collapse = document.createElement('button');
+      collapse.type = 'button';collapse.className = 'place-corpus-collapse';
+      collapse.textContent = 'Riduci elenco';collapse.title = collapse.textContent;
+      collapse.setAttribute('aria-label',collapse.textContent);actions.appendChild(collapse);
+      function update(focus) {
+        actions.hidden=false;
+        var shown = rows.filter(function(row){return !row.hidden;}).length;
+        var remaining = rows.length-shown;
+        toggle.textContent = 'Mostra tutto (' + remaining + ' nascosti)';
+        toggle.setAttribute('aria-expanded',String(remaining === 0));
+        toggle.hidden = remaining <= 6;
+        more.hidden = remaining === 0;
+        collapse.hidden = shown <= 3;
+        more.textContent = 'Mostra altre voci ('+remaining+' nascoste)';
+        if (shown > 3) rows.filter(function(row){return !row.hidden;}).slice(-1)[0].after(actions);
+        else marker.after(actions);
+        if (count) count.textContent = shown + ' di ' + rows.length;
+        if (focus) (remaining ? more : collapse).focus();
       }
-      section.addEventListener('click', function (event) {
-        if (event.target.closest('[data-excellence-all]') === toggle) {
-          event.stopImmediatePropagation();
-          var opening = toggle.getAttribute('aria-expanded') !== 'true';
-          rows.forEach(function (row, index) { row.hidden = !opening && index >= 3; });
-          if (!opening) more.textContent = 'Continua (+' + (rows.length - 3) + ')';
-          update(opening, true);
-        } else if (event.target.closest('[data-excellence-more]') === more) {
-          event.stopImmediatePropagation();
-          var hidden = rows.filter(function (row) { return row.hidden; });
-          hidden.slice(0, 3).forEach(function (row) { row.hidden = false; });
-          var remaining = Math.max(0, hidden.length - 3);
-          more.textContent = 'Continua (+' + remaining + ')';
-          update(remaining === 0, remaining === 0);
+      section.addEventListener('click',function(event){
+        if(event.target.closest('[data-excellence-all]')===toggle){
+          event.preventDefault();event.stopImmediatePropagation();
+          rows.forEach(function(row){row.hidden=false;});update(true);
+        }else if(event.target.closest('[data-excellence-more]')===more){
+          event.preventDefault();event.stopImmediatePropagation();
+          rows.filter(function(row){return row.hidden;}).slice(0,6).forEach(function(row){row.hidden=false;});update(true);
+        }else if(event.target.closest('.place-corpus-collapse')===collapse){
+          event.preventDefault();event.stopImmediatePropagation();
+          rows.forEach(function(row,index){row.hidden=index>=3;});update(true);
         }
-      }, true);
-      update(false, false);
+      },true);
+      update(false);
     });
   }
 
@@ -313,21 +323,37 @@
   }
 
   function setupReversiblePlaceLists() {
-    document.querySelectorAll(".place-corpus-sequence").forEach(function (sequence) {
+    document.querySelectorAll(".place-corpus-sequence, .story-sequence").forEach(function (sequence) {
+      if (sequence.querySelector(':scope > .place-corpus-sequence, :scope > .story-sequence')) return;
+      var prefix = sequence.classList.contains('story-sequence') ? 'story' : 'place-corpus';
+      var groupClass = prefix === 'story' ? 'story-continue-group' : 'place-corpus-group';
+      var cardClass = prefix === 'story' ? 'story-item' : 'place-content-card';
+      sequence.dataset.relatedTotal = sequence.querySelectorAll('.' + cardClass).length;
+      sequence.dataset.relatedColumns = Array.from(sequence.querySelectorAll('.' + cardClass)).filter(function(card){return !card.closest('[hidden]');}).length >= 4 ? '2' : '1';
       if (sequence.dataset.reversiblePlaceListsReady === "true") return;
       var groups = Array.from(sequence.children).filter(function (node) {
-        return node.classList.contains("place-corpus-group");
+        return node.classList.contains(groupClass);
       });
       var actions = Array.from(sequence.children).filter(function (node) {
-        return node.classList.contains("place-corpus-actions");
+        return node.classList.contains(prefix + '-actions');
       });
-      var buttons = actions.map(function (row) { return row.querySelector(".place-corpus-show-all[onclick]"); });
+      var buttons = actions.map(function (row) {
+        var all = row.querySelector('.' + prefix + '-show-all');
+        if(!all){all=document.createElement('button');all.type='button';all.className=prefix+'-show-all';all.textContent='Mostra tutto';row.appendChild(all);}
+        return all;
+      });
+      if (!sequence.querySelector(':scope > [data-place-corpus-count]')) {
+        var counter = document.createElement('p');counter.className='place-corpus-count';
+        counter.dataset.placeCorpusCount='';counter.setAttribute('aria-live','polite');
+        counter.textContent = Math.min(3,Number(sequence.dataset.relatedTotal)) + ' di ' + sequence.dataset.relatedTotal;
+        if(groups.length) groups[0].before(counter);else sequence.prepend(counter);
+      }
       if (groups.length < 2 || !buttons.length || buttons.some(function (button) { return !button; })) return;
       var original = buttons.map(function (button) { return button.textContent.trim(); });
       var collapses = actions.map(function (row) {
         var control = document.createElement('button');
         control.type = 'button';
-        control.className = 'place-corpus-collapse';
+        control.className = prefix + '-collapse';
         control.textContent = 'Riduci ↑';
         control.setAttribute('aria-label', 'Riduci elenco');
         control.title = 'Riduci elenco';
@@ -338,7 +364,7 @@
       sequence.dataset.reversiblePlaceListsReady = "true";
 
       function groupSize(group) {
-        return group.querySelectorAll('.place-content-card').length;
+        return group.querySelectorAll('.' + cardClass).length;
       }
 
       function shownCount() {
@@ -351,6 +377,7 @@
       }
 
       function updateCounter() {
+        sequence.dataset.relatedColumns = shownCount() >= 4 ? '2' : '1';
         var counter = sequence.querySelector(':scope > [data-place-corpus-count]');
         if (!counter) return;
         counter.textContent = shownCount() + ' di ' + totalCount();
@@ -387,7 +414,7 @@
           groups[0].after(activeRow);
         }
         activeRow.hidden = false;
-        var next = activeRow.querySelector(".place-corpus-continue");
+        var next = activeRow.querySelector('.' + prefix + '-continue');
         if (next) {
           next.hidden = !remaining;
           var nextLabel = sequence.closest("main.geography-page") ? "Mostra altre voci" : "Continua…";
@@ -403,7 +430,7 @@
         collapses.forEach(function (control) { control.hidden = !expanded; });
         updateCounter();
         if (restoreFocus) {
-          var focusTarget = activeRow.querySelector('.place-corpus-continue:not([hidden]), .place-corpus-collapse');
+          var focusTarget = activeRow.querySelector('.' + prefix + '-continue:not([hidden]), .' + prefix + '-collapse');
           if (focusTarget) focusTarget.focus();
         }
       }
@@ -441,7 +468,7 @@
         });
       });
       actions.forEach(function (row) {
-        var next = row.querySelector('.place-corpus-continue');
+        var next = row.querySelector('.' + prefix + '-continue');
         if (!next) return;
         next.removeAttribute('onclick');
         next.addEventListener('click', function (event) {
@@ -833,6 +860,8 @@
   }
 
   function openDocumentarySource(link) {
+    var sourceURL;
+    try { sourceURL = new URL(link.getAttribute('href'), document.baseURI); } catch(error) { return; }
     ensureDocumentarySourceStyles();
     var overlay = document.getElementById('recipeLicenseOverlay');
     if (overlay && !overlay.classList.contains('site-source-viewer')) {
@@ -854,8 +883,8 @@
       });
     }
     overlay.querySelector('.recipe-license-title').textContent = link.getAttribute('title') || link.textContent.trim() || 'Fonte documentaria';
-    overlay.querySelector('.recipe-license-open').href = link.href;
-    overlay.querySelector('.recipe-license-frame').src = link.href;
+    overlay.querySelector('.recipe-license-open').href = sourceURL.href;
+    overlay.querySelector('.recipe-license-frame').src = sourceURL.href;
     overlay._returnFocus = link;
     overlay.classList.remove('is-hidden');
     overlay.querySelector('.site-source-viewer-close').focus();
@@ -873,7 +902,8 @@
   document.addEventListener('click', function (event) {
     var link = event.target.closest && event.target.closest('a[href]');
     if (!link) return;
-    var url = new URL(link.href, window.location.href);
+    var url;
+    try { url = new URL(link.getAttribute('href'), document.baseURI); } catch(error) { return; }
     if (!/^https?:$/.test(url.protocol)) return;
     var license = link.matches('.cc-link');
     var sourceScope = link.closest('.ingredient-opening, .ingredient-excellence, .recipe-content');
@@ -983,4 +1013,51 @@
     document.head.appendChild(helper);
   }
   helper.addEventListener('load', viewer, {once:true});
+}());
+
+/* Native production previews follow the same visible-count layout contract. */
+(function () {
+  function setup() {
+    document.querySelectorAll('.relation-navigation [data-excellence-list]').forEach(function (section) {
+      if (section.dataset.excellenceLayoutReady) return;
+      function update() {
+        var shown = Array.from(section.querySelectorAll(':scope > [data-excellence-position]')).filter(function (row) { return !row.hidden; }).length;
+        section.dataset.excellenceColumns = shown > 3 ? '2' : '1';
+      }
+      section.dataset.excellenceLayoutReady = 'true';update();
+      new MutationObserver(update).observe(section, {subtree:true, attributes:true, attributeFilter:['hidden']});
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, {once:true}); else setup();
+}());
+
+/* Reveal a named excellence through the existing list controls on deep links. */
+(function () {
+  function revealExcellenceFragment() {
+    var id;try { id=decodeURIComponent(location.hash.slice(1)); } catch (_) { return; }
+    if (!id) return;
+    var target=document.getElementById(id);
+    var row=target && target.closest('[data-excellence-position]');
+    if (!row) return;
+    var list=row.closest('[data-excellence-list]');
+    if (!list) return;
+    var remaining=list.querySelectorAll('[data-excellence-position]').length+1;
+    while (row.hidden && remaining-- > 0) {
+      var more=list.querySelector('[data-excellence-more]');
+      if (!more) break;
+      var visible=list.querySelectorAll('[data-excellence-position]:not([hidden])').length;
+      more.click();
+      if (list.querySelectorAll('[data-excellence-position]:not([hidden])').length<=visible) break;
+    }
+    for (var parent=target.parentElement;parent;parent=parent.parentElement) {
+      if (parent.tagName==='DETAILS') parent.open=true;
+    }
+    if (row.hidden) return;
+    var header=document.querySelector('.site-header');
+    target.style.scrollMarginTop=((header ? header.getBoundingClientRect().height : 0)+16)+'px';
+    requestAnimationFrame(function () {target.scrollIntoView({block:'start',behavior:'instant'});});
+  }
+  if (document.readyState==='loading') document.addEventListener('DOMContentLoaded',revealExcellenceFragment,{once:true});
+  else revealExcellenceFragment();
+  addEventListener('hashchange',revealExcellenceFragment);
 }());

@@ -1115,14 +1115,6 @@
       "photography_url": "/fotografia/geografia/italia-sicilia-ragusa/"
     },
     {
-      "geography_id": "provincia-di-viterbo",
-      "recipe_anchor": null,
-      "album_ids": [
-        "album-107"
-      ],
-      "photography_url": "/fotografia/geografia/provincia-di-viterbo/"
-    },
-    {
       "geography_id": "ravenna-comune",
       "recipe_anchor": null,
       "album_ids": [
@@ -1457,6 +1449,14 @@
         "album-018"
       ],
       "photography_url": "/fotografia/geografia/vilnius/"
+    },
+    {
+      "geography_id": "provincia-di-viterbo",
+      "recipe_anchor": null,
+      "album_ids": [
+        "album-107"
+      ],
+      "photography_url": "/fotografia/geografia/provincia-di-viterbo/"
     },
     {
       "geography_id": "withsundays-islands",

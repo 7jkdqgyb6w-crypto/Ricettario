@@ -128,7 +128,7 @@ body :is(.story-actions,.place-corpus-actions) > :is(.story-show-all,.place-corp
 body :is(.story-actions,.place-corpus-actions) > :is(.story-show-all,.place-corpus-show-all)[aria-expanded="true"]{
   background-image:url('/foto/ui/control-collapse.svg?v=linear-1');
 }
-body .place-corpus-actions > .place-corpus-collapse{
+body :is(.place-corpus-actions,.story-actions) > :is(.place-corpus-collapse,.story-collapse){
   background-image:url('/foto/ui/control-collapse.svg?v=linear-1');
 }
 body :is(.story-actions,.place-corpus-actions) > :is(button,a):hover,
@@ -290,62 +290,79 @@ body [data-ingredient-recipes] .ingredient-all-gallery .recipe-list-thumb {
   width: 100%;
 }
 
-/* Shared related-card geometry: the approved controls and visual language stay unchanged. */
-body .place-corpus-group,
-body .story-continue-group{
-  display:grid;
-  grid-template-columns:minmax(0,1fr);
-  gap:.9rem;
+
+/* Related cards: geometry follows the full result set, independent of Q01. */
+body :is(.place-corpus-group,.story-continue-group){display:grid;grid-template-columns:minmax(0,1fr);gap:.9rem;}
+body :is(.place-corpus-group,.story-continue-group)[hidden]{display:none;}
+body :is(.place-content-card:not(.place-content-card-text),.story-item):has(>img){
+ display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);column-gap:1rem;align-items:start;
 }
-body .place-corpus-group[hidden],
-body .story-continue-group[hidden]{
-  display:none;
+body :is(.place-content-card:not(.place-content-card-text),.story-item)>img{
+ grid-column:1;grid-row:1 / span 5;width:100%;height:auto;margin:0;object-fit:initial;
 }
-body .place-content-card:not(.place-content-card-text):has(img),
-body .story-item:has(img){
-  display:grid;
-  grid-template-columns:minmax(0,40%) minmax(0,1fr);
-  column-gap:1rem;
-  align-items:start;
+body .place-corpus-count{margin:.15rem 0 .65rem;color:var(--muted);font-size:.88rem;}
+/* Preserve the historic inline fallback if the shared controller cannot load. */
+body :is(.place-corpus-sequence,.story-sequence):not([data-related-total]).is-expanded{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.25rem;
 }
-body .place-content-card:not(.place-content-card-text) > img,
-body .story-item > img{
-  grid-column:1;
-  grid-row:1 / span 5;
-  width:100%;
-  height:auto;
-  margin:0;
-  object-fit:initial;
+body :is(.place-corpus-sequence,.story-sequence):not([data-related-total]).is-expanded > :is(.place-corpus-count,.place-corpus-actions,.story-actions,.story-sequence-head){grid-column:1 / -1;}
+body :is(.place-corpus-sequence,.story-sequence):not([data-related-total]).is-expanded > :is(.place-corpus-group,.story-continue-group):not([hidden]){display:contents;}
+body :is(.place-corpus-sequence,.story-sequence):not([data-related-total]).is-expanded :is(.place-content-card:not(.place-content-card-text),.story-item):has(>img){grid-template-columns:minmax(0,25%) minmax(0,1fr);column-gap:.75rem;}
+/* Enhanced layout: card and image proportions remain stable after expansion. */
+body :is(.place-corpus-sequence,.story-sequence)[data-related-total]{
+ display:grid;grid-template-columns:minmax(0,1fr);gap:1rem 1.25rem;
 }
-body :is(.place-corpus-sequence,.story-sequence).is-expanded{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:1rem 1.25rem;
-}
-body .place-corpus-count{
-  margin:.15rem 0 .65rem;
-  color:var(--muted);
-  font-size:.88rem;
-}
-body .place-corpus-sequence.is-expanded > .place-corpus-count{
-  grid-column:1 / -1;
-}
-body .place-corpus-sequence.is-expanded > .place-corpus-actions{
-  grid-column:1 / -1;
-}
-body :is(.place-corpus-sequence,.story-sequence).is-expanded > :is(.place-corpus-group,.story-continue-group):not([hidden]){
-  display:contents;
-}
-body :is(.place-corpus-sequence,.story-sequence).is-expanded > :is(.place-corpus-group,.story-continue-group)[hidden]{
-  display:none;
-}
-body .place-corpus-sequence.is-expanded .place-content-card:not(.place-content-card-text):has(img),
-body .story-sequence.is-expanded .story-item:has(img){
-  grid-template-columns:minmax(0,25%) minmax(0,1fr);
-  column-gap:.75rem;
-}
+body :is(.place-corpus-sequence,.story-sequence)[data-related-columns="2"]{grid-template-columns:repeat(2,minmax(0,1fr));}
+body :is(.place-corpus-sequence,.story-sequence)[data-related-total] > :is(.place-corpus-group,.story-continue-group):not([hidden]){display:contents;}
+body :is(.place-corpus-sequence,.story-sequence)[data-related-total] > :is(.place-corpus-group,.story-continue-group)[hidden]{display:none;}
+body :is(.place-corpus-sequence,.story-sequence)[data-related-total] > :not(.place-corpus-group,.story-continue-group){grid-column:1 / -1;}
+body :is(.place-corpus-sequence,.story-sequence)[data-related-columns="1"] :is(.place-content-card,.story-item){width:40%;box-sizing:border-box;min-width:0;}
+body :is(.story-actions,.place-corpus-actions) > [hidden]{display:none;}
 @media(max-width:700px){
-  body :is(.place-corpus-sequence,.story-sequence).is-expanded{
-    grid-template-columns:minmax(0,1fr);
-  }
+ body :is(.place-corpus-sequence,.story-sequence).is-expanded,
+ body :is(.place-corpus-sequence,.story-sequence)[data-related-total]{grid-template-columns:minmax(0,1fr);}
+ body :is(.place-corpus-sequence,.story-sequence)[data-related-columns="1"] :is(.place-content-card,.story-item){width:100%;}
 }
+
+/* Shared relation typography; family styles must not alter card semantics. */
+body .relation-navigation .place-content-card{font:inherit;font-weight:400;color:var(--link);text-decoration:none;padding:.3rem 0 .65rem;margin:0;border-bottom:1px solid var(--line);}
+body .relation-navigation .place-content-card .place-content-copy{min-width:0;overflow-wrap:anywhere;}
+body .relation-navigation .place-content-card strong{display:block;font-family:inherit;font-size:1rem;font-weight:600;line-height:1.35;}
+body .relation-navigation .place-content-card :is(.association-kind,.place-content-summary,.place-excellence-origin){display:block;font-family:inherit;font-size:.875rem;line-height:1.35;font-weight:400;color:var(--muted);}
+
+body .relation-navigation [data-relation-group] > :is(h2,h3){font-family:inherit;font-size:1.16rem;font-weight:600;line-height:1.3;color:var(--muted);margin:0 0 .75rem;}
+body .relation-navigation :is(.place-corpus-count,[data-excellence-count]){font-family:inherit;font-size:.875rem;font-weight:400;line-height:1.35;color:var(--muted);}
+body .relation-navigation :is(.place-corpus-actions,.story-actions) > :is(button,a){font:inherit;font-size:.875rem;}
+
+/* Up to three visible results: image takes 40% of the full row. */
+body :is(.place-corpus-sequence,.story-sequence)[data-related-columns="1"] :is(.place-content-card,.story-item){width:100%;}
+body :is(.place-corpus-sequence,.story-sequence)[data-related-columns="1"] :is(.place-content-card,.story-item):has(>img){display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);column-gap:1rem;}
+body :is(.place-corpus-sequence,.story-sequence)[data-related-columns="1"] :is(.place-content-card,.story-item)>img{width:100%;height:auto;max-height:none;object-fit:contain;grid-row:1 / span 5;margin:0;}
+body .relation-navigation .relation-geographic-scope{font:inherit;font-size:.875rem;color:var(--muted);margin:0 0 .6rem;}
+
+body .relation-navigation .curiosando-heading{font:inherit;font-size:1.35rem;font-weight:600;line-height:1.3;color:var(--muted);margin:2rem 0 1.15rem;}
+body .relation-navigation :is(.curiosando-scope,.curiosando-links){font:inherit;font-size:.875rem;line-height:1.4;color:var(--muted);margin:.35rem 0 .75rem;}
+body .relation-navigation .curiosando-links a{font:inherit;color:var(--link);}
+body .relation-navigation .curiosando-content{width:100%;max-width:var(--reading);margin:0 auto;padding:0;}
+
+/* Keep progression glyphs aligned independently of hidden text labels. */
+body .relation-navigation :is(.place-corpus-actions,.story-actions){display:flex;align-items:center;justify-content:flex-start;gap:.45rem;flex-wrap:wrap;}
+body .relation-navigation :is(.place-corpus-actions,.story-actions)>:is(button,a){display:block;align-self:center;margin:0;font-size:0;line-height:0;vertical-align:middle;}
+
+/* Rich production previews retain all native details and use the shared grid. */
+body .relation-navigation [data-excellence-list][data-excellence-columns]{display:grid;grid-template-columns:minmax(0,1fr);column-gap:1.25rem;align-items:start;}
+body .relation-navigation [data-excellence-list][data-excellence-columns="2"]{grid-template-columns:repeat(2,minmax(0,1fr));}
+body .relation-navigation [data-excellence-list][data-excellence-columns]>:not([data-excellence-position]){grid-column:1 / -1;}
+body .relation-navigation [data-excellence-position][hidden]{display:none;}
+body .relation-navigation [data-excellence-position] .ingredient-excellence:has(>.ingredient-excellence-product-image){display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:.4rem 1rem;}
+body .relation-navigation [data-excellence-position] .ingredient-excellence>.ingredient-excellence-product-image{float:none;width:100%;margin:0;grid-column:1;grid-row:1 / span 5;}
+body .relation-navigation [data-excellence-position] .ingredient-excellence>.ingredient-excellence-product-image img{width:100%;height:auto;}
+body .relation-navigation [data-excellence-position] .ingredient-excellence:has(>.ingredient-excellence-product-image)>:not(.ingredient-excellence-product-image){grid-column:2;min-width:0;}
+body .relation-navigation [data-excellence-position] .ingredient-excellence>:is(.ingredient-excellence-details,.ingredient-excellence-territory-doors){grid-column:1 / -1!important;}
+@media(max-width:700px){body .relation-navigation [data-excellence-list][data-excellence-columns="2"]{grid-template-columns:minmax(0,1fr);}}
+
+body .relation-navigation{scroll-margin-top:calc(var(--site-header-height,5rem) + 1rem);}
+
+/* The hidden state wins over layout rules, for both rows and their controls. */
+body :is(.relation-navigation,.place-corpus-sequence,.story-sequence,[data-excellence-list],.place-corpus-actions,.story-actions)[hidden],
+body :is(.relation-navigation,.place-corpus-sequence,.story-sequence,[data-excellence-list],.place-corpus-actions,.story-actions) [hidden]{display:none!important;}
