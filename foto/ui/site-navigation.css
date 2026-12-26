@@ -366,3 +366,6 @@ body .relation-navigation{scroll-margin-top:calc(var(--site-header-height,5rem) 
 /* The hidden state wins over layout rules, for both rows and their controls. */
 body :is(.relation-navigation,.place-corpus-sequence,.story-sequence,[data-excellence-list],.place-corpus-actions,.story-actions)[hidden],
 body :is(.relation-navigation,.place-corpus-sequence,.story-sequence,[data-excellence-list],.place-corpus-actions,.story-actions) [hidden]{display:none!important;}
+
+/* The footer shares the central reading column in every content family. */
+body .page .site-footer{width:100%;max-width:var(--reading);margin-left:auto!important;margin-right:auto!important;}

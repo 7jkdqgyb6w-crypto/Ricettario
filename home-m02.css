@@ -69,3 +69,6 @@ body.home-m02 .home-discovery-grid:not(:has(img)) .home-card-media{display:none;
 body.home-m02 [data-collapse]{background-image:url('/foto/ui/control-collapse.svg');}
 
 body.home-m02 [data-home-discovery=photography] .home-card img{object-position:left center;}
+
+/* Descriptive notes close each section at the ordinary text size. */
+body.home-m02 .home-section > .home-section-note{font-size:1rem;font-style:italic;line-height:1.6;margin:1.25rem 0 0;}
