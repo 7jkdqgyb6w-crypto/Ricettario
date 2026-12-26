@@ -159,32 +159,78 @@
     window.history.pushState({ q: query, corpus: kind }, "", next);
   }
 
-  function resultLink(item) {
+
+  function searchWords(value) {
+    return norm(value).match(/[\p{L}\p{N}]+/gu) || [];
+  }
+
+  function containsSearchWords(value, words) {
+    var available = new Set(searchWords(value));
+    return words.length > 0 && words.every(function (word) { return available.has(word); });
+  }
+
+  function resultLink(item, words) {
     var link = document.createElement("a");
     link.className = "search-result";
     link.href = item.url;
-    var title = document.createElement("strong"); title.textContent = item.title; link.appendChild(title); if (item.summary) { var summary = document.createElement("span"); summary.className = "editorial-summary"; summary.textContent = item.summary; link.appendChild(summary); } return link;
+    var title = document.createElement("strong");
+    title.textContent = item.title;
+    link.appendChild(title);
+    if (containsSearchWords(item.title, words)) {
+      if (item.summary) {
+        var summary = document.createElement("span");
+        summary.className = "editorial-summary";
+        summary.textContent = item.summary;
+        link.appendChild(summary);
+      }
+      return link;
+    }
+    var titleWords = new Set(searchWords(item.title));
+    var missing = new Set(words.filter(function (word) { return !titleWords.has(word); }));
+    var text = String(item.text || "").replace(/\s+/g, " ").trim();
+    var tokens = Array.from(text.matchAll(/[\p{L}\p{M}\p{N}]+/gu));
+    var anchor = tokens.find(function (token) { return missing.has(norm(token[0])); });
+    if (!anchor) return link;
+    var start = Math.max(0, anchor.index - 65);
+    if (start > 0) start = text.indexOf(" ", start) + 1;
+    var end = Math.min(text.length, anchor.index + 130);
+    if (end < text.length) end = Math.max(anchor.index + anchor[0].length, text.lastIndexOf(" ", end));
+    var excerpt = text.slice(start, end);
+    var note = document.createElement("span");
+    note.className = "search-result-excerpt";
+    note.appendChild(document.createTextNode("Nel testo: " + (start ? "… " : "")));
+    var requested = new Set(words);
+    var cursor = 0;
+    Array.from(excerpt.matchAll(/[\p{L}\p{M}\p{N}]+/gu)).forEach(function (token) {
+      if (!requested.has(norm(token[0]))) return;
+      note.appendChild(document.createTextNode(excerpt.slice(cursor, token.index)));
+      var mark = document.createElement("mark");
+      mark.textContent = token[0];
+      note.appendChild(mark);
+      cursor = token.index + token[0].length;
+    });
+    note.appendChild(document.createTextNode(excerpt.slice(cursor) + (end < text.length ? " …" : "")));
+    link.appendChild(note);
+    return link;
   }
 
   function render() {
     var query = norm(form.elements.q.value).trim();
-    var words = query.split(/\s+/).filter(Boolean);
+    var words = searchWords(query);
     var found = items.filter(function (item) {
-      var haystack = norm(item.title + " " + item.text);
-      return (!kind || item.kind === kind) && words.every(function (word) {
-        return haystack.indexOf(word) !== -1;
-      });
+      return (!kind || item.kind === kind) && containsSearchWords(item.title + " " + item.text, words);
     });
     status.textContent = query ? found.length + (found.length === 1 ? " risultato" : " risultati") : "Inserire una o più parole.";
     results.replaceChildren();
     if (!query) return;
-    var groups = { ricette: "Ricette", fotografie: "Fotografie", approfondimenti: "Approfondimenti", geografia: "Geografia" };
-    var groupUrls = { ricette: "/indici/ricette.html", fotografie: "/fotografia/", approfondimenti: "/approfondimenti/", geografia: "/geografia/" };
+    var groups = { ricette: "Ricette", fotografie: "Fotografie", approfondimenti: "Approfondimenti", geografia: "Geografia", ingredienti: "Ingredienti", eccellenze: "Eccellenze" };
+    var groupUrls = { ricette: "/indici/ricette.html", fotografie: "/fotografia/", approfondimenti: "/approfondimenti/", geografia: "/geografia/", ingredienti: "/indici/ingredienti.html", eccellenze: "/indici/eccellenze/" };
     Object.keys(groups).forEach(function (groupKind) {
       var rows = found.filter(function (item) { return item.kind === groupKind; });
       if (!rows.length) return;
       var section = document.createElement("section");
       section.className = "search-group";
+      section.dataset.kind = groupKind;
       var heading = document.createElement("h2");
       var headingLink = document.createElement("a");
       headingLink.href = groupUrls[groupKind];
@@ -196,7 +242,7 @@
       count.textContent = rows.length;
       heading.appendChild(count);
       section.appendChild(heading);
-      rows.forEach(function (item) { section.appendChild(resultLink(item)); });
+      rows.forEach(function (item) { section.appendChild(resultLink(item, words)); });
       results.appendChild(section);
     });
   }

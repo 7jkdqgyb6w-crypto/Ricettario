@@ -640,6 +640,9 @@
   }
 
   function setupFallbackSearch(button) {
+    if (button.dataset.globalSearchTrigger === 'ready') return;
+    button.dataset.globalSearchTrigger = 'ready';
+    button.classList.add('js-global-search-open');
     // Riusa il pannello editoriale quando esiste e crea quello globale solo
     // nelle pagine che ne sono prive. In questo modo la lente resta operativa
     // anche se uno script specifico della pagina non viene inizializzato.
@@ -651,10 +654,20 @@
     var liveItems = null;
     var liveInput = null;
     var liveOutput = null;
-    var kindLabels = { ricette: 'Ricetta', fotografie: 'Album fotografico', approfondimenti: 'Approfondimento', geografia: 'Luogo' };
+    var kindLabels = { ricette: 'Ricetta', fotografie: 'Album fotografico', approfondimenti: 'Approfondimento', geografia: 'Luogo', ingredienti: 'Ingrediente', eccellenze: 'Eccellenza' };
     function normalizeSearch(value) {
       return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('it').replace(/\s+/g, ' ').trim();
     }
+
+    function searchWords(value) {
+      return normalizeSearch(value).match(/[\p{L}\p{N}]+/gu) || [];
+    }
+
+    function containsSearchWords(value, words) {
+      var available = new Set(searchWords(value));
+      return words.length > 0 && words.every(function (word) { return available.has(word); });
+    }
+
     function renderLiveSearch() {
       if (!liveInput || !liveOutput) return;
       var query = normalizeSearch(liveInput.value);
@@ -665,11 +678,16 @@
         liveOutput.textContent = 'Caricamento risultati…';
         return;
       }
-      var words = query.split(' ').filter(Boolean);
+      var words = searchWords(query);
       var found = liveItems.filter(function (item) {
-        var haystack = normalizeSearch((item.title || '') + ' ' + (item.text || ''));
-        return words.every(function (word) { return haystack.indexOf(word) !== -1; });
+        return containsSearchWords((item.title || '') + ' ' + (item.text || ''), words);
       });
+      // Exact entity titles remain visible in the eight live suggestions.
+      function score(item) {
+        var title = normalizeSearch(item.title);
+        return title === query ? 2 : containsSearchWords(title, words) ? 1 : 0;
+      }
+      found.sort(function (a, b) { return score(b) - score(a); });
       var status = document.createElement('p');
       status.className = 'global-nav-search-live-status';
       status.textContent = found.length + (found.length === 1 ? ' risultato' : ' risultati');
@@ -801,6 +819,14 @@
     if (nav.dataset.globalNav === 'ready') {
       setupRecipeBack(nav);
       setupPrebuiltRecipeNavigation(nav, index);
+      var prebuiltSearch = nav.querySelector('.site-search-button');
+      if (prebuiltSearch && prebuiltSearch.dataset.globalSearchTrigger !== 'ready') {
+        // Replace the legacy open listener while retaining its existing icon
+        // and placement; reuse the same overlay and the global search index.
+        var unifiedSearch = prebuiltSearch.cloneNode(true);
+        prebuiltSearch.replaceWith(unifiedSearch);
+        setupFallbackSearch(unifiedSearch);
+      }
       return;
     }
     var back = nav.querySelector('.recipe-nav-back, .index-nav-back');

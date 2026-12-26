@@ -369,3 +369,7 @@ body :is(.relation-navigation,.place-corpus-sequence,.story-sequence,[data-excel
 
 /* The footer shares the central reading column in every content family. */
 body .page .site-footer{width:100%;max-width:var(--reading);margin-left:auto!important;margin-right:auto!important;}
+
+/* Explain body matches without changing the order or identity of results. */
+body .search-page .search-result-excerpt{display:block;font:inherit;font-size:.875rem;line-height:1.45;font-weight:400;color:var(--muted);margin-top:.25rem;overflow-wrap:anywhere;}
+body .search-page .search-result-excerpt mark{background:rgba(56,93,115,.12);color:inherit;font-weight:600;}

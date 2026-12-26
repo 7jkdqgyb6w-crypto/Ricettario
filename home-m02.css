@@ -72,3 +72,12 @@ body.home-m02 [data-home-discovery=photography] .home-card img{object-position:l
 
 /* Descriptive notes close each section at the ordinary text size. */
 body.home-m02 .home-section > .home-section-note{font-size:1rem;font-style:italic;line-height:1.6;margin:1.25rem 0 0;}
+
+/* A quiet aside within the approved vertical sequence; native disclosure. */
+body.home-m02 .home-wander{position:relative;border-top-style:dashed;border-bottom:1px dashed var(--line);padding-bottom:var(--home-gap);background:linear-gradient(90deg,rgba(56,93,115,.035),transparent);}
+body.home-m02 .home-wander h2{padding-right:3.5rem;color:var(--link);}
+body.home-m02 .home-wander .home-wander-subtitle{margin-bottom:0;}
+body.home-m02 .home-wander-details{margin:0;font:inherit;}
+body.home-m02 .home-wander-details>summary{position:absolute;right:0;top:var(--home-gap);}
+body.home-m02 .home-wander-body{padding-top:1.25rem;}
+body.home-m02 .home-wander-body p:last-child{margin-bottom:0;}
