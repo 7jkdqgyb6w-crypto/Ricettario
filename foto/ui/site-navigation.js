@@ -1027,7 +1027,7 @@
   function viewer() {
     if (document.querySelector('script[data-site-image-viewer]')) return;
     var script = document.createElement('script');
-    script.src = '/foto/ui/image-viewer.js?v=photo-info-3';
+    script.src = '/foto/ui/image-viewer.js?v=photo-info-4';
     script.dataset.siteImageViewer = '';
     document.head.appendChild(script);
   }

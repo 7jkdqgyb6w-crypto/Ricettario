@@ -1,13 +1,13 @@
 {
   "versione": "CMS2-R18-103",
   "semantica_versione": "CMS2-R18-169",
-  "timestamp": "2026-12-16T06:25:54",
+  "timestamp": "2026-12-31T08:07:55",
   "root": "/workspace/Ricettario-dev/ROOT",
   "search_data": "/workspace/Ricettario-dev/ROOT/indici/search-data.json",
   "semantica": "/workspace/Ricettario-dev/CMS/ingredienti-semantica.json",
   "apply": true,
-  "processed": 72,
-  "changed": 70,
+  "processed": 73,
+  "changed": 71,
   "missing_source": [],
   "no_structural_terms": [
     "antipastino-piemontese",
@@ -1374,6 +1374,28 @@
         "prezzemolo",
         "sale",
         "limone"
+      ],
+      "modificato": true
+    },
+    {
+      "slug": "lasagne-alla-san-fruttuoso",
+      "titolo": "Lasagne alla San Fruttuoso",
+      "fonte_semantica": "proposte",
+      "ingredienti_usati": [
+        "lasagne",
+        "alla",
+        "fruttuoso"
+      ],
+      "termini_ricerca": [
+        "semola grano duro",
+        "pasta"
+      ],
+      "allergeni": [
+        "cereali contenenti glutine"
+      ],
+      "tag_accessori_esclusi": [],
+      "regole_matchate": [
+        "spaghetti"
       ],
       "modificato": true
     },

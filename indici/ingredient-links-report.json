@@ -1,32 +1,32 @@
 {
   "mode": "apply",
-  "root": "/candidate/ROOT",
-  "recipes": 72,
+  "root": "/workspace/Ricettario-dev/ROOT",
+  "recipes": 73,
   "changed_files": [],
   "totals": {
-    "rows": 630,
+    "rows": 631,
     "added": 0,
     "updated": 0,
     "correct": 526,
     "excluded": 102,
-    "empty": 2,
+    "empty": 3,
     "removed": 0,
     "normalized": 0
   },
   "details": [],
   "audit": {
     "totals": {
-      "rows": 630,
+      "rows": 631,
       "linked": 526,
       "excluded": 102,
       "missing": 0,
       "wrong": 0,
-      "empty": 2
+      "empty": 3
     },
     "issues": []
   },
   "target_audit": {
-    "links": 602,
+    "links": 603,
     "anchors": 238,
     "missing": [],
     "duplicate_ids": []

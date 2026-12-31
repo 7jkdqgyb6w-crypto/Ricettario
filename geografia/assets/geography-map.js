@@ -25,7 +25,14 @@
   function labelFor(place, filter) {
     var count = countFor(place, filter);
     if (filter === 'all') return place.label + ' · ' + place.kind.replaceAll('_', ' ');
-    return place.label + ' · ' + count + (count === 1 ? ' contenuto' : ' contenuti');
+    var family = {ricette:'ricette',eccellenze:'eccellenze',fotografie:'album fotografici',approfondimenti:'approfondimenti',content:'contenuti'}[filter] || 'contenuti';
+    return place.label + ' · ' + count + ' ' + family + ' consultabili';
+  }
+
+  function destinationFor(place, filter) {
+    var anchors={ricette:'recipe',eccellenze:'excellence',fotografie:'album',approfondimenti:'article'};
+    var base=place.consultation_url || place.url;
+    return filter==='all' ? base : base.split('#')[0]+(anchors[filter] ? '#contenuti-'+anchors[filter] : '#contenuti-collegati');
   }
 
   function initialize(container, world, places, regions) {
@@ -152,31 +159,32 @@
       }
       if (!modal) return;
       if (!currentProjection || !currentVisible.length) return;
-      var point = d3.pointer(event, svgNode);
-      var rect = svgNode.getBoundingClientRect();
-      var threshold = 24 * (currentWidth / Math.max(1, rect.width));
+      // In the mobile overlay a point is selected before its Place link opens.
+      // Compare rendered CSS coordinates: the modal/viewBox/zoom can all scale
+      // the SVG independently. Do not mix those coordinate systems.
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      var threshold = 24;
       var nearest = null;
       var nearestDistance = Infinity;
-      currentVisible.forEach(function (place) {
-        var projected = currentProjection(place.coordinates);
-        var transformed = currentTransform.apply(projected);
-        var dx = point[0] - transformed[0];
-        var dy = point[1] - transformed[1];
-        var distance = Math.sqrt(dx * dx + dy * dy);
+      svgNode.querySelectorAll('.map-markers a').forEach(function (anchor) {
+        var circle = anchor.querySelector('circle.map-marker');
+        if (!circle) return;
+        var box = circle.getBoundingClientRect();
+        var distance = Math.hypot(event.clientX - box.left - box.width / 2,
+                                  event.clientY - box.top - box.height / 2);
         if (distance < nearestDistance) {
-          nearest = place;
+          nearest = d3.select(anchor).datum();
           nearestDistance = distance;
         }
       });
       if (!nearest || nearestDistance > threshold) return;
-      event.preventDefault();
-      event.stopImmediatePropagation();
       selectedPlaceId = nearest.id;
       svg.selectAll('.map-markers a').classed('is-selected', function (place) {
         return place.id === selectedPlaceId;
       });
-      modalSelectionLink.href = nearest.url;
-      modalSelectionLink.textContent = nearest.label + ' →';
+      modalSelectionLink.href = destinationFor(nearest, mode === 'territory' ? 'all' : mode === 'overview' ? 'content' : controls.elements.corpus.value);
+      modalSelectionLink.textContent = labelFor(nearest, mode === 'territory' ? 'all' : mode === 'overview' ? 'content' : controls.elements.corpus.value) + ' →';
       modalSelection.hidden = false;
       positionModalSelection(nearest);
     }, true);
@@ -190,7 +198,7 @@
       missingList.replaceChildren();
       rows.forEach(function (place) {
         var link = document.createElement('a');
-        link.href = place.url;
+        link.href = destinationFor(place, filter);
         link.textContent = place.label;
         missingList.appendChild(link);
       });
@@ -246,7 +254,7 @@
 
       var markers = layer.append('g').attr('class', 'map-markers');
       var links = markers.selectAll('a').data(visible).join('a')
-        .attr('href', function (place) { return place.url; })
+        .attr('href', function (place) { return destinationFor(place, filter); })
         .attr('aria-label', function (place) { return labelFor(place, filter); })
         .on('focus mouseenter', function () { d3.select(this).classed('is-selected', true); })
         .on('blur mouseleave', function (event, place) {

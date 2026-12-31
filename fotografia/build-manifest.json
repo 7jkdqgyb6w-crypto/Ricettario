@@ -5,7 +5,6 @@
   "files": [
     "fotografia/index.html",
     "fotografia/cronologia/index.html",
-    "fotografia/geografia/alba/index.html",
     "fotografia/geografia/alghero/index.html",
     "fotografia/geografia/fanes/index.html",
     "fotografia/geografia/alta-pusteria/index.html",
@@ -128,6 +127,7 @@
     "fotografia/geografia/portogallo/index.html",
     "fotografia/geografia/praga/index.html",
     "fotografia/geografia/pragelato/index.html",
+    "fotografia/geografia/francia-provence-alpes-cote-d-azur/index.html",
     "fotografia/geografia/francia-provenza/index.html",
     "fotografia/geografia/italia-sicilia-ragusa/index.html",
     "fotografia/geografia/ravenna-comune/index.html",
@@ -445,7 +445,8 @@
     "fotografia/267-val-veny/index.html",
     "fotografia/268-val-zoldana/index.html",
     "fotografia/270-vaux-le-vicompte/index.html",
-    "fotografia/272-zortea/index.html"
+    "fotografia/272-zortea/index.html",
+    "fotografia/geografia/alba/index.html"
   ],
   "assets": [
     "assets/covers/album-155.jpg",
@@ -565,5 +566,8 @@
     "assets/covers/album-272.jpg"
   ],
   "related_recipe_files": [],
-  "cover_audit": "fotografia/cover-audit.json"
+  "cover_audit": "fotografia/cover-audit.json",
+  "retired_geography_accesses": [
+    "fotografia/geografia/alba/index.html"
+  ]
 }

@@ -102,7 +102,7 @@
     "proposte": {
       "porzioni": "4-6",
       "tempo_attivo": "30-45 min",
-      "tempo_cottura": "15-30 min",
+      "tempo_cottura": "1 h 30 min - 2 h",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
@@ -119,7 +119,7 @@
     "note": [
       "range standard per antipasto/salsa/contorno",
       "riposo dedotto da testo",
-      "cottura breve stimata per assenza di segnali di lunga cottura",
+      "cottura lunga stimata da tecnica/parole chiave",
       "tempo attivo stimato da numero ingredienti/passaggi",
       "ingredienti chiave proposti da tabella ingredienti/titolo"
     ],
@@ -347,7 +347,7 @@
     "proposte": {
       "porzioni": "4-6",
       "tempo_attivo": "15-30 min",
-      "tempo_cottura": "15-30 min",
+      "tempo_cottura": "1 h 30 min - 2 h",
       "tempo_riposo": "30 min",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
@@ -366,7 +366,7 @@
     "note": [
       "range standard per secondo piatto da validare",
       "riposo dedotto da testo",
-      "cottura breve stimata per assenza di segnali di lunga cottura",
+      "cottura lunga stimata da tecnica/parole chiave",
       "tempo attivo stimato da numero ingredienti/passaggi",
       "ingredienti chiave proposti da tabella ingredienti/titolo"
     ],
@@ -406,7 +406,7 @@
     "slug": "calamari-ripieni",
     "titolo": "Calamari ripieni",
     "proposte": {
-      "porzioni": "4-6",
+      "porzioni": "4",
       "tempo_attivo": "30-45 min",
       "tempo_cottura": "30-45 min",
       "tempo_riposo": "30 min",
@@ -424,7 +424,7 @@
       "ingredienti_chiave": "media"
     },
     "note": [
-      "range standard per secondo piatto da validare",
+      "porzioni stimate da quantità di proteina principale",
       "riposo dedotto da testo",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
@@ -468,7 +468,7 @@
     "slug": "choux-croute",
     "titolo": "Choux croute",
     "proposte": {
-      "porzioni": "4",
+      "porzioni": "4-6",
       "tempo_attivo": "45-60 min",
       "tempo_cottura": "2 h circa",
       "tempo_riposo": "30 min",
@@ -489,7 +489,7 @@
       "ingredienti_chiave": "media"
     },
     "note": [
-      "fallback standard da validare",
+      "range standard per antipasto/salsa/contorno",
       "riposo dedotto da testo",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
@@ -534,7 +534,7 @@
     "slug": "crepes",
     "titolo": "Crêpes",
     "proposte": {
-      "porzioni": "4",
+      "porzioni": "4-6",
       "tempo_attivo": "30-45 min",
       "tempo_cottura": "30-45 min",
       "tempo_riposo": "30 min",
@@ -550,7 +550,7 @@
       "ingredienti_chiave": "media"
     },
     "note": [
-      "fallback standard da validare",
+      "range standard per antipasto/salsa/contorno",
       "riposo dedotto da testo",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
@@ -826,6 +826,36 @@
       "porzioni stimate da quantità di proteina principale",
       "riposo dedotto da testo",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
+      "tempo attivo stimato da numero ingredienti/passaggi",
+      "ingredienti chiave proposti da tabella ingredienti/titolo"
+    ],
+    "stato": "da_validare"
+  },
+  {
+    "slug": "lasagne-alla-san-fruttuoso",
+    "titolo": "Lasagne alla San Fruttuoso",
+    "proposte": {
+      "porzioni": "4",
+      "tempo_attivo": "15-30 min",
+      "tempo_cottura": "15-30 min",
+      "tempo_riposo": "30 min",
+      "tempo_totale": "include riposo",
+      "ingredienti_chiave": [
+        "lasagne",
+        "alla",
+        "fruttuoso"
+      ]
+    },
+    "confidenza": "bassa",
+    "confidenza_campi": {
+      "porzioni": "bassa",
+      "tempi": "bassa",
+      "ingredienti_chiave": "media"
+    },
+    "note": [
+      "fallback standard da validare",
+      "riposo dedotto da testo",
+      "cottura breve stimata per assenza di segnali di lunga cottura",
       "tempo attivo stimato da numero ingredienti/passaggi",
       "ingredienti chiave proposti da tabella ingredienti/titolo"
     ],
@@ -1518,7 +1548,7 @@
     "slug": "puree-di-sedano",
     "titolo": "Purée di sedano",
     "proposte": {
-      "porzioni": "4-6",
+      "porzioni": "4",
       "tempo_attivo": "30-45 min",
       "tempo_cottura": "30-45 min",
       "tempo_riposo": "30 min",
@@ -1536,7 +1566,7 @@
       "ingredienti_chiave": "media"
     },
     "note": [
-      "range standard per antipasto/salsa/contorno",
+      "porzioni stimate da quantità di proteina principale",
       "riposo dedotto da testo",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
@@ -1636,7 +1666,7 @@
     "slug": "riso-cozze-e-patate",
     "titolo": "Riso cozze e patate",
     "proposte": {
-      "porzioni": "4",
+      "porzioni": "4-6",
       "tempo_attivo": "30-45 min",
       "tempo_cottura": "2 h circa",
       "tempo_riposo": "24-48 h",
@@ -1656,7 +1686,7 @@
       "ingredienti_chiave": "media"
     },
     "note": [
-      "range standard per primo piatto da validare",
+      "porzioni stimate da quantità di proteina principale",
       "riposo/ammollo dedotto da parole chiave",
       "tempo cottura ricavato da durate esplicite presenti nel testo",
       "tempo attivo stimato da numero ingredienti/passaggi",
@@ -1823,7 +1853,7 @@
       "porzioni": "4",
       "tempo_attivo": "45-60 min",
       "tempo_cottura": "2 h circa",
-      "tempo_riposo": "24 h",
+      "tempo_riposo": "24-48 h",
       "tempo_totale": "include riposo",
       "ingredienti_chiave": [
         "Fagioli bianchi e rossi",

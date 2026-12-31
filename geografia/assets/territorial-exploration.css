@@ -1,0 +1,20 @@
+/* M09: public editorial invitations; existing page width and vertical flow. */
+.territory-exploration{border-top:1px solid #d4dddf;margin:1.75rem 0 1.5rem;padding-top:1rem}
+.territory-exploration h2{font-size:1.4rem;margin:0 0 1rem}
+.territory-exploration-list{list-style:none;padding:0;margin:0}
+.territory-exploration-list>li{min-width:0;overflow-wrap:anywhere}
+.territory-exploration-list>li+li{border-top:1px solid #d4dddf;margin-top:1rem;padding-top:1rem}
+.territory-exploration-list>li.has-photograph{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:1.25rem;align-items:start}
+.territory-exploration-copy{min-width:0}
+.has-photograph>.territory-exploration-copy{grid-column:2;grid-row:1}
+.territory-exploration h3{font-size:1.1rem;line-height:1.4;margin:0 0 .45rem}
+.territory-exploration p{font-size:1rem;line-height:1.55;margin:0}
+.territory-exploration figure{grid-column:1;grid-row:1;min-width:0;max-width:300px;margin:0}
+.territory-exploration img{display:block;width:100%;height:185px;object-fit:contain;object-position:left top}
+.territory-exploration figcaption{font-size:.75rem;line-height:1.4;margin-top:.35rem}
+.territory-explore-link:focus-visible,.album-geographic-detail>summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.album-geographic-detail{margin:.5rem 0 1rem;font-size:.9rem;line-height:1.5;overflow-wrap:anywhere}
+.album-geographic-detail>summary{cursor:pointer;color:#365f73;width:fit-content;max-width:100%}
+.album-geographic-detail .album-geographic-note{font-size:.85rem;margin:.5rem 0}
+.album-geographic-detail .curiosando-scope{font-size:.85rem;margin:.5rem 0}
+@media(max-width:700px){.territory-exploration h2{font-size:1.25rem}.territory-exploration h3{font-size:1.05rem}.territory-exploration-list>li.has-photograph{grid-template-columns:minmax(0,1fr);gap:.85rem}.has-photograph>.territory-exploration-copy{grid-column:1;grid-row:1}.territory-exploration figure{grid-column:1;grid-row:2;max-width:300px;width:100%}.territory-exploration img{height:200px}.territory-exploration-list>li+li{margin-top:1.1rem;padding-top:1.1rem}}

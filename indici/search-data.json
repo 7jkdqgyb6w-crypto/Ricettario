@@ -593,6 +593,25 @@
     "img": "../foto/goulash-variante/01.jpg"
   },
   {
+    "slug": "lasagne-alla-san-fruttuoso",
+    "titolo": "Lasagne alla San Fruttuoso",
+    "categoria": "",
+    "geografia": "",
+    "regime_minimo": "vegano",
+    "stagioni": [
+      "tutto_anno"
+    ],
+    "ingredienti_chiave": [],
+    "termini_ricerca": [],
+    "allergeni": [],
+    "co2": "",
+    "kcal_classe": "",
+    "search_text": "lasagne alla san fruttuoso tutto_anno vegano",
+    "metadati_fonte": "auto",
+    "href": "../ricette/lasagne-alla-san-fruttuoso/",
+    "img": "../foto/lasagne-alla-san-fruttuoso/01.jpg"
+  },
+  {
     "slug": "lasagne-san-fruttuoso",
     "titolo": "Lasagne San Fruttuoso",
     "categoria": "Primi",

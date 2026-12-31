@@ -4,7 +4,7 @@
 
   var style = document.createElement('link');
   style.rel = 'stylesheet';
-  style.href = '/foto/ui/image-viewer.css?v=photo-info-3';
+  style.href = '/foto/ui/image-viewer.css?v=photo-info-4';
   document.head.appendChild(style);
 
   var dialog = document.createElement('dialog');
@@ -125,7 +125,8 @@
     }
     var photo = target.closest('img');
     if (!photo || !photo.closest('main')) return null;
-    if (photo.closest('.site-footer, .recipe-qrcode-link, .photo-album-hero, .place-map, .ingredient-excellence-recognition')) return null;
+    if (photo.closest('.site-footer, .recipe-qrcode-link, .photo-album-hero, .place-map, .ingredient-excellence-recognition, .ingredient-index-badges, .ingredient-index-mark')) return null;
+    if (/(?:^|\/)marchio-(?:dop|igp|presidio-slow-food)\.(?:png|jpe?g)(?:[?#]|$)/i.test(photo.getAttribute('src') || '')) return null;
     if (photo.closest('a[href]')) return null;
     if (!photo.matches('.js-index-lightbox-image, .index-editorial-card img, .index-editorial-images img, .article-body figure img, .article-hero img, .recipe-content figure img, main figure img')) return null;
     var figure = photo.closest('figure');
@@ -280,8 +281,9 @@
   window.addEventListener('resize', render);
 
   window.RicettarioImageViewer = {open: open, close: close};
-  document.querySelectorAll('[data-photo-gallery] a[data-photo-open], .article-body figure img, .article-hero img, .recipe-content figure img, .index-editorial-card img, .index-editorial-images img, .js-index-lightbox-image').forEach(function (node) {
-    if (node.closest('a[href]') && !node.matches('a[data-photo-open]')) return;
+  document.querySelectorAll('[data-photo-gallery] a[data-photo-open], main img').forEach(function (node) {
+    // Use the very same eligibility check as click/keyboard activation.
+    if (!photographicSource(node)) return;
     node.setAttribute('data-site-image-open', '');
     if (node.tagName === 'IMG') node.tabIndex = 0;
   });

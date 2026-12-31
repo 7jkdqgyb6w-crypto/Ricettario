@@ -27,20 +27,6 @@
   }
   let featurePromise;
   const features = () => featurePromise ||= get('/home-features.json').then(response => response.json());
-  function alignPhotoHeights(section) {
-    if (!section || section.dataset.homeDiscovery !== 'photography') return;
-    const boxes = [...section.querySelectorAll('.home-card-media')];
-    const limits = boxes.map(box => { const img = box.querySelector('img');
-      return img?.naturalWidth && box.getBoundingClientRect().width > 0
-        ? box.getBoundingClientRect().width / (img.naturalWidth / img.naturalHeight) : null;
-    }).filter(value => value > 0);
-    if (!limits.length) return;
-    const height = Math.floor(Math.min(160, ...limits) * 100) / 100;
-    boxes.forEach(box => { if (box.style.height !== height + 'px') {
-      box.style.aspectRatio = 'auto'; box.style.height = height + 'px';
-    }});
-  }
-  addEventListener('resize', () => document.querySelectorAll('[data-home-discovery=photography]').forEach(alignPhotoHeights));
   const recipeDetails = new Map();
   async function detail(item) {
     if (!recipeDetails.has(item.id)) recipeDetails.set(item.id, (async () => {
@@ -68,13 +54,31 @@
     const media = document.createElement('div'); media.className = 'home-card-media'; media.setAttribute('aria-hidden', 'true');
     if (row.src) {
       const img = document.createElement('img'); img.src = row.src; img.alt = ''; img.loading = 'lazy';
-      img.addEventListener('load', () => requestAnimationFrame(() => alignPhotoHeights(article.closest('[data-home-discovery]'))));
       img.addEventListener('error', () => { if (kind === 'excellences') { article.remove(); onImageFailure(row.id); } else { img.remove(); link.classList.remove('has-image'); } }, {once: true}); media.append(img); link.classList.add('has-image');
     }
     link.append(media);
     const copy = document.createElement('div'), title = document.createElement('h3'); title.textContent = row.title; copy.append(title);
     if (kind !== 'photography' && row.excerpt) { const p = document.createElement('p'); p.textContent = row.excerpt; copy.append(p); }
-    link.append(copy); article.append(link); return article;
+    link.append(copy); article.append(link);
+    if (row.src && row.rights) {
+      const credit = document.createElement('p'); credit.className = 'home-image-credit';
+      const source = document.createElement('a'); source.href = row.rights.source_page_url;
+      source.textContent = row.rights.author || row.rights.source_label || 'scheda editoriale'; source.title = row.rights.source_label || '';
+      source.target = '_blank'; source.rel = 'noopener noreferrer';
+      if (row.rights.status === 'not_stated_in_editorial_card') {
+        credit.append('Provenienza: ', source, '. Crediti fotografici non riportati nella scheda.');
+      } else if (row.rights.credit_text && !row.rights.license) {
+        credit.append(row.rights.credit_text, ' · ', source);
+      } else {
+        credit.append('Immagine: ', source, ' · ');
+        if (row.rights.license_url) {
+          const license = document.createElement('a'); license.href = row.rights.license_url;
+          license.textContent = row.rights.license; license.target = '_blank'; license.rel = 'noopener noreferrer'; credit.append(license);
+        } else credit.append(row.rights.license);
+      }
+      article.append(credit);
+    }
+    return article;
   }
   async function group(section) {
     const kind = section.dataset.homeDiscovery, photography = kind === 'photography';
@@ -90,7 +94,6 @@
         section.dataset.available = String(rows.length);
         const details = kind === 'recipes' ? await Promise.all(wanted.map(detail)) : wanted;
         list.replaceChildren(...details.map(row => card(row, kind, removeUnavailable)));
-        if (photography) requestAnimationFrame(() => alignPhotoHeights(section));
         list.classList.toggle('is-expanded', visible > 4);
         count.textContent = rows.length ? 'Proposte aggiornate.' : (photography ? 'Nessuna fotografia selezionata.' : 'Nessuna proposta disponibile.');
         count.classList.toggle('sr-only', rows.length > 0);
